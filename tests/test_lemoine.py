@@ -31,7 +31,7 @@ REPO_ROOT = default_repo_root()
 
 
 def test_version_and_repo_root() -> None:
-    assert __version__ == "0.2.0"
+    assert __version__ == "0.2.1"
     assert (REPO_ROOT / "pyproject.toml").is_file()
     assert len(CODEX_UNITS) == 4
     assert len(CODEX_LEAVES) == 25
@@ -153,16 +153,19 @@ def test_standalone_and_paired_archival_plates_with_zero_orphans() -> None:
         layer_ids = [el.attrib.get("id") for el in root if el.tag.endswith("g")]
         assert layer_ids == ["elements", "graphics", "highlights", "points", "labels"]
 
-    # 2. All 11 paired archival bitmaps (.g1.png) + calibrated SVGs (.g1.svg)
+    # 2. All 11 calibrated SVGs (.g1.svg) in docsrc/, zero superseded diagram PNGs in docsrc/,
+    # and all 11 original archival witness crops preserved untouched in resources/
     codex_dir = REPO_ROOT / "docsrc" / "geometrographie"
+    res_folios = REPO_ROOT / "resources" / "geometrographie" / "folios"
     expected_paired: set[Path] = set()
     for part_id, leaf_id, folio in PAIRED_ARCHIVAL_PLATES:
         leaf_dir = codex_dir / part_id / leaf_id
-        png_path = leaf_dir / f"{folio}.g1.png"
+        doc_png = leaf_dir / f"{folio}.g1.png"
+        res_png = res_folios / f"{folio}.g1.png"
         svg_path = leaf_dir / f"{folio}.g1.svg"
-        assert png_path.is_file() and png_path.stat().st_size > 1024
+        assert not doc_png.exists(), f"Superseded diagram PNG should not be in docsrc: {doc_png}"
+        assert res_png.is_file() and res_png.stat().st_size > 1024
         assert svg_path.is_file()
-        expected_paired.add(png_path.resolve())
         expected_paired.add(svg_path.resolve())
 
         root = ET.fromstring(svg_path.read_text(encoding="utf-8"))
@@ -195,7 +198,7 @@ def test_standalone_and_paired_archival_plates_with_zero_orphans() -> None:
 
 def test_atomic_leaves_monotonic_folios_and_legacy_anchors() -> None:
     codex_dir = REPO_ROOT / "docsrc" / "geometrographie"
-    folio_re = re.compile(r"^\s*\.\.\s+folio::\s+(\d{4})", re.MULTILINE)
+    folios_fm_re = re.compile(r"^:folios:\s*(.+)$", re.MULTILINE)
     anchor_re = re.compile(r"^\.\.\s+_([a-z0-9-]+):", re.MULTILINE)
 
     en_folios_seen: set[int] = set()
@@ -213,9 +216,11 @@ def test_atomic_leaves_monotonic_folios_and_legacy_anchors() -> None:
             p = codex_dir / part_id / leaf_id / track_file_map[suffix]
             text = p.read_text(encoding="utf-8")
             all_anchors.update(anchor_re.findall(text))
-            fids = [int(f) for f in folio_re.findall(text)]
+            m_fms = folios_fm_re.search(text)
+            fids = [int(f) for f in re.findall(r"\b(\d{4})\b", m_fms.group(1))] if m_fms else []
             if suffix in ("en", "fr"):
-                assert fids, f"Missing .. folio:: directive in {p}"
+                assert fids, f"Missing :folios: frontmatter list in {p}"
+                assert ".. folio::" not in text, f"Unexpected inline .. folio:: directive in {p}"
             if suffix == "en":
                 en_folios_seen.update(fids)
             elif suffix == "fr":

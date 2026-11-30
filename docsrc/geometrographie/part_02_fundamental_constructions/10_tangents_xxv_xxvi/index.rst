@@ -2,6 +2,7 @@
 :canonical_id: Probs. XXV–XXVI
 :order: 6
 :folio: 0030
+:folios: 0030
 
 .. _lemoine-10_tangents_xxv_xxvi-en:
 
@@ -9,9 +10,6 @@ Problems XXV–XXVI: Tangents to a Given Circle
 =============================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, p. 14, fols. ``0030``)
-
-.. folio:: 0030
-   :page: p. 14
 
 **XXV.** — *To trace through a point* :g:`A` *taken upon a circumference of center* :g:`O` *a tangent to the circumference.*
 

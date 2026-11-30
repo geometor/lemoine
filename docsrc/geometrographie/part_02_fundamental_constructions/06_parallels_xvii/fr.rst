@@ -3,15 +3,13 @@
 :canonical_id: Prob. XVII
 :order: 2
 :folio: 0025
+:folios: 0025, 0026
 
 .. _lemoine-06_parallels_xvii-fr:
 .. _lemoine-fr-parallel-tarry:
 
 Problème XVII : Parallèle menée par un point extérieur
 ======================================================
-
-.. folio:: 0025
-   :page: p. 9
 
 **XVII.** — *Par un point* :g:`A` *pris hors d'une droite* :g:`BC`, *mener une parallèle à cette droite.*
 
@@ -30,9 +28,6 @@ Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)` ; simplicité 9 ; ex
 2° Je construis un losange :g:`ABCD` :
 
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 3C_1 + 3C_3)` ; simplicité 9 ; exactitude 5 ; 1 droite, 3 cercles.
-
-.. folio:: 0026
-   :page: p. 10
 
 REMARQUE. — Ces simplifications sont importantes à cause de la fréquence de cette construction dans les épures.
 

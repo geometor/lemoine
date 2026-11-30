@@ -2,6 +2,7 @@
 :canonical_id: Prob. XXVII
 :order: 1
 :folio: 0031
+:folios: 0031, 0032
 
 .. _lemoine-11_incircle_xxvii-en:
 .. _geometrographie-part-03-en:
@@ -10,9 +11,6 @@
 
 Problem XXVII: Inscribe a Circle in a Given Triangle ABC
 ========================================================
-
-.. folio:: 0031
-   :page: p. 15
 
 **XXVII.** — *Inscribe a circle in a given triangle ABC.*
 
@@ -27,10 +25,6 @@ If one wished to trace the three other tangent circles, one would have to add in
 Here is a simpler solution, yet one which would certainly not occur to the mind unless one directed attention toward the systematic search for the simplicity of the construction (*fig. 1*).
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0031.g1.png
-      :alt: Archival 1893 engraving FIG. 1 of Problem XXVII showing the S = 23 incircle construction
-      :caption: FIG. 1 archival scan (Paris 1893, fol. 0031, p. 15): Geometrographic semiperimeter-bisection incircle construction.
 
    .. picture:: 0031.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 1 (Problem XXVII incircle of triangle ABC)
@@ -51,9 +45,6 @@ I describe :g:`O(OR)`, which is the required circle — :math:`\mathrm{op.} : (2
 :math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + 6C_3)` ; simplicity 23 ; exactitude 15 ; 2 straight lines, 6 circles.
 
 By applying the *continuous transformation* (see *A. F.*, Congress of Marseille, 1891), one arrives immediately at the construction required to draw an escribed circle; it has the same symbol as that for drawing the inscribed circle.
-
-.. folio:: 0032
-   :page: p. 16
 
 If one wishes to draw all four tangent circles, it is better to begin with the three escribed circles and finish with the inscribed circle by joining :math:`AO_a`, :math:`BO_b`, etc.
 

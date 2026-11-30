@@ -3,14 +3,12 @@
 :canonical_id: Prob. XXIX
 :order: 3
 :folio: 0032
+:folios: 0032, 0033, 0034, 0035
 
 .. _lemoine-13_common_tangents_xxix-fr:
 
 Problème XXIX : Tangentes communes à deux cercles
 =================================================
-
-.. folio:: 0032
-   :page: p. 16
 
 **XXIX.** — *Construire les tangentes communes à deux circonférences données* :g:`O` *et* :g:`O'`.
 
@@ -18,9 +16,6 @@ PREMIÈRE MÉTHODE
 ----------------
 
 *Premier cas.* — *Les deux circonférences sont extérieures* [#f_0032_1]_, il y a quatre tangentes communes ; soit :g:`O` la plus grande des deux circonférences.
-
-.. folio:: 0033
-   :page: p. 17
 
 .. list-table::
    :header-rows: 1
@@ -119,9 +114,6 @@ Remarquons qu'il faut placer :g:`B''` en même temps que l'on place :g:`B'` parc
 
 On trace :g:`OO'` et l'on mène en :g:`A` la perpendiculaire à :g:`OA` :
 
-.. folio:: 0034
-   :page: p. 18
-
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + C_1 + C_2)` ; simplicité 11 ; exactitude 7 ; 3 droites, 1 cercle.
 
 DEUXIÈME MÉTHODE
@@ -130,10 +122,6 @@ DEUXIÈME MÉTHODE
 *Premier cas.* — *Les deux circonférences sont extérieures l'une à l'autre (fig. 3).*
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0034.g1.png
-      :alt: Gravure originale FIG. 3 (1893, fol. 0034) du Problème XXIX : centres de similitude V et V1
-      :caption: FIG. 3 — Fac-similé d'archives (Paris 1893, fol. 0034, p. 18) : centres de similitude V et V₁ de deux cercles.
 
    .. picture:: 0034.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 3 (Problème XXIX, centres de similitude V et V1)
@@ -162,9 +150,6 @@ de :g:`OO'` comme de la sécante quelconque qu'il faut mener ; en adoptant la pr
 En adoptant la seconde :
 
 :math:`\mathrm{Op.} : (14R_1 + 7R_2 + 16C_1 + 10C_3)` ; simplicité 48 ; exactitude 30 ; 7 droites, 10 cercles.
-
-.. folio:: 0035
-   :page: p. 19
 
 Si l'on n'a à tracer que deux tangentes communes,
 soit extérieures, soit intérieures, on aura seulement :

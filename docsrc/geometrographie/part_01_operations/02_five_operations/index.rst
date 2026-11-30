@@ -2,15 +2,13 @@
 :canonical_id: Exposition
 :order: 2
 :folio: 0019
+:folios: 0019, 0020, 0021
 
 .. _lemoine-02_five_operations-en:
 .. _lemoine-en-five-operations:
 
 Exposition of the Theory of Simplicity and Exactitude
 =====================================================
-
-.. folio:: 0019
-   :page: p. 3
 
 A construction executed with the straightedge and the compass involves only the following elementary operations:
 
@@ -40,12 +38,7 @@ To abbreviate the writing, instead of writing: the circumference which has :g:`O
 
 We shall make here an important remark which applies whenever the general notion of *number* enters into a problem of *Geometrography*;
 
-namely, that the question then leaves the domain of pure *Geometrography* and that arithmology is mingled with it, as will be seen in the sequel of this work. Thus: *To divide a straight line in the ratio of two given lengths* is a problem of pure *Geometrography*, and: *To divide a straight line in the ratio of two given numbers* :math:`m` *and* :math:`n` is not at all in the same case; there is not even any purely graphical *general* method for performing this
-
-.. folio:: 0020
-   :page: p. 4
-
-division in the simplest possible manner; each particular case must be studied with regard to the question that supplied those numbers. In practice, one reduces it to the case of lengths by taking along a divided ruler lengths proportional to the given numbers, and one should most often do so, while well knowing that one steps outside pure *Geometrography*,
+namely, that the question then leaves the domain of pure *Geometrography* and that arithmology is mingled with it, as will be seen in the sequel of this work. Thus: *To divide a straight line in the ratio of two given lengths* is a problem of pure *Geometrography*, and: *To divide a straight line in the ratio of two given numbers* :math:`m` *and* :math:`n` is not at all in the same case; there is not even any purely graphical *general* method for performing this division in the simplest possible manner; each particular case must be studied with regard to the question that supplied those numbers. In practice, one reduces it to the case of lengths by taking along a divided ruler lengths proportional to the given numbers, and one should most often do so, while well knowing that one steps outside pure *Geometrography*,
 which permits the use of the straightedge and compass only. To bring the question back to pure *Geometrography*, one would have to lay off any length :math:`m + n` times along a line, etc., and that would depart too far from the construction one executes in practice. Still, if laying off a length :math:`m + n` times along a straight line
 so as to mark the divisions :math:`m` and :math:`m + n` is easy, though long and impractical, it is by no means convenient—perhaps not possible—to indicate the means of marking those divisions *as simply as possible* by a general method. The question reduces to the problem: *Given a length, to find a straight line* :math:`m` *times longer.*
 Laying off the length :math:`m` times in succession along a straight line is a solution, though not the simplest. In studying the problem, one is led to a question of arithmology wholly analogous to the following, which seems very difficult: *How many multiplications, at least, must be performed to compute* :math:`A^m`, *the number* :math:`A` *being given?*
@@ -57,9 +50,6 @@ There is also one point that merits a few words of explanation, which will answe
 Is it legitimate to suppose the operations :math:`C_1, C_2, C_3, R_1, R_2` identical in order to compose the coefficient of simplicity and the coefficient of exactitude? Obviously not, if in *Geometrography* it were a question of an absolute measure. But this is by no means the case, and I assimilate these operations because they are elementary,
 that is to say, indecomposable into simpler ones, and because, speculatively, they are neither *simpler* nor *less simple* than one another. One may, moreover, refrain from this assimilation by contenting oneself with the complete symbol. The word *measure* cannot be exact in the usual sense of that word,
 which applies to the comparison of a magnitude with *one* unit of the same nature; a construction is not a magnitude, and it is executed by means of elementary operations irreducible among themselves. If I employ the expression *measure*, it is because I find that it applies better to the aim pursued than the general word comparison.
-
-.. folio:: 0021
-   :page: p. 5
 
 Absolute rigor would lead, in many cases, to rejecting any comparison of the relative simplicity of two constructions. Indeed, how could one judge whether the construction :math:`5C_3` is more or less simple than :math:`50R_2`, since the units :math:`C_3` and :math:`R_2` are by essence of different nature;
 yet, upon reflection and also with a little practice in *Geometrography*, one will recognize that these assimilations are admissible in the order of exactitude of the drawings themselves; indeed, we draw lines and a line has no dimensions, we place points and a point cannot be marked.

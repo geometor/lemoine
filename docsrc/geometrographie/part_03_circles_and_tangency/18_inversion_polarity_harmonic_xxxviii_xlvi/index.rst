@@ -2,6 +2,7 @@
 :canonical_id: Probs. XXXVIII–XLVI
 :order: 8
 :folio: 0045
+:folios: 0045, 0046, 0047, 0048, 0049
 
 .. _lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-en:
 .. _lemoine-en-projective-inversive:
@@ -10,9 +11,6 @@ Problems XXXVIII–XLVI: Inversion, Polarity, Radical Axis & Harmonic Conjugates
 ==============================================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 29–33, fols. ``0045–0049``)
-
-.. folio:: 0045
-   :page: p. 29
 
 **XXXVIII.** — *Locate the point* :math:`A'` *reciprocal to a given point* :math:`A` *with respect to a given circle of radius* :math:`R` *and center* :math:`O`.
 
@@ -56,9 +54,6 @@ I draw :math:`ED`; this is the sought polar.
 
 :math:`\mathrm{Op.} : (12R_1 + 7R_2)`; simplicity 19; exactitude 12; 7 lines.
 
-.. folio:: 0046
-   :page: p. 30
-
 *b)* I can also, :math:`D` being marked as before, drop a perpendicular from :math:`D` onto :math:`OA` (without drawing :math:`OA`) :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`.
 
 In all: :math:`\mathrm{op.} : (8R_1 + 5R_2 + 4C_1 + 2C_3)`; simplicity 19; exactitude 12; 5 lines, 2 circles.
@@ -98,9 +93,6 @@ I draw :math:`OO'` :math:`\mathrm{op.} : (2R_1 + R_2)`; :math:`OO'` cuts the tan
 :math:`\mathrm{Op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)`; simplicity 15; exactitude 9; 2 lines, 4 circles.
 
 2° :math:`XY` does not cut circle :math:`O(R)`. (This solution applies even if :math:`XY` cuts circle :math:`O(R)`, provided the distance from :math:`O` to :math:`XY` is greater than :math:`\frac{R}{2}`).
-
-.. folio:: 0047
-   :page: p. 31
 
 From :math:`O` I drop onto :math:`XY` a perpendicular whose foot on :math:`XY` is :math:`F` and which cuts :math:`O(R)` at :math:`K` on the same side of :math:`O` as :math:`F` :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 3C_3)`.
 
@@ -142,9 +134,6 @@ In all: :math:`\mathrm{Op.} : (16R_1 + 8R_2 + C_3)`.
 
 *c)* :math:`R_1, R_2` intersect, :math:`R_3` is exterior.
 
-.. folio:: 0048
-   :page: p. 32
-
 I draw :math:`\omega(\rho)`, :math:`\omega'(\rho')`; I determine the radical axis of :math:`R_1` and :math:`R_3` or of :math:`R_2` and :math:`R_3`, which cuts the intersection of :math:`R_1` and :math:`R_2` at the sought point.
 
 :math:`\mathrm{Op.} : (16R_1 + 8R_2 + 2C_3)`.
@@ -182,9 +171,6 @@ If I use two compasses, I do not need to take :math:`x` again, but rather use th
 **XLIV.** — *Locate the centers of similitude* :math:`V` *and* :math:`V_1` *of two circumferences* :math:`O(R)`, :math:`O'(R')`.
 
 Referring back to construction XXIX (second method), we see that these points are determined by the symbol:
-
-.. folio:: 0049
-   :page: p. 33
 
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + 4C_1 + 2C_3)`; simplicity 15; exactitude 10; 3 lines, 2 circles.
 

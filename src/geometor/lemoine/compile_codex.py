@@ -367,8 +367,11 @@ def verify_codex_tracks(repo_root: Path | None = None) -> list[str]:
                 errors.append(f"{rel} missing ':layout: book'")
             if f":folio: {expected_folio}" not in text:
                 errors.append(f"{rel} missing ':folio: {expected_folio}' frontmatter")
-            if suffix in ("en", "fr") and ".. folio::" not in text:
-                errors.append(f"{rel} missing '.. folio::' page anchors")
+            if suffix in ("en", "fr"):
+                if ":folios:" not in text:
+                    errors.append(f"{rel} missing ':folios:' frontmatter provenance list")
+                if ".. folio::" in text:
+                    errors.append(f"{rel} still contains inline '.. folio::' directive")
 
     pic_re = re.compile(r"^\s*\.\.\s+picture::\s+(\S+)", re.MULTILINE)
     referenced_rel_plates: set[Path] = set()
@@ -384,22 +387,24 @@ def verify_codex_tracks(repo_root: Path | None = None) -> list[str]:
                 if not pic.startswith("/"):
                     referenced_rel_plates.add((rst_file.parent / pic).resolve())
 
-    # Validate all 11 paired archival bitmaps + calibrated SVGs and ensure zero orphans
+    # Validate all 11 calibrated SVGs in docsrc/, zero superseded diagram PNGs in docsrc/,
+    # and all 11 original ink-on-paper PNG crops preserved untouched in resources/
+    res_folios = root / "resources" / "geometrographie" / "folios"
     expected_plates: set[Path] = set()
     for part_id, leaf_id, folio in PAIRED_ARCHIVAL_PLATES:
         leaf_dir = codex_dir / part_id / leaf_id
-        png_path = leaf_dir / f"{folio}.g1.png"
+        doc_png = leaf_dir / f"{folio}.g1.png"
+        res_png = res_folios / f"{folio}.g1.png"
         svg_path = leaf_dir / f"{folio}.g1.svg"
-        expected_plates.add(png_path.resolve())
         expected_plates.add(svg_path.resolve())
-        if not png_path.is_file() or png_path.stat().st_size < 1024:
-            errors.append(f"Missing or empty archival bitmap: {png_path.relative_to(root)}")
+        if doc_png.exists():
+            errors.append(f"Superseded diagram PNG still present in docsrc: {doc_png.relative_to(root)}")
+        if not res_png.is_file() or res_png.stat().st_size < 1024:
+            errors.append(f"Missing or empty archival witness PNG: {res_png.relative_to(root)}")
         if not svg_path.is_file():
             errors.append(f"Missing calibrated archival SVG: {svg_path.relative_to(root)}")
         else:
             errors.extend(_validate_euclid_svg(svg_path, str(svg_path.relative_to(root))))
-        if png_path.resolve() not in referenced_rel_plates:
-            errors.append(f"Unreferenced archival bitmap: {png_path.relative_to(root)}")
         if svg_path.resolve() not in referenced_rel_plates:
             errors.append(f"Unreferenced archival SVG: {svg_path.relative_to(root)}")
 

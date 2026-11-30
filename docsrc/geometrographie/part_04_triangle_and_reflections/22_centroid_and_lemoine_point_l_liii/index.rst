@@ -2,6 +2,7 @@
 :canonical_id: Probs. L–LIII
 :order: 3
 :folio: 0058
+:folios: 0058, 0059, 0060, 0061
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-en:
 .. _lemoine-en-triangle-centers:
@@ -10,9 +11,6 @@ Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line
 =================================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 42–45, fols. ``0058–0061``)
-
-.. folio:: 0058
-   :page: p. 42
 
 **L.** — *Place the center of gravity of a triangle* :g:`ABC`.
 
@@ -31,9 +29,6 @@ to construct:
 which would give (construction XXXIV) a simplicity 30, and to construct the corresponding point by construction XLIX. In all, a simplicity 84.
 
 Here are other means, the only practical ones, deduced from the properties of the triangle:
-
-.. folio:: 0059
-   :page: p. 43
 
 *a)* One uses the following property:
 If :g:`A'` and :g:`B'` are the midpoints of :g:`BC` and :g:`CA`, :g:`AA'` and :g:`BB'` intersect at the center of gravity.
@@ -92,9 +87,6 @@ One sees from the foregoing that *one can draw a symmedian by the symbol:*
 
    \mathrm{Op.} : \left(2R_1 + R_2 + 7C_1 + 4C_3\right); \quad \text{simplicity } 14; \quad \text{exactitude } 9; \quad 1\text{ line}, 4\text{ circles}.
 
-.. folio:: 0060
-   :page: p. 44
-
 **LII.** — *Draw the* :term:`LEMOINE line <droite-de-lemoine>`.
 
 I make at :g:`A` and at :g:`B`, on the opposite side of :g:`AB` from point :g:`C`, the angles :math:`BAA'`, :math:`ABB'` equal to :g:`C`.
@@ -121,9 +113,6 @@ would exceed 32, for at the moment we would place :g:`K` we would have at least 
 since no median has been traced in the construction of :g:`K`. The preceding lines are not a *rigorous* demonstration that 32 would be exceeded, but they show it sufficiently.
 
 We shall give a construction which places both points by the symbol:
-
-.. folio:: 0061
-   :page: p. 45
 
 .. math::
 

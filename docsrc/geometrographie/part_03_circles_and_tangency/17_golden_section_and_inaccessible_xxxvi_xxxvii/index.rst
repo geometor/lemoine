@@ -2,6 +2,7 @@
 :canonical_id: Probs. XXXVI–XXXVII
 :order: 7
 :folio: 0043
+:folios: 0043, 0044
 
 .. _lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-en:
 .. _lemoine-en-proportions-golden:
@@ -10,9 +11,6 @@ Problems XXXVI–XXXVII: Golden Section & Inaccessible Intersections
 ==================================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 27–28, fols. ``0043–0044``)
-
-.. folio:: 0043
-   :page: p. 27
 
 **XXXVI.** — *Divide a straight line* :g:`AB` *in extreme and mean ratio.*
 
@@ -38,9 +36,6 @@ I erect at :g:`B` a perpendicular to :g:`AB` and take on it :math:`BC = 2AB`; th
 
 I describe (*fig. 8*) :g:`A(AB)`, :g:`B(AB)` intersecting at :g:`C` and :g:`C'`; I describe :g:`C(AB)` :math:`\mathrm{op.} : (4C_1 + 3C_3)`.
 
-.. folio:: 0044
-   :page: p. 28
-
 I draw through :g:`A` the tangent to :g:`C(AB)`; for this I describe :g:`C'(AB)` cutting :g:`B(AB)` at :g:`D` and draw :g:`AD` :math:`\mathrm{op.} : (2R_1 + R_2 + C_1 + C_3)`.
 
 This is the sought tangent; it cuts :g:`A(AB)` at :g:`E`.
@@ -53,10 +48,6 @@ I therefore describe :math:`A(AM)`, which gives me on :g:`AB` the sought divisio
 In all: :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 6C_3)`; simplicity 18; exactitude 11; 1 line, 6 circles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0044.g1.png
-      :alt: Archival 1893 engraving FIG. 8 of Problem XXXVI(c) showing Lemoine's 1-line Golden Section of AB
-      :caption: FIG. 8 archival scan (Paris 1893, fol. 0044, p. 28): Lemoine's 1-line, 6-circle Golden Section AP = AB/φ.
 
    .. picture:: 0044.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 8 (Problem XXXVI(c) Golden Section over Q(sqrt(3), sqrt(5)))

@@ -3,14 +3,12 @@
 :canonical_id: Prob. XXXV
 :order: 6
 :folio: 0040
+:folios: 0040, 0041, 0042, 0043
 
 .. _lemoine-16_mean_proportional_xxxv-fr:
 
 Problème XXXV : Moyenne proportionnelle entre deux longueurs
 ============================================================
-
-.. folio:: 0040
-   :page: p. 24
 
 **XXXV.** — *Construire la moyenne proportionnelle entre deux droites données* :math:`M` *et* :math:`N`, :math:`X^2 = M \cdot N`.
 
@@ -40,9 +38,6 @@ Je décris sur :math:`CB` comme diamètre une circonférence en utilisant pour t
 soit :math:`O` le milieu de :math:`CB` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 2C_3)`.
 
 Sur :math:`AO` comme diamètre, je décris une circonférence qui coupe :math:`O(OC)` en :math:`D` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`.
-
-.. folio:: 0041
-   :page: p. 25
 
 :math:`AD`, qu'on n'a pas besoin de tracer, est la moyenne proportionnelle cherchée.
 
@@ -91,9 +86,6 @@ de Lausanne, mais énoncée sans commentaire qui en fasse ressortir l'extrême s
 
 Son symbole, en exécutant l'opération dans l'ordre où l'énoncé de
 
-.. folio:: 0042
-   :page: p. 26
-
 M. *Gouzy* l'indique, est : :math:`\mathrm{op.} : (R_2 + 8C_1 + C_2 + 5C_3)`,
 ce qui est la moitié de ce que serait l'opération classique exécutée, comme on le fait ordinairement, sans les simplifications
 que nous avons faites, suggérées par l'idée systématique de simplification. On n'avait du reste aucun critérium positif de
@@ -122,10 +114,6 @@ Cette perpendiculaire coupe en :g:`A` le cercle :g:`O(OB)`.
 
 .. container:: lemoine-plate-pair
 
-   .. picture:: 0042.g1.png
-      :alt: Gravure originale FIG. 6 (1893, fol. 0042) du Problème XXXV(d) : moyenne proportionnelle AB = sqrt(MN)
-      :caption: FIG. 6 — Fac-similé d'archives (Paris 1893, fol. 0042, p. 26) : moyenne proportionnelle par corde CB et droite KA.
-
    .. picture:: 0042.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 6 (Problème XXXV(d))
       :caption: FIG. 6 — Vectorisation calibrée : cercle O(OB), arcs B(N) et O(OK), droite KA ⊥ OB et corde AB = √(MN).
@@ -144,9 +132,6 @@ parce que les deux triangles :math:`BCA`, :math:`BKA` sont semblables et ont le 
 
 *e)* Je signalerai encore la construction élégante que vient d'indiquer M. *Léon Colette* (*Mathesis*, p. 192, 1892).
 
-.. folio:: 0043
-   :page: p. 27
-
 Je trace (*fig. 7*) un cercle quelconque :g:`O(OA)`, :math:`OA` étant plus grand que :math:`M`.
 
 De :g:`A`, point quelconque de ce cercle comme centre, je trace :math:`A(M)` qui coupe :g:`O(OA)` en :g:`B` et en :g:`C`,
@@ -158,10 +143,6 @@ Traçons :g:`AB`, :g:`AC` qui rencontrent :math:`A(N)` en :g:`D` et en :g:`E` ; 
 :math:`\mathrm{Op.} : (6R_1 + R_2 + 5C_1 + C_2 + 3C_3)` ; simplicité 18 ; exactitude 12 ; 3 droites, 3 cercles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0043.g1.png
-      :alt: Gravure originale FIG. 7 (1893, fol. 0043) du Problème XXXV(e) : construction de Léon Colette
-      :caption: FIG. 7 — Fac-similé d'archives (Paris 1893, fol. 0043, p. 27) : moyenne proportionnelle de Léon Colette.
 
    .. picture:: 0043.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 7 (Problème XXXV(e))

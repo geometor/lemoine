@@ -2,6 +2,7 @@
 :canonical_id: Probs. XXXIII–XXXIV
 :order: 5
 :folio: 0037
+:folios: 0037, 0038, 0039, 0040
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-en:
 
@@ -9,9 +10,6 @@ Problems XXXIII–XXXIV bis: Fourth & Third Proportionals
 =======================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 21–24, fols. ``0037–0040``)
-
-.. folio:: 0037
-   :page: p. 21
 
 **XXXIII.** — *To construct the fourth proportional* :g:`X` *to three given straight lines* :math:`M, N, P`; :math:`X = \frac{N \cdot P}{M}`, or: *To divide a length* :g:`P` *proportionally to two given lengths* :g:`M` *and* :g:`N`.
 
@@ -45,10 +43,6 @@ I trace the straight line :g:`RCD` (:g:`D` upon the circle passing through :g:`A
 
 .. container:: lemoine-plate-pair
 
-   .. picture:: 0037.g1.png
-      :alt: Archival 1893 engraving FIG. 4 of Problem XXXIII(b) showing power-of-a-point fourth proportional
-      :caption: FIG. 4 archival scan (Paris 1893, fol. 0037, p. 21): Fourth proportional via intersecting secants (external R and internal R).
-
    .. picture:: 0037.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 4 (Problem XXXIII(b) power-of-a-point fourth proportional)
       :caption: FIG. 4 vectorization: Exact circles through A, B, C determining RD = NP/M in both external (left) and internal (right) chord configurations.
@@ -56,9 +50,6 @@ I trace the straight line :g:`RCD` (:g:`D` upon the circle passing through :g:`A
 *c)* I trace (*fig.* 5) a circumference of a radius greater than half the greatest of the three lines :g:`M`, :g:`N`, :g:`P` . . . :math:`\mathrm{op.} : (C_3)`.
 
 I take from an arbitrary point :g:`R` of this circumference chords :g:`RA`, :g:`RB`, :g:`RC` equal respectively to :g:`N`, :g:`P`, :g:`M`, :math:`\mathrm{op.} : (8C_1 + C_2 + 3C_3)`.
-
-.. folio:: 0038
-   :page: p. 22
 
 :g:`A` and :g:`B` being on opposite sides of :g:`R`, I trace :g:`AB` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
 
@@ -71,10 +62,6 @@ I trace :g:`RE` which cuts :g:`AB` at :g:`H` . . . :math:`\mathrm{op.} : (2R_1 +
 :math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + C_2 + 5C_3)` ; simplicity 23 ; exactitude 16 ; 2 lines, 5 circles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0038.g1.png
-      :alt: Archival 1893 engraving FIG. 5 of Problem XXXIII(c) showing inscribed-circle chord fourth proportional
-      :caption: FIG. 5 archival scan (Paris 1893, fol. 0038, p. 22): Fourth proportional RH = NP/M via inscribed chords in one arbitrary circle.
 
    .. picture:: 0038.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 5 (Problem XXXIII(c) chord fourth proportional)
@@ -96,9 +83,6 @@ There are many others of the same kind (see, for example, *Journal de Vuibert*, 
 
 It is, moreover, very interesting to know the principal *non-general* constructions of the fundamental problems of construction, because one must apply them on occasion, and also to know the *general* solutions less simple than those we give here, because, when certain lines are already traced on the figure,
 they can become the simplest; but before accepting them to establish the symbol of a construction, one must: for the former, examine whether the restrictive conditions they require are fulfilled; for the latter, whether their use effectively simplifies the construction.
-
-.. folio:: 0039
-   :page: p. 23
 
 **XXXIV.** — *To construct the third proportional* :math:`X = \frac{N^2}{M}`.
 
@@ -136,9 +120,6 @@ I trace :g:`BD` which cuts :g:`A(N)` at :g:`C` . . . :math:`\mathrm{op.} : (2R_1
 :math:`\frac{b^2}{a}, \; \frac{c^2}{a}, \; \frac{c^2}{b}, \; \frac{a^2}{b}, \; \frac{a^2}{c}, \; \frac{b^2}{c}, \; \frac{bc}{a}, \; \frac{ca}{b}, \; \frac{ab}{c}`.
 
 The construction for each of them is simpler than the general constructions XXXIII and XXXIV, because it is executed in a traced triangle.
-
-.. folio:: 0040
-   :page: p. 24
 
 I make the angle :math:`BAK = C`, :g:`K` being on :g:`BC` in the sense :g:`BC`.
 

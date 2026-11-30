@@ -3,15 +3,13 @@
 :canonical_id: Probs. XXXVIII–XLVI
 :order: 8
 :folio: 0045
+:folios: 0045, 0046, 0047, 0048, 0049
 
 .. _lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-fr:
 .. _lemoine-fr-projective-inversive:
 
 Problèmes XXXVIII–XLVI : Inversion, polaire, axe radical et conjugué harmonique
 ===============================================================================
-
-.. folio:: 0045
-   :page: p. 29
 
 **XXXVIII.** — *Placer le point* :math:`A'` *réciproque du point donné* :math:`A` *par rapport à un cercle donné de rayon* :math:`R` *et de centre* :math:`O`.
 
@@ -60,9 +58,6 @@ Je trace :math:`ED`, c'est la polaire cherchée.
 
 :math:`\mathrm{Op.} : (12R_1 + 7R_2)` ; simplicité 19 ; exactitude 12 ; 7 droites.
 
-.. folio:: 0046
-   :page: p. 30
-
 *b)* Je peux aussi, :math:`D` étant marqué comme précédemment, abaisser une perpendiculaire de :math:`D` sur :math:`OA` (sans tracer :math:`OA`) . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`.
 
 En tout : :math:`\mathrm{op.} : (8R_1 + 5R_2 + 4C_1 + 2C_3)` ; simplicité 19 ; exactitude 12 ; 5 droites, 2 cercles.
@@ -106,9 +101,6 @@ Je trace :math:`OO'` . . . :math:`\mathrm{op.} : (2R_1 + R_2)` ; :math:`OO'` cou
 
 2° :math:`XY` ne coupe pas le cercle :math:`O(R)`. (Cette solution s'applique même si :math:`XY` coupe le cercle :math:`O(R)`
 pourvu que la distance de :math:`O` à :math:`XY` soit supérieure à :math:`\frac{R}{2}`).
-
-.. folio:: 0047
-   :page: p. 31
 
 De :math:`O` j'abaisse sur :math:`XY` une perpendiculaire dont le pied sur :math:`XY` est :math:`F` et qui coupe :math:`O(R)` en :math:`K`
 du même côté de :math:`O` que :math:`F` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 3C_3)`.
@@ -154,9 +146,6 @@ En tout : :math:`\mathrm{Op.} : (16R_1 + 8R_2 + C_3)`.
 
 *c)* :math:`R_1, R_2` se coupent, :math:`R_3` est extérieur.
 
-.. folio:: 0048
-   :page: p. 32
-
 Je trace :math:`\omega(\rho)`, :math:`\omega'(\rho')` ; je détermine l'axe radical de :math:`R_1` et de :math:`R_3`
 ou de :math:`R_2` et de :math:`R_3` qui coupe l'intersection de :math:`R_1` et de :math:`R_2` au point cherché.
 
@@ -195,9 +184,6 @@ j'économise ainsi :math:`2C_1` et j'ai seulement :
 **XLIV.** — *Placer les centres de similitude* :math:`V` *et* :math:`V_1` *de deux circonférences* :math:`O(R)`, :math:`O'(R')`.
 
 En se reportant à la construction XXIX (deuxième méthode), on voit que ces points se déterminent par le symbole :
-
-.. folio:: 0049
-   :page: p. 33
 
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + 4C_1 + 2C_3)` ; simplicité 15 ; exactitude 10 ; 3 droites, 2 cercles.
 

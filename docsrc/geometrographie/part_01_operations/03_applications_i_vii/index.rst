@@ -2,15 +2,13 @@
 :canonical_id: Apps. I–VII
 :order: 3
 :folio: 0021
+:folios: 0021
 
 .. _lemoine-03_applications_i_vii-en:
 .. _lemoine-en-fundamental-table:
 
 Applications I–VII
 ==================
-
-.. folio:: 0021
-   :page: p. 5
 
 * **I.** — *To draw an arbitrary straight line* :math:`\mathrm{op.} : (R_2)`.
 * **II.** — *To draw a straight line through a given point* :math:`\mathrm{op.} : (R_1 + R_2)`.

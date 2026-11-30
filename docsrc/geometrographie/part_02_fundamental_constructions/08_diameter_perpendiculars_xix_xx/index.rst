@@ -2,6 +2,7 @@
 :canonical_id: Probs. XIX–XX
 :order: 4
 :folio: 0026
+:folios: 0026, 0027, 0028
 
 .. _lemoine-08_diameter_perpendiculars_xix_xx-en:
 .. _lemoine-en-perpendiculars-bisector:
@@ -10,9 +11,6 @@ Problems XIX–XX: Circle Center & Perpendiculars
 ===============================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 10–12, fols. ``0026–0028``)
-
-.. folio:: 0026
-   :page: p. 10
 
 **XIX.** — *To describe a circle upon a given straight line* :g:`AB` *as diameter.*
 
@@ -29,9 +27,6 @@ Symbol: :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`; simplicity 10; exacti
 *Classical method.*
 
 *a)* Symbol: :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 3C_3)`; simplicity 9; exactitude 5; 1 straight line, 3 circles.
-
-.. folio:: 0027
-   :page: p. 11
 
 *Another method.*
 
@@ -72,9 +67,6 @@ If one wishes to *erect an arbitrary perpendicular to a straight line (not drawn
 *To drop from a point* :g:`C` *external to a straight line (not drawn) given by two points* :g:`A` *and* :g:`B`, *a perpendicular upon its direction.*
 
 One draws :g:`A(AC)`, :g:`B(BC)`; the intersection of these two circles is the required perpendicular.
-
-.. folio:: 0028
-   :page: p. 12
 
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`; simplicity 9; exactitude 6; 1 straight line, 2 circles.
 

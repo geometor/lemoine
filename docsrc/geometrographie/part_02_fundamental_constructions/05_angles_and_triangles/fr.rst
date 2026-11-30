@@ -3,6 +3,7 @@
 :canonical_id: Probs. XI–XVI
 :order: 1
 :folio: 0023
+:folios: 0023, 0024, 0025
 
 .. _lemoine-05_angles_and_triangles-fr:
 .. _geometrographie-part-02-fr:
@@ -11,9 +12,6 @@
 
 Problèmes XI–XVI
 ================
-
-.. folio:: 0023
-   :page: p. 7
 
 **XI.** — *Par un point donné* :g:`B` *sur une droite* :g:`BC`, *tracer une seconde droite qui fasse avec la première un angle égal à un angle donné* :g:`DAE` [#f_0023_1]_.
 
@@ -42,9 +40,6 @@ Je trace :g:`OH` :math:`\mathrm{op.} : (2R_1 + R_2)`, l'angle :g:`HOA`, :g:`A` �
    \mathrm{Op.} : (2R_1 + 2R_2 + 8C_1 + 6C_3)\text{ ; simplicité 18 ; exactitude 10 ; 2 droites, 6 cercles}
 
 [#f_0023_3]_.
-
-.. folio:: 0024
-   :page: p. 8
 
 **XIII.** — *Construire un triangle connaissant un côté* :math:`a` *et les deux angles* :math:`xoy, x'o'y'` *adjacents au côté* :math:`a`.
 
@@ -87,9 +82,6 @@ A partir d'un point :g:`A` quelconque sur cette droite, je prends :math:`\mathrm
 simplifiant s'il y a lieu, et aussi parce que, étant loin de me douter alors que, à peu près *toutes* les constructions fondamentales données depuis *Euclide* dans les Géométries élémentaires étaient trop compliquées ; quelquefois un peu, quelquefois de moitié ; cette répétition apparente me permet de donner des constructions plus simples qui doivent devenir logiquement les constructions classiques. Il est étonnant que des questions didactiques aussi simples, placées au commencement de la Géométrie, soient insuffisamment étudiées après tant de générations ; aussi lorsque le hasard me conduisit à faire cette remarque, je fus très surpris, mais je me l'expliquai, parce que les géomètres, n'ayant pas de critérium à ce sujet, ne se sont occupés que de la simplicité de l'expression, de la liaison évidente d'un théorème avec une construction qu'ils indiquaient sans qu'ils aient systématiquement porté leur attention sur la partie pratique de l'exécution, et sur les conditions raisonnées de sa simplicité.
 
 Par exemple, dans un énoncé : *joindre les pôles de deux droites*, est aussi rapide à dire et forme une phrase aussi simple que : *joindre un point donné au sommet d'un angle*, et, le compas à la main, c'est fort différent, puisqu'il faut d'abord construire les pôles, etc.
-
-.. folio:: 0025
-   :page: p. 9
 
 Je trace :math:`o(\mathrm{AC})` :math:`\mathrm{op.} : (C_1 + C_3)`.
 

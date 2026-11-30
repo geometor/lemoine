@@ -3,15 +3,13 @@
 :canonical_id: Prob. XVIII
 :order: 3
 :folio: 0026
+:folios: 0026
 
 .. _lemoine-07_bisector_reflection_xviii-fr:
 .. _lemoine-fr-bisector-reflection:
 
 Problèmes XVIII et XVIII bis : Médiatrice, milieu et symétrique d'un point
 ==========================================================================
-
-.. folio:: 0026
-   :page: p. 10
 
 **XVIII.** — *Tracer une perpendiculaire en son milieu à une droite limitée par deux points, ou placer le milieu d'une longueur donnée.*
 
