@@ -51,8 +51,8 @@ The Four Parts
 Scholarly Apparatus
 -------------------
 
-* :doc:`concordance` — Canonical construction benchmarks comparing speculative textbook execution with Lemoine's *Géométrographie* (:math:`R_1, R_2, C_1, C_2, C_3`), Mascheroni (1797), and Poncelet–Steiner (1833).
-* :doc:`bibliography` — Primary treatises, archival witnesses, and modern constructive literature.
+* :doc:`/concordance/index` — Canonical construction benchmarks comparing speculative textbook execution with Lemoine's *Géométrographie* (:math:`R_1, R_2, C_1, C_2, C_3`), Mascheroni (1797), and Poncelet–Steiner (1833).
+* :doc:`/bibliography/index` — Primary treatises, archival witnesses, and modern constructive literature.
 * :doc:`people/index` — Biographical register of geometers from Euclid to Lemoine, Brocard, and Tarry.
 * :doc:`glossary` — Operational and constructive geometric terminology.
 

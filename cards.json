@@ -512,21 +512,71 @@
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/altshiller-court-1952": {
+      "id": "concordance/altshiller-court-1952",
+      "docname": "concordance/altshiller-court-1952",
+      "type": "reference",
+      "title": "Altshiller Court 1952",
+      "url": "https://geometor.github.io/lemoine/concordance/altshiller-court-1952.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern Geometry of the Triangle and the Circle Nathan Altshiller-Court (1952) — College Geometry: An Introduction to the Modern…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Altshiller Court 1952",
+      "facets": {
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "altshiller_court_1952"
+      },
+      "labels": [
+        "cite-altshiller-court-1952"
+      ]
+    },
+    "concordance/hoenen-1954": {
+      "id": "concordance/hoenen-1954",
+      "docname": "concordance/hoenen-1954",
+      "type": "reference",
+      "title": "Hoenen 1954",
+      "url": "https://geometor.github.io/lemoine/concordance/hoenen-1954.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Peter H. J. Hoenen, S.J. (1954) — De Noetica Geometriae: Origine Theoriae Cognitionis Peter H. J. Hoenen, S.J. (1954) — De Noetica Geometriae: Origine Theoriae Cognitionis Analecta Gregoriana, Vol. 63.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Hoenen 1954",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/lemoine/concordance.html",
+      "url": "https://geometor.github.io/lemoine/concordance/",
       "kicker": "GEOMETOR • lemoine",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following lemoine.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "lemoine-concordance",
-        "cite-altshiller-court-1952",
-        "cite-hoenen-1954"
+        "lemoine-concordance"
       ]
     },
     "geometrographie/concordance": {
@@ -3828,6 +3878,9 @@
           "French"
         ]
       },
+      "bib": {
+        "citation_key": "lemoine_1902_geometrographie"
+      },
       "labels": [
         "source-lemoine-1902-geometrographie"
       ]
@@ -3869,9 +3922,9 @@
     "cite-poncelet-1822": "bibliography/poncelet-1822",
     "cite-proclus-in-euclidem": "bibliography/proclus-in-euclidem",
     "cite-steiner-1833": "bibliography/steiner-1833",
-    "lemoine-concordance": "concordance",
-    "cite-altshiller-court-1952": "concordance",
-    "cite-hoenen-1954": "concordance",
+    "cite-altshiller-court-1952": "concordance/altshiller-court-1952",
+    "cite-hoenen-1954": "concordance/hoenen-1954",
+    "lemoine-concordance": "concordance/index",
     "concordance": "geometrographie/concordance",
     "concordance-line-two-points": "geometrographie/concordance",
     "concordance-transfer-segment": "geometrographie/concordance",
