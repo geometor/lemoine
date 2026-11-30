@@ -1,5 +1,6 @@
 :navigation: header
 :order: 6
+:type: apparatus
 :nav_title: Bibliography
 
 .. _bibliography:
