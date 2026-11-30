@@ -1,4 +1,5 @@
 :navigation: footer
+:type: apparatus
 :nav_title: Glossary
 
 .. _glossary:

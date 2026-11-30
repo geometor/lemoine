@@ -35,8 +35,10 @@ Functions
 
 .. autoapisummary::
 
+   geometor.lemoine.assemble.collect_frontmatter_folios
    geometor.lemoine.assemble.collect_edition_folios
    geometor.lemoine.assemble.inject_provenance_into_notes
+   geometor.lemoine.assemble.compile_title_fr_rst
    geometor.lemoine.assemble.assemble_edition
    geometor.lemoine.assemble.main
 
@@ -56,6 +58,11 @@ Module Contents
    :value: '.. END_FOLIO_PROVENANCE'
 
 
+.. py:function:: collect_frontmatter_folios(repo_root: pathlib.Path) -> list[photon_platform.publish.folio_assemble.FolioRecord]
+
+   Load all transcribed frontmatter folios (half-titles, imprint, 1893 title page).
+
+
 .. py:function:: collect_edition_folios(repo_root: pathlib.Path) -> dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]
 
    Load all transcribed body folios and group them by canonical unit ID.
@@ -66,9 +73,14 @@ Module Contents
    Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
 
 
+.. py:function:: compile_title_fr_rst(frontmatter_folios: list[photon_platform.publish.folio_assemble.FolioRecord]) -> str
+
+   Compile ``docsrc/geometrographie/title-fr.rst`` from vetted 1893 French frontmatter folios.
+
+
 .. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
 
-   Audit and compile all 25 French leaves of *La Géométrographie* (1893).
+   Audit and compile frontmatter, apparatus, and all 25 French leaves of *La Géométrographie* (1893).
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

@@ -72,7 +72,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/lemoine/changelog.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "changed: Adopted photon-platform/publish v0.9.0–v0.10.0 across all 11 diagram manifests and src/geometor/lemoine/assemble.py: replaced all 11 routine diagram PNGs in docsrc/geometrographie/ with calibrated .euclid-graphic .g1.svg vectors…",
+      "description": "changed: Replaced the manual Table of Contents .. list-table:: and duplicate Treatise Parts hidden toctree in docsrc/geometrographie/index.rst with a .. collection:: (:sort: order) rendering cards for Parts I–IV, migrated the book root…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
@@ -80,7 +80,7 @@
     "geometrographie/bibliography": {
       "id": "geometrographie/bibliography",
       "docname": "geometrographie/bibliography",
-      "type": "article",
+      "type": "apparatus",
       "title": "Bibliography",
       "url": "https://geometor.github.io/lemoine/geometrographie/bibliography.html",
       "kicker": "GEOMETOR • lemoine",
@@ -115,7 +115,7 @@
     "geometrographie/concordance": {
       "id": "geometrographie/concordance",
       "docname": "geometrographie/concordance",
-      "type": "article",
+      "type": "apparatus",
       "title": "Dual Minimal-Instrument Concordance",
       "url": "https://geometor.github.io/lemoine/geometrographie/concordance.html",
       "kicker": "GEOMETOR • lemoine",
@@ -156,7 +156,7 @@
     "geometrographie/glossary": {
       "id": "geometrographie/glossary",
       "docname": "geometrographie/glossary",
-      "type": "article",
+      "type": "apparatus",
       "title": "Glossary",
       "url": "https://geometor.github.io/lemoine/geometrographie/glossary.html",
       "kicker": "GEOMETOR • lemoine",
@@ -201,7 +201,7 @@
       "subtitle": "La Géométrographie, ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)",
       "kicker": "GEOMETOR • lemoine",
       "hero_kicker": "AFAS Pau 1892 / Paris 1893 & Scientia 1902 · 4 Parts · 25 Atomic Leaves",
-      "description": "Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11.",
+      "description": "Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11 calibrated archival diagrams.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg",
@@ -2838,7 +2838,7 @@
     "geometrographie/people/index": {
       "id": "geometrographie/people/index",
       "docname": "geometrographie/people/index",
-      "type": "article",
+      "type": "apparatus",
       "title": "People",
       "url": "https://geometor.github.io/lemoine/geometrographie/people/",
       "kicker": "GEOMETOR • lemoine",
@@ -3182,7 +3182,7 @@
       "url": "https://geometor.github.io/lemoine/geometrographie/title-fr.html",
       "subtitle": "Ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)",
       "kicker": "GEOMETOR • lemoine",
-      "description": "« La Géométrographie a pour but d’évaluer d’une façon précise la simplicité et l’exactitude des constructions géométriques, et de substituer aux constructions spéculatives habituelles des constructions véritablement géométrographiques. »…",
+      "description": "L’ART DES CONSTRUCTIONS GÉOMÉTRIQUES.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "La Géométrographie",
@@ -3244,6 +3244,27 @@
       "image_alt": "Release v0.2.1 — Vector-First Graphic Curation",
       "facets": {
         "date": "2026-11-30 08:45:00"
+      }
+    },
+    "log/26.334-100700/index": {
+      "id": "log/26.334-100700/index",
+      "docname": "log/26.334-100700/index",
+      "type": "log",
+      "title": "Release v0.2.2 — Book Root Collection & Resource-Assembled Frontmatter",
+      "url": "https://geometor.github.io/lemoine/log/26.334-100700/",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "geometor-lemoine v0.2.2 replaces the manual Table of Contents at the opening of Geometrography with a canonical .. collection:: of Parts I–IV, marks all compiled apparatus pages :type: apparatus, and assembles title-fr.rst directly from…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Release v0.2.2 — Book Root Collection & Resource-Assembled Frontmatter",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.334-100700",
+        "tags": [
+          "scriptorium",
+          "collection",
+          "release"
+        ]
       }
     },
     "log/index": {
