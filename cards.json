@@ -65,6 +65,441 @@
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Textual Stemma & Archival Provenance"
     },
+    "bibliography/adler-1890": {
+      "id": "bibliography/adler-1890",
+      "docname": "bibliography/adler-1890",
+      "type": "reference",
+      "title": "Zur Theorie der Mascheronischen Constructionen / Theorie der geometrischen Konstruktionen",
+      "url": "https://geometor.github.io/lemoine/bibliography/adler-1890.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "August Adler (1890 / 1906) — Zur Theorie der Mascheronischen Constructionen / Theorie der geometrischen Konstruktionen Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Math.-Naturwiss.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Zur Theorie der Mascheronischen Constructionen / Theorie der geometrischen Konstruktionen",
+      "facets": {
+        "author": "August Adler",
+        "year": "1890",
+        "year_sort": 1890,
+        "year_display": "1890",
+        "edition_year": "1906"
+      },
+      "bib": {
+        "citation_key": "adler_1890"
+      },
+      "labels": [
+        "cite-adler-1890"
+      ]
+    },
+    "bibliography/carette-1798": {
+      "id": "bibliography/carette-1798",
+      "docname": "bibliography/carette-1798",
+      "type": "reference",
+      "title": "Géométrie du compas, par L. Mascheroni",
+      "url": "https://geometor.github.io/lemoine/bibliography/carette-1798.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Antoine-Michel Carette (trans.) (1798) — Géométrie du compas, par L. Mascheroni xvi + 263 pp., 14 folding plates. Duprat, Libraire pour les Mathématiques, Paris. French translation through which Lemoine and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Géométrie du compas, par L. Mascheroni",
+      "facets": {
+        "author": "Antoine-Michel Carette (trans.)",
+        "year": "1798",
+        "year_sort": 1798,
+        "year_display": "1798"
+      },
+      "bib": {
+        "citation_key": "carette_1798"
+      },
+      "labels": [
+        "cite-carette-1798"
+      ]
+    },
+    "bibliography/euclid-heath": {
+      "id": "bibliography/euclid-heath",
+      "docname": "bibliography/euclid-heath",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/lemoine/bibliography/euclid-heath.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Euclid (trans. Sir Thomas L. Heath) (1908 / 1926) — The Thirteen Books of Euclid’s Elements 3 vols. (Books I–XIII); GEOMETOR Digital Scriptorium Edition (geometor/euclid & geometor/elements). Cambridge…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid (trans. Sir Thomas L. Heath)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_heath"
+      },
+      "labels": [
+        "cite-euclid-heath"
+      ]
+    },
+    "bibliography/fazzari-1901": {
+      "id": "bibliography/fazzari-1901",
+      "docname": "bibliography/fazzari-1901",
+      "type": "reference",
+      "title": "La Geometria del Compasso: Nuova edizione con prefazione e note",
+      "url": "https://geometor.github.io/lemoine/bibliography/fazzari-1901.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Lorenzo Mascheroni (ed. Gaetano Fazzari) (1901) — La Geometria del Compasso: Nuova edizione con prefazione e note Prefazione pp. v–xvi; Testo pp. 1–152. Casa Editrice ‘Era Nova’, Palermo. Scholarly Italian…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "La Geometria del Compasso: Nuova edizione con prefazione e note",
+      "facets": {
+        "author": "Lorenzo Mascheroni (ed. Gaetano Fazzari)",
+        "year": "1901",
+        "year_sort": 1901,
+        "year_display": "1901"
+      },
+      "bib": {
+        "citation_key": "fazzari_1901"
+      },
+      "labels": [
+        "cite-fazzari-1901"
+      ]
+    },
+    "bibliography/hilbert-1899": {
+      "id": "bibliography/hilbert-1899",
+      "docname": "bibliography/hilbert-1899",
+      "type": "reference",
+      "title": "Grundlagen der Geometrie",
+      "url": "https://geometor.github.io/lemoine/bibliography/hilbert-1899.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "David Hilbert (1899) — Grundlagen der Geometrie Siebentes Kapitel: Die geometrischen Konstruktionen auf Grund der Axiome I–IV (§§ 36–39). B. G. Teubner, Leipzig. Algebraic characterization (pythagorean vs.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Grundlagen der Geometrie",
+      "facets": {
+        "author": "David Hilbert",
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/lemoine/bibliography/",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Works cited and referenced inside the original treatises (through 1912).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography"
+      ]
+    },
+    "bibliography/lemoine-1873": {
+      "id": "bibliography/lemoine-1873",
+      "docname": "bibliography/lemoine-1873",
+      "type": "reference",
+      "title": "Sur quelques propriétés d’un point remarquable du triangle",
+      "url": "https://geometor.github.io/lemoine/bibliography/lemoine-1873.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Émile Lemoine (1873) — Sur quelques propriétés d’un point remarquable du triangle Association Française pour l’Avancement des Sciences (Congrès de Lyon), Comptes Rendus, pp. 90–95. Secrétariat de l’AFAS, Paris.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Sur quelques propriétés d’un point remarquable du triangle",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873"
+      },
+      "bib": {
+        "citation_key": "lemoine_1873"
+      },
+      "labels": [
+        "cite-lemoine-1873"
+      ]
+    },
+    "bibliography/lemoine-1888": {
+      "id": "bibliography/lemoine-1888",
+      "docname": "bibliography/lemoine-1888",
+      "type": "reference",
+      "title": "De la mesure de la simplicité dans les sciences mathématiques (Note sur une manière d’évaluer la simplicité des constructions",
+      "url": "https://geometor.github.io/lemoine/bibliography/lemoine-1888.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Émile Lemoine (1888) — De la mesure de la simplicité dans les sciences mathématiques (Note sur une manière d’évaluer la simplicité des constructions géométriques) AFAS, Compte Rendu de la 17e Session (Congrès…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "De la mesure de la simplicité dans les sciences mathématiques (Note sur une manière d’évaluer la simplicité des constructions",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1888",
+        "year_sort": 1888,
+        "year_display": "1888"
+      },
+      "bib": {
+        "citation_key": "lemoine_1888"
+      },
+      "labels": [
+        "cite-lemoine-1888"
+      ]
+    },
+    "bibliography/lemoine-1892": {
+      "id": "bibliography/lemoine-1892",
+      "docname": "bibliography/lemoine-1892",
+      "type": "reference",
+      "title": "La Géométrographie ou l’Art des constructions géométriques",
+      "url": "https://geometor.github.io/lemoine/bibliography/lemoine-1892.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Émile Lemoine (1892 / 1893) — La Géométrographie ou l’Art des constructions géométriques AFAS, Compte Rendu de la 21e Session (Congrès de Pau, septembre 1892), Seconde Partie, pp. 36–100; tirage à part pp. 1–66.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "La Géométrographie ou l’Art des constructions géométriques",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1892",
+        "year_sort": 1892,
+        "year_display": "1892",
+        "edition_year": "1893"
+      },
+      "bib": {
+        "citation_key": "lemoine_1892"
+      },
+      "labels": [
+        "cite-lemoine-1892"
+      ]
+    },
+    "bibliography/lemoine-1895": {
+      "id": "bibliography/lemoine-1895",
+      "docname": "bibliography/lemoine-1895",
+      "type": "reference",
+      "title": "Étude sur le triangle et sur certains points de Géométrographie",
+      "url": "https://geometor.github.io/lemoine/bibliography/lemoine-1895.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Émile Lemoine (1895) — Étude sur le triangle et sur certains points de Géométrographie Proceedings of the Edinburgh Mathematical Society, Vol. 13, pp. 2–25. Williams & Norgate, Edinburgh. Extends Géométrographie…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Étude sur le triangle et sur certains points de Géométrographie",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895"
+      },
+      "bib": {
+        "citation_key": "lemoine_1895"
+      },
+      "labels": [
+        "cite-lemoine-1895"
+      ]
+    },
+    "bibliography/lemoine-1902": {
+      "id": "bibliography/lemoine-1902",
+      "docname": "bibliography/lemoine-1902",
+      "type": "reference",
+      "title": "Géométrographie, ou Art des constructions géométriques",
+      "url": "https://geometor.github.io/lemoine/bibliography/lemoine-1902.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Émile Lemoine (1902) — Géométrographie, ou Art des constructions géométriques Collection Scientia, Série Physico-Mathématique, n° 18, 88 pp.. C. Naud, Éditeur, Paris. Definitive monograph synthesizing the Pau…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Géométrographie, ou Art des constructions géométriques",
+      "facets": {
+        "author": "Émile Lemoine",
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "bibliography/mackay-1893": {
+      "id": "bibliography/mackay-1893",
+      "docname": "bibliography/mackay-1893",
+      "type": "reference",
+      "title": "The Geometrography of Euclid’s Problems",
+      "url": "https://geometor.github.io/lemoine/bibliography/mackay-1893.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "John Sturgeon Mackay (1893 / 1894) — The Geometrography of Euclid’s Problems Proceedings of the Edinburgh Mathematical Society, Vol. 12, pp. 2–16. Williams & Norgate, Edinburgh. First systematic English-language…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "The Geometrography of Euclid’s Problems",
+      "facets": {
+        "author": "John Sturgeon Mackay",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1894"
+      },
+      "bib": {
+        "citation_key": "mackay_1893"
+      },
+      "labels": [
+        "cite-mackay-1893"
+      ]
+    },
+    "bibliography/mascheroni-1797": {
+      "id": "bibliography/mascheroni-1797",
+      "docname": "bibliography/mascheroni-1797",
+      "type": "reference",
+      "title": "La Geometria del Compasso",
+      "url": "https://geometor.github.io/lemoine/bibliography/mascheroni-1797.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Lorenzo Mascheroni (1797 (Anno V della Repubblica Francese)) — La Geometria del Compasso Libri I–XII, §§ 1–213, 18 plates (Figs. 1–108). Eredi di Pietro Galeazzi, Pavia. Classic compass-only treatise proving…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "La Geometria del Compasso",
+      "facets": {
+        "author": "Lorenzo Mascheroni",
+        "year": "1797",
+        "year_sort": 1797,
+        "year_display": "1797"
+      },
+      "bib": {
+        "citation_key": "mascheroni_1797"
+      },
+      "labels": [
+        "cite-mascheroni-1797"
+      ]
+    },
+    "bibliography/mohr-1672": {
+      "id": "bibliography/mohr-1672",
+      "docname": "bibliography/mohr-1672",
+      "type": "reference",
+      "title": "Euclides Danicus, Bestaende udi Too Deele",
+      "url": "https://geometor.github.io/lemoine/bibliography/mohr-1672.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Georg Mohr (1672) — Euclides Danicus, Bestaende udi Too Deele Parts I–II, 36 pp. (republished with German translation by J. Hjelmslev, Copenhagen: Høst & Søn, 1928). Jacob van Velsen, Amsterdam. Earliest…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Euclides Danicus, Bestaende udi Too Deele",
+      "facets": {
+        "author": "Georg Mohr",
+        "year": "1672",
+        "year_sort": 1672,
+        "year_display": "1672",
+        "edition_year": "1928"
+      },
+      "bib": {
+        "citation_key": "mohr_1672"
+      },
+      "labels": [
+        "cite-mohr-1672"
+      ]
+    },
+    "bibliography/pappus-synagoge": {
+      "id": "bibliography/pappus-synagoge",
+      "docname": "bibliography/pappus-synagoge",
+      "type": "reference",
+      "title": "Synagoge (Mathematical Collection), Book VII: On the Domain of Analysis",
+      "url": "https://geometor.github.io/lemoine/bibliography/pappus-synagoge.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Pappus of Alexandria (c. 340 CE) — Synagoge (Mathematical Collection), Book VII: On the Domain of Analysis ed. Friedrich Hultsch (1876–1878); ed. & trans. Alexander Jones (Springer, 1986). Weidmann, Berlin /…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Synagoge (Mathematical Collection), Book VII: On the Domain of Analysis",
+      "facets": {
+        "author": "Pappus of Alexandria",
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1986"
+      },
+      "bib": {
+        "citation_key": "pappus_synagoge"
+      },
+      "labels": [
+        "cite-pappus-synagoge"
+      ]
+    },
+    "bibliography/poncelet-1822": {
+      "id": "bibliography/poncelet-1822",
+      "docname": "bibliography/poncelet-1822",
+      "type": "reference",
+      "title": "Traité des propriétés projectives des figures",
+      "url": "https://geometor.github.io/lemoine/bibliography/poncelet-1822.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Jean-Victor Poncelet (1822) — Traité des propriétés projectives des figures Tome I, Section III, Chapitre III, §§ 351–358. Bachelier, Paris. First statement of the theorem that a single circle traced with its…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Traité des propriétés projectives des figures",
+      "facets": {
+        "author": "Jean-Victor Poncelet",
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822"
+      },
+      "bib": {
+        "citation_key": "poncelet_1822"
+      },
+      "labels": [
+        "cite-poncelet-1822"
+      ]
+    },
+    "bibliography/proclus-in-euclidem": {
+      "id": "bibliography/proclus-in-euclidem",
+      "docname": "bibliography/proclus-in-euclidem",
+      "type": "reference",
+      "title": "In primum Euclidis Elementorum librum commentarii",
+      "url": "https://geometor.github.io/lemoine/bibliography/proclus-in-euclidem.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Proclus Diadochus (c. 470 CE) — In primum Euclidis Elementorum librum commentarii ed. Gottfried Friedlein (1873); trans. Glenn R. Morrow (Princeton University Press, 1970). B. G. Teubner, Leipzig. Classical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "In primum Euclidis Elementorum librum commentarii",
+      "facets": {
+        "author": "Proclus Diadochus",
+        "year": "470",
+        "year_sort": 470,
+        "year_label": "ca. 470 CE",
+        "year_display": "ca. 470 CE",
+        "edition_year": "1970"
+      },
+      "bib": {
+        "citation_key": "proclus_in_euclidem"
+      },
+      "labels": [
+        "cite-proclus-in-euclidem"
+      ]
+    },
+    "bibliography/steiner-1833": {
+      "id": "bibliography/steiner-1833",
+      "docname": "bibliography/steiner-1833",
+      "type": "reference",
+      "title": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf",
+      "url": "https://geometor.github.io/lemoine/bibliography/steiner-1833.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Jakob Steiner (1833) — Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf höheren Unterrichts-Anstalten und zur praktischen Benutzung §§…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Die geometrischen Constructionen, ausgeführt mittelst der geraden Linie und Eines festen Kreises, als Lehrgegenstand auf",
+      "facets": {
+        "author": "Jakob Steiner",
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833",
+        "edition_year": "1895"
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -77,39 +512,21 @@
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
     },
-    "geometrographie/bibliography": {
-      "id": "geometrographie/bibliography",
-      "docname": "geometrographie/bibliography",
-      "type": "apparatus",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/lemoine/geometrographie/bibliography.html",
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/lemoine/concordance.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, Math.-Naturwiss. Classe, Bd. 99, Abt. IIa, pp. 910–916; Sammlung Göschen Nr. 301. K.-K. Hof- und Staatsdruckerei, Vienna / G. J. Göschen, Leipzig.",
-      "description_source": "fallback",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following lemoine.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image_alt": "Bibliography",
+      "image_alt": "Concordance",
       "labels": [
-        "bibliography",
-        "cite-adler-1890",
+        "lemoine-concordance",
         "cite-altshiller-court-1952",
-        "cite-carette-1798",
-        "cite-euclid-heath",
-        "cite-fazzari-1901",
-        "cite-hilbert-1899",
-        "cite-hoenen-1954",
-        "cite-kimberling-etc",
-        "cite-lemoine-1873",
-        "cite-lemoine-1888",
-        "cite-lemoine-1892",
-        "cite-lemoine-1895",
-        "cite-lemoine-1902",
-        "cite-mackay-1893",
-        "cite-mascheroni-1797",
-        "cite-mohr-1672",
-        "cite-pappus-synagoge",
-        "cite-poncelet-1822",
-        "cite-proclus-in-euclidem",
-        "cite-steiner-1833"
+        "cite-hoenen-1954"
       ]
     },
     "geometrographie/concordance": {
@@ -3365,6 +3782,30 @@
         "sources"
       ]
     },
+    "sources/kimberling-etc": {
+      "id": "sources/kimberling-etc",
+      "docname": "sources/kimberling-etc",
+      "type": "source_record",
+      "title": "Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/lemoine/sources/kimberling-etc.html",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Clark Kimberling (1998–) — Encyclopedia of Triangle Centers (ETC) X(1) Incenter, X(2) Centroid, X(3) Circumcenter, X(6) Symmedian/Lemoine Point, X(7) Gergonne, X(8) Nagel, X(10) Spieker, X(98) Tarry, X(99)…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers (ETC)",
+      "facets": {
+        "author": "Clark Kimberling",
+        "year": "1998",
+        "year_sort": 1998,
+        "year_display": "1998"
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
     "sources/lemoine-1902-geometrographie": {
       "id": "sources/lemoine-1902-geometrographie",
       "docname": "sources/lemoine-1902-geometrographie",
@@ -3410,27 +3851,27 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
-    "bibliography": "geometrographie/bibliography",
-    "cite-adler-1890": "geometrographie/bibliography",
-    "cite-altshiller-court-1952": "geometrographie/bibliography",
-    "cite-carette-1798": "geometrographie/bibliography",
-    "cite-euclid-heath": "geometrographie/bibliography",
-    "cite-fazzari-1901": "geometrographie/bibliography",
-    "cite-hilbert-1899": "geometrographie/bibliography",
-    "cite-hoenen-1954": "geometrographie/bibliography",
-    "cite-kimberling-etc": "geometrographie/bibliography",
-    "cite-lemoine-1873": "geometrographie/bibliography",
-    "cite-lemoine-1888": "geometrographie/bibliography",
-    "cite-lemoine-1892": "geometrographie/bibliography",
-    "cite-lemoine-1895": "geometrographie/bibliography",
-    "cite-lemoine-1902": "geometrographie/bibliography",
-    "cite-mackay-1893": "geometrographie/bibliography",
-    "cite-mascheroni-1797": "geometrographie/bibliography",
-    "cite-mohr-1672": "geometrographie/bibliography",
-    "cite-pappus-synagoge": "geometrographie/bibliography",
-    "cite-poncelet-1822": "geometrographie/bibliography",
-    "cite-proclus-in-euclidem": "geometrographie/bibliography",
-    "cite-steiner-1833": "geometrographie/bibliography",
+    "cite-adler-1890": "bibliography/adler-1890",
+    "cite-carette-1798": "bibliography/carette-1798",
+    "cite-euclid-heath": "bibliography/euclid-heath",
+    "cite-fazzari-1901": "bibliography/fazzari-1901",
+    "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "bibliography": "bibliography/index",
+    "cite-lemoine-1873": "bibliography/lemoine-1873",
+    "cite-lemoine-1888": "bibliography/lemoine-1888",
+    "cite-lemoine-1892": "bibliography/lemoine-1892",
+    "cite-lemoine-1895": "bibliography/lemoine-1895",
+    "cite-lemoine-1902": "bibliography/lemoine-1902",
+    "cite-mackay-1893": "bibliography/mackay-1893",
+    "cite-mascheroni-1797": "bibliography/mascheroni-1797",
+    "cite-mohr-1672": "bibliography/mohr-1672",
+    "cite-pappus-synagoge": "bibliography/pappus-synagoge",
+    "cite-poncelet-1822": "bibliography/poncelet-1822",
+    "cite-proclus-in-euclidem": "bibliography/proclus-in-euclidem",
+    "cite-steiner-1833": "bibliography/steiner-1833",
+    "lemoine-concordance": "concordance",
+    "cite-altshiller-court-1952": "concordance",
+    "cite-hoenen-1954": "concordance",
     "concordance": "geometrographie/concordance",
     "concordance-line-two-points": "geometrographie/concordance",
     "concordance-transfer-segment": "geometrographie/concordance",
@@ -3673,6 +4114,7 @@
     "geometrographie-summary": "geometrographie/summary",
     "geometrographie-title-fr": "geometrographie/title-fr",
     "sources": "sources/index",
+    "cite-kimberling-etc": "sources/kimberling-etc",
     "source-lemoine-1902-geometrographie": "sources/lemoine-1902-geometrographie",
     "usage": "usage/index"
   }

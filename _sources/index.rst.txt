@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <geometrographie/people/index>` — Profiles of Émile Lemoine, Henri Brocard, Gaston Tarry, Lorenzo Mascheroni, and Jakob Steiner
-      * :doc:`Bibliography <geometrographie/bibliography>` — 1892 Pau, 1893 Paris, and 1902 *Scientia* witnesses
+      * :doc:`Bibliography </bibliography/index>` — 1892 Pau, 1893 Paris, and 1902 *Scientia* witnesses
       * :doc:`Concordance <geometrographie/concordance>` & :doc:`Glossary <geometrographie/glossary>` — Simplicity benchmarks and operational lexicon
 
    .. container:: home-col
@@ -72,3 +72,5 @@ Reference & Project
    usage/index
    log/index
    modules/index
+   concordance
+   bibliography/index
