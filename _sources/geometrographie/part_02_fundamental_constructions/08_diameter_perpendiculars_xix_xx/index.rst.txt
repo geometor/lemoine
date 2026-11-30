@@ -53,10 +53,6 @@ I trace :g:`C'C` :math:`\mathrm{op.} : (2R_1 + R_2)`.
 
 Symbol: :math:`\mathrm{op.} : (4R_1 + 2R_2 + C_1 + C_3)`; simplicity 8; exactitude 5; 2 straight lines, 1 circle.
 
-.. picture:: /_static/figures/fig_perpendicular_external.svg
-   :alt: Lemoine Problem XX perpendiculars: reflection method (S = 9) and Thales single-circle method (S = 8)
-   :caption: Problem XX: External perpendicular via compass reflection AA' (S = 9, 2 circles) and boundary perpendicular AD via Thales's single circle O(OA) (S = 8, 1 circle).
-
 REMARK. — This method *b* which is classically given for the case where the straight line :g:`AB` cannot be produced beyond :g:`A` is simpler than the general classical method *a* given when :g:`C` is arbitrary on :g:`AB`; *b* must therefore always be employed, and there is no need to separate the case where :g:`C` falls at :g:`A`,
 
 :g:`A` being the extremity of :g:`AB` when that position is imposed by the dimensions of the drawing.

@@ -9,8 +9,6 @@
 Principes de Géométrographie et division simultanée en 1/10 et 1/15
 ===================================================================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (Texte français de référence, pp. 36–39, fols. ``0052–0055``)
-
 .. folio:: 0052
    :page: p. 36
 
@@ -21,8 +19,7 @@ ces principes ; les voici :
 1° *Dans chaque construction, ne tracer aucune ligne inutile, c'est-à-dire employer, quand on le*
 *peut, soit les lignes tracées de la figure donnée, soit celles déjà tracées dans le cours de la construction.*
 
-COROLLAIRE :
-tracer, quand cela se peut, tous les cercles d'une ouverture de compas prise lorsque leurs centres sont placés, quoique
+COROLLAIRE : tracer, quand cela se peut, tous les cercles d'une ouverture de compas prise lorsque leurs centres sont placés, quoique
 le tracé de ces cercles ne se présente que plus tard dans le développement logique de la solution ; il faut
 donc, ainsi que nous l'avons déjà dit, que l'on fasse l'étude préalable de la question par une sorte de croquis
 raisonné de la construction.
@@ -66,16 +63,13 @@ ou des valeurs du nombre :math:`n` et qui donneraient un meilleur résultat prat
 Supposons, par exemple, que nous
 ayions à tracer une droite qui soit le :math:`\frac{1}{10}` de :g:`BC` et, en même temps, une droite qui soit le :math:`\frac{1}{15}`
 de :g:`BC`. Par la construction XXXI je construis :math:`B_1 C_1` qui soit le :math:`\frac{1}{5}` de :g:`BC` :math:`\mathrm{op.} : (2R_1 + 2R_2 + 11C_1 + 13C_3)`,
-et pour avoir le :math:`\frac{1}{15}` de :g:`BC`, je n'ai qu'à diviser :math:`B_1 C_1` au point :g:`N'` entre :math:`B_1` et :math:`C_1`
-
-.. folio:: 0054
-   :page: p. 38
-
-de façon
-que :math:`\frac{N'C_1}{B_1 N} = \frac{1}{2}` ; :math:`N'C_1` sera :math:`\frac{BC}{15}`. Je peux, pour diviser :math:`B_1 C_1` dans le rapport de 1 à 2,
+et pour avoir le :math:`\frac{1}{15}` de :g:`BC`, je n'ai qu'à diviser :math:`B_1 C_1` au point :g:`N'` entre :math:`B_1` et :math:`C_1` de façon que :math:`\frac{N'C_1}{B_1 N} = \frac{1}{2}` ; :math:`N'C_1` sera :math:`\frac{BC}{15}`. Je peux, pour diviser :math:`B_1 C_1` dans le rapport de 1 à 2,
 employer le procédé suivant plus simple que le procédé général donné pour diviser une droite donnée dans un rapport donné.
 Par :math:`B_1` je mène une droite quelconque :math:`B_1 A'` et sur :math:`B_1 A'` je marque un point quelconque :g:`M'` en prenant :math:`B_1 M' = M'A'` :math:`\mathrm{op.} : (R_1 + R_2 + C_1 + C_2 + C_3)` ;
 je prends le symétrique :g:`A''` de :g:`A'` par rapport à :math:`C_1` et je trace :math:`A'' M'` qui coupe :math:`B_1 C_1` en :g:`N'` :math:`\mathrm{op.} : (4R_1 + 3R_2 + 2C_1 + C_3)`.
+
+.. folio:: 0054
+   :page: p. 38
 
 En tout : :math:`\mathrm{op.} : (5R_1 + 3R_2 + 3C_1 + C_2 + 2C_3)` pour diviser :math:`B_1 C_1` en :g:`N'` dans le rapport de 2 à 1. J'aurai ainsi obtenu le :math:`\frac{1}{10}` et le :math:`\frac{1}{15}` de :g:`BC`
 par le symbole :
@@ -103,11 +97,7 @@ en me servant des cercles :g:`A(BC)`, :g:`C'(BC)` pour avoir :g:`H`, et décriva
 :g:`AC'` en :g:`F` ; :g:`HD` coupant :g:`B'` en :g:`G` ; :g:`ED`, :g:`GF` qui se coupent en :g:`I` ; :g:`DI` qui coupe :g:`AB'` en :g:`K`, :g:`AC'` en :g:`L` :math:`\mathrm{op.} : (10R_1 + 5R_2)` ;
 on a :math:`KG = \frac{1}{15}\,BC`, :math:`KE = \frac{1}{10}\,BC`.
 
-En tout :
-
-.. math::
-
-   \mathrm{op.} : \left(18R_1 + 9R_2 + 4C_1 + C_2 + 3C_3\right) ; \quad \text{simplicité } 35 ; \quad \text{exactitude } 23 ; \quad 9\text{ droites}, 3\text{ cercles}.
+En tout : :math:`\mathrm{op.} : (18R_1 + 9R_2 + 4C_1 + C_2 + 3C_3)` ; simplicité 35 ; exactitude 23 ; 9 droites, 3 cercles.
 
 Soit :g:`M` le point où :g:`GF` coupe :g:`B'C'`.
 

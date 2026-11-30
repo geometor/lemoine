@@ -9,8 +9,6 @@
 Problèmes XXXIII–XXXIV bis : Quatrième et troisième proportionnelles
 ====================================================================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (Texte français de référence, pp. 21–24, fols. ``0037–0040``)
-
 .. folio:: 0037
    :page: p. 21
 
@@ -25,7 +23,8 @@ Sur un des côtés et dans le même sens, je prends :math:`AB = M` ; :math:`AD =
 puis sur l'autre côté :math:`AC = P` . . . :math:`\mathrm{op.} : (9C_1 + 3C_3)`.
 
 Puis, par :g:`D` une parallèle à :g:`BC`,
-je mène cette parallèle (sans tracer :g:`BC`) par l'opération . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`.
+je mène cette parallèle (*sans tracer* :g:`BC`)
+par l'opération . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`.
 
 J'ai ainsi :
 
@@ -37,10 +36,9 @@ comme l'indiquent toutes les constructions classiques, j'aurais eu le symbole un
 
 :math:`\mathrm{Op.} : (4R_1 + 4R_2 + 13C_1 + 5C_3)` ; simplicité 26 ; exactitude 17 ; 4 droites, 5 cercles.
 
-*Mais il y a d'autres constructions qu'il faut employer*
-*de préférence parce qu'elles sont plus simples.*
+*Mais il y a d'autres constructions qu'il faut employer de préférence parce qu'elles sont plus simples.*
 
-*b)* Je trace (*fig.* 4) une droite quelconque . . . :math:`\mathrm{op.} : (R_2)`.
+*b)* Je trace (*fig. 4*) une droite quelconque . . . :math:`\mathrm{op.} : (R_2)`.
 
 Je prends sur cette droite :math:`RA = N` ; :math:`RB = P` . . . :math:`\mathrm{op.} : (5C_1 + C_2 + 2C_3)`.
 
@@ -61,11 +59,10 @@ Je trace la droite :g:`RCD` (:g:`D` sur le cercle passant par :g:`A` et :g:`B`) 
       :alt: Vectorisation interactive calibrée de la FIG. 4 (Problème XXXIII(b))
       :caption: FIG. 4 — Vectorisation calibrée : cercles passant par A, B, C donnant directement RD = NP/M.
 
-*c)* Je trace (*fig.* 5) une circonférence d'un rayon plus grand que la moitié de la plus grande
-des trois lignes :g:`M`, :g:`N`, :g:`P` . . . :math:`\mathrm{op.} : (C_3)`.
+*c)* Je trace (*fig. 5*) une circonférence d'un rayon plus grand que la moitié
+de la plus grande des trois lignes :g:`M`, :g:`N`, :g:`P` . . . :math:`\mathrm{op.} : (C_3)`.
 
-Je prends à partir d'un point quelconque :g:`R` de cette circonférence
-des cordes :g:`RA`, :g:`RB`, :g:`RC` égales respectivement à :g:`N`, :g:`P`, :g:`M`, :math:`\mathrm{op.} : (8C_1 + C_2 + 3C_3)`.
+Je prends à partir d'un point quelconque :g:`R` de cette circonférence des cordes :g:`RA`, :g:`RB`, :g:`RC` égales respectivement à :g:`N`, :g:`P`, :g:`M`, :math:`\mathrm{op.} : (8C_1 + C_2 + 3C_3)`.
 
 .. folio:: 0038
    :page: p. 22
@@ -116,8 +113,7 @@ mais sans que l'on y ait fait observer son défaut de généralité.
 Il est, du reste, fort intéressant
 de connaître les principales constructions *non générales* des problèmes fondamentaux de la construction, parce qu'on doit les appliquer
 à l'occasion, et aussi de connaître les solutions *générales* moins simples que celles que nous donnons ici,
-parce que, quand certaines lignes sont déjà tracées sur la figure, elles peuvent devenir les plus simples ;
-mais avant de les accepter pour établir le symbole d'une construction, il faut : pour les premières,
+parce que, quand certaines lignes sont déjà tracées sur la figure, elles peuvent devenir les plus simples ; mais avant de les accepter pour établir le symbole d'une construction, il faut : pour les premières,
 examiner si les conditions restrictives qu'elles exigent sont remplies ; pour les secondes, si leur emploi simplifie effectivement la construction.
 
 .. folio:: 0039
@@ -130,7 +126,7 @@ on suppose :math:`N = P`, on aura la construction cherchée.
 
 La construction *a)* donnera . . . :math:`\mathrm{op.} : (4R_1 + 4R_2 + 10C_1 + 4C_3)` ;
 
-La construction *b)* donnera . . . :math:`\mathrm{op.} : (2R_1 + 2R_2 + 9C_1 + C_2 + 6C_3)`,
+» *b)* » . . :math:`\mathrm{op.} : (2R_1 + 2R_2 + 9C_1 + C_2 + 6C_3)`,
 par une modification facile, en remplaçant le cercle passant en :g:`A` et en :g:`B` par un cercle tangent
 en :g:`A` à :g:`RA`, puisque :g:`A` et :g:`B` se confondent.
 
@@ -138,7 +134,7 @@ en :g:`A` à :g:`RA`, puisque :g:`A` et :g:`B` se confondent.
 
 Il suffira de prendre sur le cercle tracé au commencement de la construction, corde :math:`RA =` corde :math:`RB = N`,
 :g:`A` et :g:`B` étant pris de part et d'autre de :g:`R`, de prendre corde :math:`RC = M`,
-de tracer :g:`RC` qui coupera :g:`AB` en :g:`H`, :g:`RH` est la longueur cherchée [*]_ .
+de tracer :g:`RC` qui coupera :g:`AB` en :g:`H`, :g:`RH` est la longueur cherchée [#f_0039_1]_.
 
 *d)* Construction *non générale* puisqu'elle exige :math:`2N < M` ; on trouve . . . :math:`\mathrm{op.} : (6C_1 + C_2 + 4C_3)`.
 
@@ -158,11 +154,7 @@ on a :math:`CD = X`.
 
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 4C_1 + C_2 + 2C_3)` ; simplicité 10 ; exactitude 7 ; 1 droite, 2 cercles.
 
-.. [*] Cette construction donne le théorème suivant : *Si dans un triangle* :g:`ARC` *on mène du point* :g:`A`
-   *la perpendiculaire au rayon* :g:`OR` *du cercle circonscrit à* :g:`ARC`, *cette perpendiculaire coupera le côté* :g:`CR`
-   *en un point* :g:`H` *et l'on aura* :math:`AR^2 = RH \cdot RC`.
-
-**XXXIV bis.** — *Dans un triangle* :g:`ABC`, *construire les longueurs :*
+**XXXIV** :sup:`bis`. — *Dans un triangle* :g:`ABC`, *construire les longueurs :*
 
 :math:`\frac{b^2}{a}, \; \frac{c^2}{a}, \; \frac{c^2}{b}, \; \frac{a^2}{b}, \; \frac{a^2}{c}, \; \frac{b^2}{c}, \; \frac{bc}{a}, \; \frac{ca}{b}, \; \frac{ab}{c}`.
 
@@ -182,3 +174,9 @@ En faisant l'angle :math:`CAH = B`, :g:`H` étant dans le sens :g:`CB`,
 on aurait de même :math:`AH = \frac{bc}{a} = AK` ; :math:`CH = \frac{b^2}{a}`.
 
 On utilise fréquemment cette construction dans la géométrie du triangle.
+
+----
+
+.. [#f_0039_1] Cette construction donne le théorème suivant : *Si dans un triangle* :g:`ARC` *on mène du point* :g:`A`
+   *la perpendiculaire au rayon* :g:`OR` *du cercle circonscrit à* :g:`ARC`, *cette perpendiculaire coupera le côté* :g:`CR`
+   *en un point* :g:`H` *et l'on aura* :math:`AR^2 = RH \cdot RC`.

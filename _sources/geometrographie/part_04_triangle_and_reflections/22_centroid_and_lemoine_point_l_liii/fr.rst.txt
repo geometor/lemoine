@@ -10,8 +10,6 @@
 Problèmes L–LIII : Centre de gravité G, point de Lemoine K et droite de Lemoine
 ===============================================================================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (Texte français de référence, pp. 42–45, fols. ``0058–0061``)
-
 .. folio:: 0058
    :page: p. 42
 
@@ -86,11 +84,7 @@ Je trace la symédiane :g:`AA'` qui contient le point :g:`K` :math:`\mathrm{op.}
 Je trace l'autre symédiane :g:`BB'` en faisant une économie de :math:`C_1`
 :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 3C_3)`.
 
-En tout :
-
-.. math::
-
-   \mathrm{op.} : \left(4R_1 + 2R_2 + 13C_1 + 8C_3\right) ; \quad \text{simplicité } 27 ; \quad \text{exactitude } 17 ; \quad 2\text{ droites}, 8\text{ cercles}.
+En tout : :math:`\mathrm{op.} : (4R_1 + 2R_2 + 13C_1 + 8C_3)` ; simplicité 27 ; exactitude 17 ; 2 droites, 8 cercles.
 
 Si j'avais deux compas, je pourrais économiser
 :math:`\mathrm{op.} : (4C_1 + C_3)` et j'aurais pour symbole :
@@ -105,10 +99,6 @@ On voit par ce qui précède que : *l'on peut tracer une symédiane*
 .. math::
 
    \mathrm{Op.} : \left(2R_1 + R_2 + 7C_1 + 4C_3\right) ; \quad \text{simplicité } 14 ; \quad \text{exactitude } 9 ; \quad 1\text{ droite}, 4\text{ cercles}.
-
-.. picture:: /_static/figures/fig_lemoine_symmedian_x6.svg
-   :alt: Problème LI : construction du point de Lemoine K = X(6) par symédianes AK, BK (S = 27)
-   :caption: Problème LI : Point de Lemoine K = X(6) en 2 droites et 8 cercles (4R₁ + 2R₂ + 13C₁ + 8C₃, S = 27 contre S = 54).
 
 .. folio:: 0060
    :page: p. 44

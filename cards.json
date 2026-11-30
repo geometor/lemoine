@@ -67,7 +67,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/lemoine/changelog.html",
-      "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
+      "description": "added: Visually transcribed all 70 content folios of the 1893 Paris Gauthier-Villars edition (0011, 0013–0015, 0017–0082, pp. 1–66) from 300-DPI scans into resources/geometrographie/folios/<NNNN>.{rst,notes.rst}, generated…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
@@ -213,7 +213,7 @@
       "type": "fr",
       "title": "Introduction",
       "url": "https://geometor.github.io/lemoine/geometrographie/part_01_operations/01_introduction/fr.html",
-      "description": "ASSOCIATION FRANÇAISE POUR L’AVANCEMENT DES SCIENCES — Congrès de Pau, 1892. Séance du 16 septembre 1892.",
+      "description": "ASSOCIATION FRANÇAISE",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Introduction",
@@ -281,11 +281,11 @@
       "type": "fr",
       "title": "Exposition de la théorie de la simplicité et de l’exactitude",
       "url": "https://geometor.github.io/lemoine/geometrographie/part_01_operations/02_five_operations/fr.html",
-      "description": "Une construction exécutée avec la règle et le compas ne comporte que les opérations élémentaires suivantes :",
+      "description": "EXPOSITION DE LA THÉORIE DE LA SIMPLICITÉ ET DE L’EXACTITUDE =========================================",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_elementary_operations.svg",
-      "image_alt": "Schéma des cinq opérations élémentaires R1, R2, C1, C2, C3 de la Géométrographie",
+      "image_alt": "Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3",
       "labels": [
         "lemoine-02_five_operations-fr",
         "lemoine-fr-five-operations",
@@ -463,9 +463,23 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_elementary_operations.svg",
-      "image_alt": "Schéma des cinq opérations élémentaires R1, R2, C1, C2, C3 de la Géométrographie",
+      "image_alt": "Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3",
       "labels": [
         "geometrographie-part_01_operations"
+      ]
+    },
+    "geometrographie/part_01_operations/summary": {
+      "id": "geometrographie/part_01_operations/summary",
+      "docname": "geometrographie/part_01_operations/summary",
+      "type": "summary",
+      "title": "Summary — Part I: Operations & Elementary Notations",
+      "url": "https://geometor.github.io/lemoine/geometrographie/part_01_operations/summary.html",
+      "description": "Part I (folios 0017–0022, pp. 1–6) introduces the geometrographic program, defines the five atomic straightedge-and-compass operations (R_1, R_2, C_1, C_2, C_3) together with the simplicity (S) and exactitude (E) coefficients, and…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Summary — Part I: Operations & Elementary Notations",
+      "labels": [
+        "geometrographie-part_01_operations-summary"
       ]
     },
     "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles/fr": {
@@ -474,7 +488,7 @@
       "type": "fr",
       "title": "Problèmes XI–XVI",
       "url": "https://geometor.github.io/lemoine/geometrographie/part_02_fundamental_constructions/05_angles_and_triangles/fr.html",
-      "description": "XI. — Par un point donné B sur une droite BC, tracer une seconde droite qui fasse avec la première un angle égal à un angle donné DAE .",
+      "description": "XI. — Par un point donné B sur une droite BC, tracer une seconde droite qui fasse avec la première un angle égal à un angle donné DAE 1.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Problèmes XI–XVI",
@@ -544,7 +558,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_parallel_comparison.svg",
-      "image_alt": "Comparaison entre la parallèle classique (S = 11) et le losange de Gaston Tarry (S = 9, E = 5)",
+      "image_alt": "Comparison of classical parallel construction (S = 11) and Gaston Tarry's single-aperture rhombus (S = 9, E = 5)",
       "labels": [
         "lemoine-06_parallels_xvii-fr",
         "lemoine-fr-parallel-tarry"
@@ -602,11 +616,11 @@
       "type": "fr",
       "title": "Problèmes XVIII et XVIII bis : Médiatrice, milieu et symétrique d’un point",
       "url": "https://geometor.github.io/lemoine/geometrographie/part_02_fundamental_constructions/07_bisector_reflection_xviii/fr.html",
-      "description": "XVIII. — Tracer la perpendiculaire en son milieu à une droite limitée par deux points, ou placer le milieu d’une longueur donnée.",
+      "description": "XVIII. — Tracer une perpendiculaire en son milieu à une droite limitée par deux points, ou placer le milieu d’une longueur donnée.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_bisector.svg",
-      "image_alt": "Médiatrice de AB par ouverture arbitraire commune R > AB/2 (S = 7, E = 4)",
+      "image_alt": "Lemoine's S = 7 perpendicular bisector using arbitrary shared radius R > AB/2",
       "labels": [
         "lemoine-07_bisector_reflection_xviii-fr",
         "lemoine-fr-bisector-reflection"
@@ -668,7 +682,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_external.svg",
-      "image_alt": "Problème XX : abaissement (S = 9) et élévation par le cercle unique de Thalès O(OA) (S = 8)",
+      "image_alt": "Lemoine Problem XX perpendiculars: reflection method (S = 9) and Thales single-circle method (S = 8)",
       "labels": [
         "lemoine-08_diameter_perpendiculars_xix_xx-fr",
         "lemoine-fr-perpendiculars-bisector"
@@ -786,7 +800,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_circle_tangents.svg",
-      "image_alt": "Problème XXVI : tangentes AT et AT' d'un point extérieur A au cercle O(R) par le cercle M(MO)",
+      "image_alt": "Problem XXVI tangents AT and AT' from external point A to circle O(R) via Thales circle M(MO)",
       "labels": [
         "lemoine-10_tangents_xxv_xxvi-fr"
       ]
@@ -846,9 +860,23 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_parallel_comparison.svg",
-      "image_alt": "Comparaison entre la parallèle classique (S = 11) et le losange de Gaston Tarry (S = 9, E = 5)",
+      "image_alt": "Comparison of classical parallel construction (S = 11) and Gaston Tarry's single-aperture rhombus (S = 9, E = 5)",
       "labels": [
         "geometrographie-part_02_fundamental_constructions"
+      ]
+    },
+    "geometrographie/part_02_fundamental_constructions/summary": {
+      "id": "geometrographie/part_02_fundamental_constructions/summary",
+      "docname": "geometrographie/part_02_fundamental_constructions/summary",
+      "type": "summary",
+      "title": "Summary — Part II: Fundamental Euclidean Constructions",
+      "url": "https://geometor.github.io/lemoine/geometrographie/part_02_fundamental_constructions/summary.html",
+      "description": "Part II (folios 0023–0030, pp. 7–14) systematically reforms Problems XI–XXVI—the basic straightedge-and-compass constructions inherited from Euclid—cutting operation counts dramatically through shared radii, compass-only reflections, and…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Summary — Part II: Fundamental Euclidean Constructions",
+      "labels": [
+        "geometrographie-part_02_fundamental_constructions-summary"
       ]
     },
     "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/fr": {
@@ -913,8 +941,8 @@
       "description": "Scope: Problem XXVII — Incircle X(1) and excircles of \\triangle ABC (fols. 0031–0032, pp. 15–16, FIG. 1).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1_300w_49599e64.webp",
-      "image_alt": "Archival 1893 engraving FIG. 1 of Problem XXVII showing the S = 23 incircle construction",
+      "image": "https://geometor.github.io/lemoine/_static/figures/fig_incircle_lemoine.svg",
+      "image_alt": "Explanatory diagram comparing the S = 23 incircle synthesis with the classical S = 30 construction",
       "labels": [
         "lemoine-11_incircle_xxvii-summary",
         "geometrographie-part-03-summary",
@@ -1273,8 +1301,8 @@
       "description": "Scope: Problems XXXVI (Golden Section \\phi, FIG. 8) and XXXVII (inaccessible intersection) (fols. 0043–0044, pp. 27–28).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1_300w_1297f619.webp",
-      "image_alt": "Archival 1893 engraving FIG. 8 of Problem XXXVI(c) showing Lemoine's 1-line Golden Section of AB",
+      "image": "https://geometor.github.io/lemoine/_static/figures/fig_golden_section_lemoine.svg",
+      "image_alt": "Explanatory schematic of the perpendicular-bisector 1-line Golden Section (S = 18)",
       "labels": [
         "lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-summary"
       ]
@@ -1412,6 +1440,20 @@
         "geometrographie-part_03_circles_and_tangency"
       ]
     },
+    "geometrographie/part_03_circles_and_tangency/summary": {
+      "id": "geometrographie/part_03_circles_and_tangency/summary",
+      "docname": "geometrographie/part_03_circles_and_tangency/summary",
+      "type": "summary",
+      "title": "Summary — Part III: Circles, Tangency, Proportions & Projective Geometry",
+      "url": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/summary.html",
+      "description": "Part III (folios 0031–0052, pp. 15–36) encompasses Problems XXVII–XLVIII and nine engraved plates (FIGS. 1–9)—applying geometrographic optimization to incircles, common tangents, segment division, proportionals, the Golden Section, circle…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Summary — Part III: Circles, Tangency, Proportions & Projective Geometry",
+      "labels": [
+        "geometrographie-part_03_circles_and_tangency-summary"
+      ]
+    },
     "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/fr": {
       "id": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/fr",
       "docname": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/fr",
@@ -1542,7 +1584,7 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/_static/figures/fig_lemoine_symmedian_x6.svg",
-      "image_alt": "Problème LI : construction du point de Lemoine K = X(6) par symédianes AK, BK (S = 27)",
+      "image_alt": "Lemoine Symmedian Point K = X(6) constructed via antiparallel PaQa and two symmedians AK, BK (S = 27)",
       "labels": [
         "lemoine-22_centroid_and_lemoine_point_l_liii-fr",
         "lemoine-fr-triangle-centers"
@@ -1775,6 +1817,20 @@
       "image_alt": "Gravure originale FIG. 10 (1893, fol. 0054) : division simultanée en 1/15 et 1/10 par triangle équilatéral",
       "labels": [
         "geometrographie-part_04_triangle_and_reflections"
+      ]
+    },
+    "geometrographie/part_04_triangle_and_reflections/summary": {
+      "id": "geometrographie/part_04_triangle_and_reflections/summary",
+      "docname": "geometrographie/part_04_triangle_and_reflections/summary",
+      "type": "summary",
+      "title": "Summary — Part IV: Principles, Modern Triangle Geometry & Reflections",
+      "url": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/summary.html",
+      "description": "Part IV (folios 0052–0082, pp. 36–66) codifies Lemoine’s general design heuristics (Principes de l’art de la construction géométrique, FIGS. 10–11), applies them to modern triangle geometry (Problems XLIX–LXIII: centroid, Lemoine point…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Summary — Part IV: Principles, Modern Triangle Geometry & Reflections",
+      "labels": [
+        "geometrographie-part_04_triangle_and_reflections-summary"
       ]
     },
     "geometrographie/people/adler": {
@@ -2346,6 +2402,20 @@
         "person-tarry"
       ]
     },
+    "geometrographie/summary": {
+      "id": "geometrographie/summary",
+      "docname": "geometrographie/summary",
+      "type": "summary",
+      "title": "Summary — Geometrography (1893 / 1902)",
+      "url": "https://geometor.github.io/lemoine/geometrographie/summary.html",
+      "description": "Émile Lemoine’s La Géométrographie, ou Art des constructions géométriques (AFAS Congrès de Pau, 1892; Paris: Gauthier-Villars, 1893; expanded in Scientia No. 18, 1902) founds the quantitative theory of geometric construction…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Summary — Geometrography (1893 / 1902)",
+      "labels": [
+        "geometrographie-summary"
+      ]
+    },
     "geometrographie/title-fr": {
       "id": "geometrographie/title-fr",
       "docname": "geometrographie/title-fr",
@@ -2376,6 +2446,26 @@
       "image": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Émile Lemoine Medallion"
     },
+    "log/26.334-034300/index": {
+      "id": "log/26.334-034300/index",
+      "docname": "log/26.334-034300/index",
+      "type": "log",
+      "title": "Auditable 70-Folio 1893 Vision Pipeline & Pure Primary Tracks (v0.2.0)",
+      "url": "https://geometor.github.io/lemoine/log/26.334-034300/",
+      "description": "geometor-lemoine v0.2.0 brings Émile Lemoine’s La Géométrographie (Paris: Gauthier-Villars, 1893) onto the auditable src/ folio-to-codex pipeline—70/70 content folios visually transcribed and verified, all 11 archival plates seeded…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Auditable 70-Folio 1893 Vision Pipeline & Pure Primary Tracks (v0.2.0)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.334-034300",
+        "tags": [
+          "scriptorium",
+          "folio-audit",
+          "release"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -2386,6 +2476,17 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Log"
+    },
+    "modules/api/geometor/lemoine/assemble/index": {
+      "id": "modules/api/geometor/lemoine/assemble/index",
+      "docname": "modules/api/geometor/lemoine/assemble/index",
+      "type": "article",
+      "title": "geometor.lemoine.assemble",
+      "url": "https://geometor.github.io/lemoine/modules/api/geometor/lemoine/assemble/",
+      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "geometor.lemoine.assemble"
     },
     "modules/api/geometor/lemoine/cli/index": {
       "id": "modules/api/geometor/lemoine/cli/index",
@@ -2607,6 +2708,7 @@
     "lemoine-04_applications_viii_x-notes": "geometrographie/part_01_operations/04_applications_viii_x/notes",
     "lemoine-04_applications_viii_x-summary": "geometrographie/part_01_operations/04_applications_viii_x/summary",
     "geometrographie-part_01_operations": "geometrographie/part_01_operations/index",
+    "geometrographie-part_01_operations-summary": "geometrographie/part_01_operations/summary",
     "lemoine-05_angles_and_triangles-fr": "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles/fr",
     "geometrographie-part-02-fr": "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles/fr",
     "geometrographie-unit-2-fr": "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles/fr",
@@ -2648,6 +2750,7 @@
     "lemoine-10_tangents_xxv_xxvi-notes": "geometrographie/part_02_fundamental_constructions/10_tangents_xxv_xxvi/notes",
     "lemoine-10_tangents_xxv_xxvi-summary": "geometrographie/part_02_fundamental_constructions/10_tangents_xxv_xxvi/summary",
     "geometrographie-part_02_fundamental_constructions": "geometrographie/part_02_fundamental_constructions/index",
+    "geometrographie-part_02_fundamental_constructions-summary": "geometrographie/part_02_fundamental_constructions/summary",
     "lemoine-11_incircle_xxvii-fr": "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/fr",
     "geometrographie-part-03-fr": "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/fr",
     "geometrographie-unit-3-fr": "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/fr",
@@ -2699,6 +2802,7 @@
     "lemoine-19_square_and_ellipse_axes_xlvii_xlviii-notes": "geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/notes",
     "lemoine-19_square_and_ellipse_axes_xlvii_xlviii-summary": "geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/summary",
     "geometrographie-part_03_circles_and_tangency": "geometrographie/part_03_circles_and_tangency/index",
+    "geometrographie-part_03_circles_and_tangency-summary": "geometrographie/part_03_circles_and_tangency/summary",
     "lemoine-20_principles_and_rational_division-fr": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/fr",
     "lemoine-20_principles_and_rational_division-en": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/index",
     "lemoine-20_principles_and_rational_division-notes": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/notes",
@@ -2726,6 +2830,7 @@
     "lemoine-25_note_complementaire_and_resume-notes": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume/notes",
     "lemoine-25_note_complementaire_and_resume-summary": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume/summary",
     "geometrographie-part_04_triangle_and_reflections": "geometrographie/part_04_triangle_and_reflections/index",
+    "geometrographie-part_04_triangle_and_reflections-summary": "geometrographie/part_04_triangle_and_reflections/summary",
     "person-adler": "geometrographie/people/adler",
     "person-bonaparte": "geometrographie/people/bonaparte",
     "person-brocard": "geometrographie/people/brocard",
@@ -2754,6 +2859,7 @@
     "person-spieker": "geometrographie/people/spieker",
     "person-steiner": "geometrographie/people/steiner",
     "person-tarry": "geometrographie/people/tarry",
+    "geometrographie-summary": "geometrographie/summary",
     "geometrographie-title-fr": "geometrographie/title-fr",
     "sources": "sources/index",
     "source-lemoine-1902-geometrographie": "sources/lemoine-1902-geometrographie",

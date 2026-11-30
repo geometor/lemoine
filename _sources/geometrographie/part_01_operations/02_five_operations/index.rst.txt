@@ -22,10 +22,6 @@ A construction executed with the straightedge and the compass involves only the 
 
 (Op. is the abbreviation of the word operation.)
 
-.. picture:: /_static/figures/fig_elementary_operations.svg
-   :alt: Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3
-   :caption: Lemoine's five elementary operations: straightedge alignment and trace (2R₁ + R₂, S = 3) alongside circle notation O(AB) and locus-constrained transfer (2C₁ + C₂ + C₃, S = 4).
-
 We take no account of the *drawn* length of the lines.
 
 If, for example, we draw a small arc or the entire circle, it is always :math:`C_3`; always :math:`R_2` for any portion of a straight line drawn.

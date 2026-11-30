@@ -62,10 +62,6 @@ In all: :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 6C_3)`; simplicity 18; exacti
       :alt: Calibrated interactive vectorization of FIG. 8 (Problem XXXVI(c) Golden Section over Q(sqrt(3), sqrt(5)))
       :caption: FIG. 8 vectorization: Exact SymPy calibration over ℚ(√3, √5) tracing only line AD to yield AM = AP = AB/φ (S = 18).
 
-.. picture:: /_static/figures/fig_golden_section_lemoine.svg
-   :alt: Explanatory schematic of the perpendicular-bisector 1-line Golden Section (S = 18)
-   :caption: Companion explanatory diagram: Perpendicular-bisector 1-line Golden Section (also 2R₁ + R₂ + 9C₁ + 6C₃, S = 18, E = 11).
-
 REMARK. — This construction is much simpler than the classical construction; yet it may seem, on looking at *figure 8*, to be more complicated; 
 this appearance arises from the fact that, in *figure 8*, we have drawn *all the lines* used, whereas for the classical figure, to which one is accustomed, one simply says: at :g:`B` I draw a perpendicular to :g:`AB`, I lay off on this perpendicular a length equal to half of :g:`AB`, etc., 
 but none of the auxiliary lines necessary for these operations are drawn on the figure; if one draws them all, the greater complication of the classical procedure leaps immediately to the eye; a similar remark would apply to nearly all the questions we treat in this memoir.

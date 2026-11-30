@@ -47,8 +47,4 @@ I describe :g:`A(AK)` which cuts the given circumference at :g:`I` and :g:`I'`; 
 
 :math:`\mathrm{Op.} : (5R_1 + 3R_2 + 6C_1 + 4C_3)`; simplicity 18; exactitude 11; 3 straight lines, 4 circles.
 
-.. picture:: /_static/figures/fig_circle_tangents.svg
-   :alt: Problem XXVI tangents AT and AT' from external point A to circle O(R) via Thales circle M(MO)
-   :caption: Problem XXVI: External tangents AT, AT' to circle O(R) via midpoint M of OA and Thales circle M(MO) (5R₁ + 3R₂ + 6C₁ + 4C₃, S = 18, E = 11).
-
 .. [*] The classical solution which consists in describing a circumference upon :g:`OA` as diameter, etc., gives the symbol: :math:`\mathrm{op.} : (8R_1 + 4R_2 + 4C_1 + 3C_3)`. In my Oran memoir, I had put: :math:`\mathrm{op.} : (6R_1 + 3R_2 + 4C_1 + 3C_3)`. Only, I had forgotten to count the straight line :g:`OA` which must be traced. The two solutions I give here are a little simpler than that classical solution.

@@ -92,10 +92,6 @@ One sees from the foregoing that *one can draw a symmedian by the symbol:*
 
    \mathrm{Op.} : \left(2R_1 + R_2 + 7C_1 + 4C_3\right); \quad \text{simplicity } 14; \quad \text{exactitude } 9; \quad 1\text{ line}, 4\text{ circles}.
 
-.. picture:: /_static/figures/fig_lemoine_symmedian_x6.svg
-   :alt: Lemoine Symmedian Point K = X(6) constructed via antiparallel PaQa and two symmedians AK, BK (S = 27)
-   :caption: Problem LI: Lemoine's Symmedian Point K = X(6) constructed in only 2 traced lines and 8 circles (4R₁ + 2R₂ + 13C₁ + 8C₃, S = 27 vs. trilinear S = 54).
-
 .. folio:: 0060
    :page: p. 44
 
