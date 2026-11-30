@@ -52,6 +52,7 @@ _repo_src = Path(__file__).resolve().parents[2]
 if _repo_src.is_dir() and str(_repo_src) not in sys.path:
     sys.path.insert(0, str(_repo_src))
 
+from geometor.lemoine.compile_codex import compile_apparatus_rst
 from geometor.lemoine.concordance import CODEX_LEAVES, default_repo_root
 
 EDITION_SLUG = "geometrographie"
@@ -117,6 +118,24 @@ def _split_folio_on_unit_breaks(rec: FolioRecord) -> list[tuple[str, FolioRecord
         )
         out.append((seg_unit, seg_rec))
     return out
+
+
+def collect_frontmatter_folios(repo_root: Path) -> list[FolioRecord]:
+    """Load all transcribed frontmatter folios (half-titles, imprint, 1893 title page)."""
+    edition_dir = repo_root / "resources" / EDITION_SLUG
+    smap = load_structure_map(edition_dir)
+    mapped = smap.get("folios", {}) if isinstance(smap, dict) else {}
+    fdir = edition_dir / "folios"
+
+    frontmatter: list[FolioRecord] = []
+    for rst_path in sorted(fdir.glob("[0-9][0-9][0-9][0-9].rst")):
+        if rst_path.name.endswith(".notes.rst"):
+            continue
+        fid = rst_path.stem
+        rec = parse_folio_rst(rst_path, structure_entry=mapped.get(fid))
+        if rec.kind == "frontmatter":
+            frontmatter.append(rec)
+    return frontmatter
 
 
 def collect_edition_folios(repo_root: Path) -> dict[str, list[FolioRecord]]:
@@ -189,12 +208,73 @@ def inject_provenance_into_notes(
     return updated
 
 
+def compile_title_fr_rst(frontmatter_folios: list[FolioRecord]) -> str:
+    """Compile ``docsrc/geometrographie/title-fr.rst`` from vetted 1893 French frontmatter folios."""
+    heading = "La Géométrographie"
+    compiled = assemble_unit_folios(
+        frontmatter_folios,
+        edition_slug="",
+        heading=heading,
+        canonical_id="",
+        order=None,
+        track_type="book_title",
+        rst_class="",
+        anchor="geometrographie-title-fr",
+        skip_leading_headings=False,
+    )
+    head_meta, rest = compiled.split("\n\n", 1)
+    folio_ids = [r.folio_id for r in frontmatter_folios]
+    primary_folio = "0015" if "0015" in folio_ids else folio_ids[-1]
+    meta_lines = [
+        line
+        for line in head_meta.splitlines()
+        if not line.startswith((":type:", ":folio:", ":folios:"))
+    ]
+    header_block = "\n".join(
+        [
+            ":type: book_title",
+            *meta_lines,
+            f":folio: {primary_folio}",
+            f":folios: {', '.join(folio_ids)}",
+            ":title: La Géométrographie",
+            ":book_title: La Géométrographie",
+            ":book_subtitle: Ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)",
+            ":author: Émile Lemoine",
+            ":toc_label: Table des matières",
+            ":persons_label: Index des personnes",
+            ":bibliography_label: Bibliographie",
+            ":glossary_label: Glossaire",
+            ":tracks: English: index | French: title-fr | Summary: summary",
+        ]
+    )
+    return f"{header_block}\n\n{rest}"
+
+
 def assemble_edition(repo_root: Path | None = None, *, write: bool = True) -> dict[str, Any]:
-    """Audit and compile all 25 French leaves of *La Géométrographie* (1893)."""
+    """Audit and compile frontmatter, apparatus, and all 25 French leaves of *La Géométrographie* (1893)."""
     root = (repo_root or default_repo_root()).resolve()
     edition_dir = root / "resources" / EDITION_SLUG
+    book_dir = root / "docsrc" / EDITION_SLUG
     audit = audit_edition_structure(edition_dir)
+    frontmatter_folios = collect_frontmatter_folios(root)
     grouped = collect_edition_folios(root)
+
+    if write and frontmatter_folios:
+        (book_dir / "title-fr.rst").write_text(
+            compile_title_fr_rst(frontmatter_folios),
+            encoding="utf-8",
+        )
+        book_index = book_dir / "index.rst"
+        if book_index.is_file():
+            idx_orig = book_index.read_text(encoding="utf-8")
+            if ".. folio::" in idx_orig:
+                idx_clean = migrate_inline_folios_to_frontmatter(
+                    idx_orig,
+                    explicit_folios=[r.folio_id for r in frontmatter_folios],
+                )
+                if idx_clean != idx_orig:
+                    book_index.write_text(idx_clean, encoding="utf-8")
+        compile_apparatus_rst(root)
 
     units_report: list[dict[str, Any]] = []
     for part_id, leaf_id, _start_folio, _title in CODEX_LEAVES:

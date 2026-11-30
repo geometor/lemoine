@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.2.2 (2026-11-30)
+------------------
+
+- **changed**: Replaced the manual ``Table of Contents`` ``.. list-table::`` and duplicate ``Treatise Parts`` hidden toctree in ``docsrc/geometrographie/index.rst`` with a ``.. collection::`` (``:sort: order``) rendering cards for Parts I–IV, migrated the book root folio badge to ``:folios: 0011, 0013, 0014, 0015`` frontmatter, and added ``Summary`` to the title-page track switcher.
+- **changed**: Updated ``src/geometor/lemoine/compile_codex.py`` (and ``docsrc/geometrographie/people/index.rst``) to mark apparatus pages ``:type: apparatus`` so ``.. collection::`` displays strictly the four treatise parts, and enforced ``.. collection::`` (with no manual TOC table) in ``verify_codex_tracks``.
+- **changed**: Updated ``src/geometor/lemoine/assemble.py`` so ``publish assemble`` compiles ``docsrc/geometrographie/title-fr.rst`` directly from the four visually verified 1893 frontmatter folios (``0011``, ``0013``, ``0014``, ``0015``) under ``resources/geometrographie/folios/`` and compiles JSON apparatus from ``resources/geometrographie/``.
+- **fixed**: Scoped ``register_french_book_track`` in ``src/geometor/lemoine/sphinx_ext.py`` to delegate ``title-*`` pages to ``photon_platform.publish.book``, preserving English-first ``English · French · Summary`` track ordering on ``title-fr.html``.
+
 0.2.1 (2026-11-30)
 ------------------
 

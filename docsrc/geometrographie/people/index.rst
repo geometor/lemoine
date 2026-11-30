@@ -1,5 +1,6 @@
 :navigation: header
 :order: 10
+:type: apparatus
 :nav_title: People
 :breadcrumb_title: People
 

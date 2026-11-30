@@ -41,6 +41,8 @@ def register_french_book_track() -> None:
 
         doc_dir = os.path.dirname(pagename)
         basename = os.path.basename(pagename)
+        if basename.startswith("title-"):
+            return orig_detect(env, pagename)
         stem = book._extract_unit_stem(basename, doc_dir)
         if basename == "fr" and doc_dir:
             stem = os.path.basename(doc_dir)

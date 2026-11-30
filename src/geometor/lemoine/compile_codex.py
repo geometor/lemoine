@@ -45,6 +45,7 @@ def render_persons_rst(app: LemoineApparatus) -> str:
     lines: list[str] = [
         ":navigation: header",
         ":order: 5",
+        ":type: apparatus",
         ":nav_title: People",
         "",
         ".. _persons:",
@@ -94,6 +95,7 @@ def render_bibliography_rst(app: LemoineApparatus) -> str:
     lines: list[str] = [
         ":navigation: header",
         ":order: 6",
+        ":type: apparatus",
         ":nav_title: Bibliography",
         "",
         ".. _bibliography:",
@@ -132,6 +134,7 @@ def render_glossary_rst(app: LemoineApparatus) -> str:
     }
     lines: list[str] = [
         ":navigation: footer",
+        ":type: apparatus",
         ":nav_title: Glossary",
         "",
         ".. _glossary:",
@@ -163,6 +166,7 @@ def render_concordance_rst(app: LemoineApparatus) -> str:
     unit_titles = dict(CODEX_UNITS)
     lines: list[str] = [
         ":navigation: footer",
+        ":type: apparatus",
         ":nav_title: Concordance",
         "",
         ".. _concordance:",
@@ -341,6 +345,10 @@ def verify_codex_tracks(repo_root: Path | None = None) -> list[str]:
             errors.append("docsrc/geometrographie/index.rst missing ':layout: book'")
         if ":folio:" not in idx_text:
             errors.append("docsrc/geometrographie/index.rst missing ':folio:' badge")
+        if ".. collection::" not in idx_text:
+            errors.append("docsrc/geometrographie/index.rst missing '.. collection::' directive")
+        if ".. list-table::" in idx_text:
+            errors.append("docsrc/geometrographie/index.rst should use '.. collection::', not a manual TOC list-table")
 
     for unit_id, _title in CODEX_UNITS:
         part_index = codex_dir / unit_id / "index.rst"
