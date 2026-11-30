@@ -34,3 +34,4 @@ docsrc/modules/api/
 resources/sources/*.pdf
 resources/geometrographie/sources/*.pdf
 resources/geometrographie/scans/
+docsrc/_static/social/*.png.sha
