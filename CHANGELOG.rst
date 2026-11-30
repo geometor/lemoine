@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.0 (2026-11-30)
+------------------
+
+- **added**: Visually transcribed all 70 content folios of the 1893 Paris Gauthier-Villars edition (``0011``, ``0013``–``0015``, ``0017``–``0082``, pp. 1–66) from 300-DPI scans into ``resources/geometrographie/folios/<NNNN>.{rst,notes.rst}``, generated ``structure_map.json`` (90 scans) and ``resources/folio_reviews.json`` (70/70 verified), seeded all 11 paired archival plates with JSON manifests, built ``src/geometor/lemoine/assemble.py`` and ``tests/test_assemble.py``, added universal container ``summary.rst`` tracks, and injected GitHub PR provenance tables into all 25 ``notes.rst`` files.
+- **changed**: Moved all 8 modern explanatory ``/_static/figures/fig_*.svg`` diagrams out of primary ``index.rst``/``fr.rst`` tracks into sibling ``summary.rst`` files, fixed bare-track paths in ``compile_codex.py`` and ``tests/test_lemoine.py``, and corrected 1893 print discrepancies caught by vision (e.g. ``statique graphique`` on ``0076``, unit split on ``0068``).
+- **removed**: Purged stale ``extracted_text/`` and ``extracted_graphics/`` Google Books cover dumps.
+
 0.1.5 (2026-11-15)
 ------------------
 
