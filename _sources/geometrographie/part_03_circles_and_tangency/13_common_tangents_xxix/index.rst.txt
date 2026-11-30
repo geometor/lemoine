@@ -2,6 +2,7 @@
 :canonical_id: Prob. XXIX
 :order: 3
 :folio: 0032
+:folios: 0032, 0033, 0034, 0035
 
 .. _lemoine-13_common_tangents_xxix-en:
 
@@ -9,9 +10,6 @@ Problem XXIX: Common Tangents to Two Circles
 ============================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 16–19, fols. ``0032–0035``)
-
-.. folio:: 0032
-   :page: p. 16
 
 **XXIX.** — *To construct the common tangents to two given circumferences* :g:`O` *and* :g:`O'`.
 
@@ -21,9 +19,6 @@ FIRST METHOD
 *First case.* — *The two circumferences are exterior* [*]_ ; there are four common tangents; let :g:`O` be the larger of the two circumferences.
 
 .. [*] To avoid errors and facilitate forming the symbol of an operation, I ordinarily write, in the way I do in this first method, the symbols of the component operations.
-
-.. folio:: 0033
-   :page: p. 17
 
 .. list-table::
    :header-rows: 1
@@ -119,9 +114,6 @@ Let us note that :g:`B''` must be placed at the same time as :g:`B'` because :g:
 
 We trace :g:`OO'` and draw at :g:`A` the perpendicular to :g:`OA`:
 
-.. folio:: 0034
-   :page: p. 18
-
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + C_1 + C_2)` ; simplicity 11 ; exactitude 7 ; 3 lines, 1 circle.
 
 SECOND METHOD
@@ -130,10 +122,6 @@ SECOND METHOD
 *First case.* — *The two circumferences are exterior to each other (fig. 3).*
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0034.g1.png
-      :alt: Archival 1893 engraving FIG. 3 of Problem XXIX showing homothety centers V and V1 of circles O and O'
-      :caption: FIG. 3 archival scan (Paris 1893, fol. 0034, p. 18): Centers of similitude V, V₁ via 60° parallel radii Oα, Oα₁, O'α'.
 
    .. picture:: 0034.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 3 (Problem XXIX centers of similitude V and V1)
@@ -157,9 +145,6 @@ since we can use in the first, as any diameter, the diameter :g:`OO'` already tr
 Adopting the second:
 
 :math:`\mathrm{Op.} : (14R_1 + 7R_2 + 16C_1 + 10C_3)` ; simplicity 48 ; exactitude 30 ; 7 lines, 10 circles.
-
-.. folio:: 0035
-   :page: p. 19
 
 If we have only to trace two common tangents, either exterior or interior, we shall have only:
 

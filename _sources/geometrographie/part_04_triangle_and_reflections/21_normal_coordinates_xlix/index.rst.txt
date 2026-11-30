@@ -2,6 +2,7 @@
 :canonical_id: Prob. XLIX
 :order: 2
 :folio: 0056
+:folios: 0056, 0057, 0058
 
 .. _lemoine-21_normal_coordinates_xlix-en:
 
@@ -10,19 +11,12 @@ Problem XLIX: Constructing a Point from Normal Coordinates
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 40–42, fols. ``0056–0058``)
 
-.. folio:: 0056
-   :page: p. 40
-
 The new geometry of the triangle makes even more evident how indispensable it is to occupy oneself systematically with *the art of constructions*, for everything relating to it, in the matter of constructions, reduces in the last analysis to the construction of *remarkable* points—that is, those whose *normal* [*]_ coordinates, expressed as functions of the elements of the triangle, exhibit cyclic symmetry.
 
 Now, every property found for a point gives a construction of that point more or less simple, more or less direct; it is therefore necessary to classify these constructions, to present *the simplest* for determining each remarkable point studied in this geometry, and to know the principal constructions among
 the others less simple, yet which may frequently become the simplest in such or such overall drawings.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0056.g1.png
-      :alt: Archival 1893 engraving FIG. 11 of Problem XLIX showing homothetic triangle A2B2C2 locating M from normal coordinates
-      :caption: FIG. 11 archival scan (Paris 1893, fol. 0056, p. 40): Homothetic triangle A₂B₂C₂ and center M from trilinear coordinates (l : m : n).
 
    .. picture:: 0056.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 11 (Problem XLIX normal coordinates l, m, n)
@@ -35,12 +29,7 @@ The first problem to solve in the geometry of the triangle where the various coo
 I suppose that :math:`l, m, n` are straight lines
 (otherwise one would first have to determine straight lines proportional to these quantities, of which we give an example further on).
 
-*a)* I draw (*fig. 11*) three perpendiculars, one to each side, by
-
-.. folio:: 0057
-   :page: p. 41
-
-describing from the vertices three circles of the same sufficient but arbitrary radius.
+*a)* I draw (*fig. 11*) three perpendiculars, one to each side, by describing from the vertices three circles of the same sufficient but arbitrary radius.
 The intersections of these circles two by two give the three perpendicular bisectors; it is obvious that the radii of the three circles need not be equal in order to draw perpendiculars that are not the perpendicular bisectors, but it is more convenient :math:`\mathrm{op.} : (6R_1 + 3R_2 + 3C_1 + 3C_3)`.
 
 On each side of the triangle, :g:`BC` for example, I take the foot :g:`A'` of the perpendicular drawn to that side and I determine the vertex :g:`A₁` opposite to :g:`A'` of a square :math:`A' a A_1 \alpha_1` of side :math:`l` whose sides would be directed along :g:`A'B` and the perpendicular to :g:`A'B` drawn at :g:`A'`.
@@ -75,12 +64,7 @@ it will suffice to record each improvement, and one will rapidly obtain the effe
 
 1° I take :math:`l` :math:`\mathrm{op.} : (2C_1)`.
 
-I describe :g:`C(l)` and draw the two perpendiculars at :g:`C` to :g:`CA` and
-
-.. folio:: 0058
-   :page: p. 42
-
-to :g:`CB` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 5C_3)`.
+I describe :g:`C(l)` and draw the two perpendiculars at :g:`C` to :g:`CA` and to :g:`CB` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 5C_3)`.
 
 I take :math:`m` which I lay off in the proper direction as :math:`C\mu` on the perpendicular to :g:`CA`; this transfer need not be done for :math:`l`, which is placed on the circle :g:`C(l)` :math:`\mathrm{op.} : (3C_1 + C_3)`.
 

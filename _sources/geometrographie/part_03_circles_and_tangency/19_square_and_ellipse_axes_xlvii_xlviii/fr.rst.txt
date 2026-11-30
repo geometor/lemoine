@@ -3,14 +3,12 @@
 :canonical_id: Probs. XLVII–XLVIII
 :order: 9
 :folio: 0050
+:folios: 0050, 0051, 0052
 
 .. _lemoine-19_square_and_ellipse_axes_xlvii_xlviii-fr:
 
 Problèmes XLVII–XLVIII : Carré de Catalan et axes de l'ellipse
 ==============================================================
-
-.. folio:: 0050
-   :page: p. 34
 
 Nous allons compléter cette étude par quelques applications prises un peu au hasard et par quelques remarques
 qui permettront de comprendre mieux l'esprit et, je l'espère, l'utilité de notre méthode.
@@ -26,10 +24,6 @@ Je trace :g:`K(KI)` qui coupe :g:`B(AB)` en :g:`C` et :g:`A(AB)` en :g:`D` :math
 En tout : :math:`\mathrm{Op.} : (2R_1 + R_2 + 6C_1 + 4C_3)` ; simplicité 13 ; exactitude 8 ; 1 droite, 4 cercles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0050.g1.png
-      :alt: Gravure originale FIG. 9 (1893, fol. 0050) du Problème XLVII : carré de Catalan sur AB
-      :caption: FIG. 9 — Fac-similé d'archives (Paris 1893, fol. 0050, p. 34) : sommets C, D du carré d'Eugène Catalan.
 
    .. picture:: 0050.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 9 (Problème XLVII, carré de Catalan)
@@ -55,9 +49,6 @@ de la simplicité d'une construction. Le besoin de ce *critérium* sera démontr
 simplement en faisant image et se retenaient sans difficulté ; nous citerons, par exemple, la célèbre construction
 de M. :person:`Chasles <chasles>`, pour placer les axes (en grandeur et en position) d'une ellipse dont deux diamètres conjugués
 sont placés en grandeur et en position ; elle n'est pas la plus simple à construire, il s'en faut ; l'on en connaissait de plus simples... sans que l'on s'en doutât.
-
-.. folio:: 0051
-   :page: p. 35
 
 **XLVIII.** — Voici cette construction telle qu'elle est donnée dans l'*Aperçu historique*, note 25 ;
 j'y ajoute les lettres nécessaires à l'intelligence de ce que nous avons à dire.
@@ -97,9 +88,6 @@ Il est clair qu'une des choses qui complique l'application, à la construction
 particulière dont il s'agit, de l'élégant théorème du maître, c'est que ce sont les *axes* qui sont trouvés
 par lui, et qu'il faut les demi-axes pour la construction, puis il faut encore reporter leurs longueurs
 en position sur :math:`OC` et sur :math:`OD` ; c'est un détail pour le géomètre spéculatif, mais point pour celui qui trace l'épure.
-
-.. folio:: 0052
-   :page: p. 36
 
 Nous nous proposons quelque jour de comparer les très nombreuses solutions qui ont été données
 du même problème afin de déterminer quelle est la plus simple, et de faire le même travail

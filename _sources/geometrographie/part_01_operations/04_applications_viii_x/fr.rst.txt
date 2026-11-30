@@ -3,14 +3,12 @@
 :canonical_id: Apps. VIII–X
 :order: 4
 :folio: 0022
+:folios: 0022
 
 .. _lemoine-04_applications_viii_x-fr:
 
 Applications VIII–X
 ===================
-
-.. folio:: 0022
-   :page: p. 6
 
 **VIII.** — *Porter une longueur donnée (à prendre avec le compas) sur une ligne donnée à partir d'un point indéterminé de cette ligne ou à partir d'un point déterminé de cette ligne :*
 

@@ -3,14 +3,12 @@
 :canonical_id: Probs. XXI–XXIV
 :order: 5
 :folio: 0028
+:folios: 0028, 0029, 0030
 
 .. _lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-fr:
 
 Problèmes XXI–XXIV : Cercle circonscrit et bissectrices
 =======================================================
-
-.. folio:: 0028
-   :page: p. 12
 
 **XXI.** — *Décrire une circonférence passant par trois points donnés.*
 
@@ -21,9 +19,6 @@ Problèmes XXI–XXIV : Cercle circonscrit et bissectrices
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 3C_1 + 3C_3)` ; simplicité 9 ; exactitude 5 ; 1 droite, 3 cercles.
 
 Si l'angle donné :g:`BAC` est déterminé par son sommet :g:`A` et par deux points :g:`B` et :g:`C` appartenant chacun à l'un des côtés de l'angle à diviser, le symbole de la construction se trouverait augmenté du tracé des deux droites :g:`AB`, :g:`AC` ; mais on peut économiser quelque chose et n'en tracer qu'une en opérant comme il suit :
-
-.. folio:: 0029
-   :page: p. 13
 
 Je trace :g:`AB` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
 
@@ -62,9 +57,6 @@ Je prends un point quelconque :g:`M'` à égale distance de :g:`G` et de :g:`H` 
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + 6C_1 + C_2 + 7C_3)` ; simplicité 23 ; exactitude 13 ; 3 droites, 7 cercles.
 
 Il y a un grand nombre de solutions simples du même problème qui peuvent être utiles ; mais je ne donne que celle-ci, qui est la plus simple que j'aie trouvée, afin de ne pas développer outre mesure notre mémoire. Cette observation s'applique à beaucoup d'autres problèmes traités ici.
-
-.. folio:: 0030
-   :page: p. 14
 
 :g:`M` est soit le centre du cercle inscrit au triangle :g:`ACX`, soit celui du cercle ex-inscrit au même triangle tangent au côté :g:`AC`, suivant que :g:`D` et :g:`B` sont d'un côté ou d'un autre de :g:`AC` (qu'il ne faut pas tracer). J'aurais pu continuer la construction en cherchant le centre :math:`\mu` de celui des deux cercles tangents qui n'est pas :g:`M` ; mais la construction eût été un peu plus compliquée, ainsi qu'il est facile de le voir.
 

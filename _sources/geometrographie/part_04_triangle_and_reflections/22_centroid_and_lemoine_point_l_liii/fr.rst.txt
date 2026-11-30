@@ -3,15 +3,13 @@
 :canonical_id: Probs. L–LIII
 :order: 3
 :folio: 0058
+:folios: 0058, 0059, 0060, 0061
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-fr:
 .. _lemoine-fr-triangle-centers:
 
 Problèmes L–LIII : Centre de gravité G, point de Lemoine K et droite de Lemoine
 ===============================================================================
-
-.. folio:: 0058
-   :page: p. 42
 
 **L.** — *Placer le centre de gravité d'un triangle* :g:`ABC`.
 
@@ -33,9 +31,6 @@ ce qui donnerait (construction XXXIV) une simplicité 30 et de construire le poi
 une simplicité 84.
 
 Voici d'autres moyens, seuls pratiques, déduits des propriétés du triangle :
-
-.. folio:: 0059
-   :page: p. 43
 
 *a)* On utilise la propriété suivante :
 Si :g:`A'` et :g:`B'` sont les milieux de :g:`BC` et de :g:`CA`, :g:`AA'` et :g:`BB'` se coupent au centre de gravité.
@@ -100,9 +95,6 @@ On voit par ce qui précède que : *l'on peut tracer une symédiane*
 
    \mathrm{Op.} : \left(2R_1 + R_2 + 7C_1 + 4C_3\right) ; \quad \text{simplicité } 14 ; \quad \text{exactitude } 9 ; \quad 1\text{ droite}, 4\text{ cercles}.
 
-.. folio:: 0060
-   :page: p. 44
-
 **LII.** — *Tracer la* :term:`droite de LEMOINE <droite-de-lemoine>`.
 
 Je fais en :g:`A` et en :g:`B`, de l'autre côté de :g:`AB` que le point :g:`C`, les angles :math:`BAA'`, :math:`ABB'` égaux à :g:`C`.
@@ -139,9 +131,6 @@ le tracé de deux droites ou six opérations élémentaires, car aucune médiane
 Les lignes qui précèdent ne sont pas une démonstration *rigoureuse* que 32 serait dépassé, mais elles le montrent suffisamment.
 
 Nous allons donner une construction qui place ces deux points par le symbole :
-
-.. folio:: 0061
-   :page: p. 45
 
 .. math::
 

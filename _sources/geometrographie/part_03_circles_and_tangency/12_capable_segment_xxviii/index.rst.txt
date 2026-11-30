@@ -2,6 +2,7 @@
 :canonical_id: Prob. XXVIII
 :order: 2
 :folio: 0032
+:folios: 0032
 
 .. _lemoine-12_capable_segment_xxviii-en:
 
@@ -9,9 +10,6 @@ Problem XXVIII: Circular Segment Capable of a Given Angle
 =========================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, p. 16, fol. ``0032``)
-
-.. folio:: 0032
-   :page: p. 16
 
 **XXVIII.** — *To construct upon a given straight line* :g:`AB` *a segment capable of a given angle* :g:`EGD`.
 
@@ -30,10 +28,6 @@ I take :g:`D` on :g:`A(AB)` such that arc :math:`BPD` = arc :math:`DEF`; I trace
 :math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + 6C_3)` ; simplicity 23 ; exactitude 15 ; 2 lines, 6 circles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0032.g1.png
-      :alt: Archival 1893 engraving FIG. 2 of Problem XXVIII showing the segment capable of angle DCE on chord AB
-      :caption: FIG. 2 archival scan (Paris 1893, fol. 0032, p. 16): Segment capable of angle DCE on chord AB.
 
    .. picture:: 0032.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 2 (Problem XXVIII circular segment capable of angle DCE)

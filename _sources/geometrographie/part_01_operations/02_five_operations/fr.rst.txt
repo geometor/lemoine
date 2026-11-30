@@ -3,6 +3,7 @@
 :canonical_id: Exposition
 :order: 2
 :folio: 0019
+:folios: 0019, 0020, 0021
 
 .. _lemoine-02_five_operations-fr:
 .. _lemoine-fr-five-operations:
@@ -10,9 +11,6 @@
 
 Exposition de la théorie de la simplicité et de l'exactitude
 ============================================================
-
-.. folio:: 0019
-   :page: p. 3
 
 EXPOSITION DE LA THÉORIE DE LA SIMPLICITÉ
 ET DE L'EXACTITUDE
@@ -44,15 +42,9 @@ Pour abréger l'écriture, au lieu d'écrire : la circonférence qui a :g:`O` po
 
 Nous ferons ici une remarque importante qui s'applique toutes les fois que la notion générale de *nombre* intervient dans un problème de *Géométrographie* ; c'est que la question sort alors du domaine de la *Géométrographie* pure et qu'il s'y mêle de l'arithmologie, comme on le verra dans la suite de ce travail. Ainsi : *Diviser une droite dans le rapport de deux longueurs données* est un problème de *Géométrographie* pure, et : *Diviser une droite dans le rapport de deux nombres* :math:`m` *et* :math:`n` *donnés* n'est point du tout dans le même cas ; il n'y a même pas de méthode *générale* purement graphique pour faire le plus simplement possible cette division ; il faut étudier chaque cas particulier en ayant égard à la question qui a fourni ces nombres. En pratique, on la ramène au cas des longueurs en prenant sur une règle divisée des longueurs proportionnelles aux nombres donnés, et l'on doit faire le plus souvent ainsi, mais en sachant bien que l'on sort de la *Géométrographie* pure qui n'autorise l'usage que de la règle et du compas. Pour ramener la question à la *Géométrographie* pure, il faudrait porter sur une ligne :math:`m + n` fois une longueur quelconque, etc., et cela éloignerait trop de la construction que l'on fait pratiquement. Encore, si porter :math:`m + n` fois une longueur sur une droite de façon à marquer les divisions :math:`m` et :math:`m + n` est facile, quoique long et peu pratique, il n'est nullement commode, peut-être pas possible, d'indiquer le moyen de marquer ces divisions *le plus simplement possible* par une méthode générale. La question revient au problème : *Étant donnée une longueur, trouver une droite* :math:`m` *fois plus longue.* Porter la longueur :math:`m` fois à la suite d'elle-même sur une droite est une solution, mais non la plus simple. En étudiant le problème, on est conduit à une question d'arithmologie tout à fait analogue à la suivante, qui semble fort difficile : *Combien faut-il effectuer de multiplications, au moins, pour calculer* :math:`A^m`, *le nombre* :math:`A` *étant donné ?*
 
-.. folio:: 0020
-   :page: p. 4
-
 La question de la multiplication de la droite par un nombre aurait, du reste, à la rigueur, exigé un nouveau symbole pour représenter l'opération, qui consiste à fixer sur une ligne donnée la pointe d'un compas, lorsque l'autre pointe est fixée ; mais, à cause de la nature mixte des problèmes où l'on en ferait usage et surtout parce que l'on s'éloignerait trop de ce que l'on fait pratiquement, nous ne nous sommes pas arrêté à cette considération.
 
 Il est un point qui mérite aussi quelques mots d'explications, lesquelles répondront à une objection que je m'étais faite à l'origine et qui doit venir à l'esprit de ceux qui examinent notre méthode. Est-il légitime de supposer identiques les opérations :math:`C_1, C_2, C_3, R_1, R_2`, pour composer le coefficient de simplicité et le coefficient d'exactitude ? Non, évidemment, s'il s'agissait dans la *Géométrographie* d'une mesure absolue. Mais ce n'est nullement le cas, et j'assimile ces opérations parce qu'elles sont élémentaires, c'est-à-dire indécomposables en d'autres plus simples, et que, spéculativement, elles ne sont ni *plus simples* ni *moins simples* les unes que les autres. On peut ne pas faire cette assimilation du reste, en se contentant du symbole complet. Le mot de *mesure* ne peut pas être exact avec le sens habituel de ce mot qui s'applique à la comparaison d'une grandeur avec *une* unité de même nature ; une construction n'est pas une grandeur et elle s'exécute au moyen d'opérations élémentaires irréductibles entre elles. Si j'emploie l'expression mesure, c'est que je trouve qu'elle s'applique mieux au but poursuivi que le mot général de comparaison.
-
-.. folio:: 0021
-   :page: p. 5
 
 La rigueur absolue conduirait, dans beaucoup de cas, à rejeter toute comparaison de simplicité relative de deux constructions. En effet, comment apprécier si la construction :math:`5C_3` est plus ou moins simple que :math:`50R_2`, puisque les unités :math:`C_3` et :math:`R_2` sont par essence de nature différente ; mais, en réfléchissant et aussi en pratiquant un peu la *Géométrographie*, on reconnaîtra que les assimilations sont admissibles dans l'ordre d'exactitude des tracés eux-mêmes ; en effet, nous traçons des lignes et la ligne n'a pas de dimensions, nous plaçons des points et le point ne peut être marqué.
 

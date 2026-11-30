@@ -3,14 +3,12 @@
 :canonical_id: Principes
 :order: 1
 :folio: 0052
+:folios: 0052, 0053, 0054, 0055
 
 .. _lemoine-20_principles_and_rational_division-fr:
 
 Principes de Géométrographie et division simultanée en 1/10 et 1/15
 ===================================================================
-
-.. folio:: 0052
-   :page: p. 36
 
 Nous avons dit plus haut que l'art des constructions géométriques ou *Géométrographie* reposait sur des *principes* de la plus
 extrême simplicité ; la digression à propos des constructions de MM. :person:`Chasles <chasles>` et :person:`Mannheim <mannheim>` nous a fait différer l'énoncé de
@@ -23,9 +21,6 @@ COROLLAIRE : tracer, quand cela se peut, tous les cercles d'une ouverture de com
 le tracé de ces cercles ne se présente que plus tard dans le développement logique de la solution ; il faut
 donc, ainsi que nous l'avons déjà dit, que l'on fasse l'étude préalable de la question par une sorte de croquis
 raisonné de la construction.
-
-.. folio:: 0053
-   :page: p. 37
 
 2° *Choisir celles des solutions d'un même problème dont l'ensemble des constructions conduit au symbole le plus simple.*
 
@@ -68,9 +63,6 @@ employer le procédé suivant plus simple que le procédé général donné pour
 Par :math:`B_1` je mène une droite quelconque :math:`B_1 A'` et sur :math:`B_1 A'` je marque un point quelconque :g:`M'` en prenant :math:`B_1 M' = M'A'` :math:`\mathrm{op.} : (R_1 + R_2 + C_1 + C_2 + C_3)` ;
 je prends le symétrique :g:`A''` de :g:`A'` par rapport à :math:`C_1` et je trace :math:`A'' M'` qui coupe :math:`B_1 C_1` en :g:`N'` :math:`\mathrm{op.} : (4R_1 + 3R_2 + 2C_1 + C_3)`.
 
-.. folio:: 0054
-   :page: p. 38
-
 En tout : :math:`\mathrm{op.} : (5R_1 + 3R_2 + 3C_1 + C_2 + 2C_3)` pour diviser :math:`B_1 C_1` en :g:`N'` dans le rapport de 2 à 1. J'aurai ainsi obtenu le :math:`\frac{1}{10}` et le :math:`\frac{1}{15}` de :g:`BC`
 par le symbole :
 
@@ -79,10 +71,6 @@ par le symbole :
    \mathrm{Op.} : \left(7R_1 + 5R_2 + 14C_1 + C_2 + 15C_3\right) ; \quad \text{simplicité } 42 ; \quad \text{exactitude } 22 ; \quad 5\text{ droites}, 15\text{ cercles}.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0054.g1.png
-      :alt: Gravure originale FIG. 10 (1893, fol. 0054) : division simultanée en 1/15 et 1/10 par triangle équilatéral
-      :caption: FIG. 10 — Fac-similé d'archives (Paris 1893, fol. 0054, p. 38) : segments rationnels KG = (1/15)BC et KE = (1/10)BC.
 
    .. picture:: 0054.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 10 (division simultanée en 1/15 et 1/10)
@@ -110,9 +98,6 @@ par exemple :
    HF = GE = IH &= \frac{1}{6}\,BC ; \qquad MC' = IE = FC' = \frac{1}{3}\,BC ; \\
    LA = \frac{4}{7}\,BC ; \qquad LC' &= \frac{3}{7}\,BC ; \qquad LH = \frac{1}{14}\,BC ; \qquad MB' = \frac{4}{3}\,BC ; \qquad FG = \frac{BC}{\sqrt{3}} ;
    \end{aligned}
-
-.. folio:: 0055
-   :page: p. 39
 
 .. math::
 

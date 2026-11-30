@@ -72,7 +72,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/lemoine/changelog.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "added: Visually transcribed all 70 content folios of the 1893 Paris Gauthier-Villars edition (0011, 0013–0015, 0017–0082, pp. 1–66) from 300-DPI scans into resources/geometrographie/folios/<NNNN>.{rst,notes.rst}, generated…",
+      "description": "changed: Adopted photon-platform/publish v0.9.0–v0.10.0 across all 11 diagram manifests and src/geometor/lemoine/assemble.py: replaced all 11 routine diagram PNGs in docsrc/geometrographie/ with calibrated .euclid-graphic .g1.svg vectors…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
@@ -204,9 +204,9 @@
       "description": "Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.png",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg",
       "image_alt": "Geometrography",
-      "media_style": "inverted-plate",
+      "media_style": "vector",
       "facets": {
         "author": "Émile Lemoine",
         "year": "1893",
@@ -1188,8 +1188,8 @@
       "description": "XXVII. — Inscrire un cercle dans un triangle donné ABC.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1_300w_49599e64.webp",
-      "image_alt": "Gravure originale FIG. 1 (1893, fol. 0031) du Problème XXVII : cercle inscrit d'un triangle ABC",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 1 (Problème XXVII, cercle inscrit du triangle ABC)",
       "facets": {
         "languages": [
           "English",
@@ -1213,8 +1213,8 @@
       "description": "XXVII. — Inscribe a circle in a given triangle ABC.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1_300w_49599e64.webp",
-      "image_alt": "Archival 1893 engraving FIG. 1 of Problem XXVII showing the S = 23 incircle construction",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 1 (Problem XXVII incircle of triangle ABC)",
       "facets": {
         "languages": [
           "English",
@@ -1238,8 +1238,8 @@
       "description": "Primary Witness: Folios 0031–0032 (printed pp. 15–16); FIG. 1 appears on folio 0031 (p. 15).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1_300w_49599e64.webp",
-      "image_alt": "Archival 1893 engraving FIG. 1 of Problem XXVII showing the S = 23 incircle construction",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 1 (Problem XXVII incircle of triangle ABC)",
       "facets": {
         "languages": [
           "English",
@@ -1286,8 +1286,8 @@
       "description": "XXVIII. — Construire sur une droite donnée AB un segment capable d’un angle donné EGD.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1_300w_f8abc7d2.webp",
-      "image_alt": "Gravure originale FIG. 2 (1893, fol. 0032) du Problème XXVIII : segment capable d'un angle donné",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 2 (Problème XXVIII, segment capable de l'angle DCE)",
       "facets": {
         "languages": [
           "English",
@@ -1308,8 +1308,8 @@
       "description": "XXVIII. — To construct upon a given straight line AB a segment capable of a given angle EGD.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1_300w_f8abc7d2.webp",
-      "image_alt": "Archival 1893 engraving FIG. 2 of Problem XXVIII showing the segment capable of angle DCE on chord AB",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 2 (Problem XXVIII circular segment capable of angle DCE)",
       "facets": {
         "languages": [
           "English",
@@ -1330,8 +1330,8 @@
       "description": "Primary Witness: Folio 0032 (printed p. 16); FIG. 2 sits in the middle of folio 0032.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1_300w_f8abc7d2.webp",
-      "image_alt": "Archival 1893 engraving FIG. 2 of Problem XXVIII showing the segment capable of angle DCE on chord AB",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 2 (Problem XXVIII circular segment capable of angle DCE)",
       "facets": {
         "languages": [
           "English",
@@ -1352,8 +1352,8 @@
       "description": "Scope: Problem XXVIII — Circular segment capable of a given angle (fol. 0032, p. 16, FIG. 2).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1_300w_f8abc7d2.webp",
-      "image_alt": "Archival 1893 engraving FIG. 2 of Problem XXVIII showing the segment capable of angle DCE on chord AB",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii/0032.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 2 (Problem XXVIII circular segment capable of angle DCE)",
       "facets": {
         "languages": [
           "English",
@@ -1374,8 +1374,8 @@
       "description": "XXIX. — Construire les tangentes communes à deux circonférences données O et O.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1_300w_15b73f17.webp",
-      "image_alt": "Gravure originale FIG. 3 (1893, fol. 0034) du Problème XXIX : centres de similitude V et V1",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 3 (Problème XXIX, centres de similitude V et V1)",
       "facets": {
         "languages": [
           "English",
@@ -1396,8 +1396,8 @@
       "description": "XXIX. — To construct the common tangents to two given circumferences O and O.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1_300w_15b73f17.webp",
-      "image_alt": "Archival 1893 engraving FIG. 3 of Problem XXIX showing homothety centers V and V1 of circles O and O'",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 3 (Problem XXIX centers of similitude V and V1)",
       "facets": {
         "languages": [
           "English",
@@ -1418,8 +1418,8 @@
       "description": "Primary Witness: Folios 0032–0035 (printed pp. 16–19); FIG. 3 appears on folio 0034 (p. 18).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1_300w_15b73f17.webp",
-      "image_alt": "Archival 1893 engraving FIG. 3 of Problem XXIX showing homothety centers V and V1 of circles O and O'",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 3 (Problem XXIX centers of similitude V and V1)",
       "facets": {
         "languages": [
           "English",
@@ -1440,8 +1440,8 @@
       "description": "Scope: Problem XXIX — Common tangents to two circles across all four incidence cases (fols. 0032–0035, pp. 16–19, FIG. 3).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1_300w_15b73f17.webp",
-      "image_alt": "Archival 1893 engraving FIG. 3 of Problem XXIX showing homothety centers V and V1 of circles O and O'",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 3 (Problem XXIX centers of similitude V and V1)",
       "facets": {
         "languages": [
           "English",
@@ -1546,8 +1546,8 @@
       "description": "XXXIII. — Construire la quatrième proportionnelle X à trois droites données M, N, P ; X = \\frac{N \\cdot P}{M}, ou : Diviser une longueur P proportionnellement à deux longueurs données M et N.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1_300w_f0869620.webp",
-      "image_alt": "Gravure originale FIG. 4 (1893, fol. 0037) du Problème XXXIII(b) : quatrième proportionnelle par sécantes",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 4 (Problème XXXIII(b))",
       "facets": {
         "languages": [
           "English",
@@ -1568,8 +1568,8 @@
       "description": "XXXIII. — To construct the fourth proportional X to three given straight lines M, N, P; X = \\frac{N \\cdot P}{M}, or: To divide a length P proportionally to two given lengths M and N.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1_300w_f0869620.webp",
-      "image_alt": "Archival 1893 engraving FIG. 4 of Problem XXXIII(b) showing power-of-a-point fourth proportional",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 4 (Problem XXXIII(b) power-of-a-point fourth proportional)",
       "facets": {
         "languages": [
           "English",
@@ -1590,8 +1590,8 @@
       "description": "Primary Witness: Folios 0037–0040 (printed pp. 21–24); FIG. 4 on fol. 0037 (p. 21) and FIG. 5 on fol. 0038 (p. 22).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1_300w_f0869620.webp",
-      "image_alt": "Archival 1893 engraving FIG. 4 of Problem XXXIII(b) showing power-of-a-point fourth proportional",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 4 (Problem XXXIII(b) power-of-a-point fourth proportional)",
       "facets": {
         "languages": [
           "English",
@@ -1612,8 +1612,8 @@
       "description": "Scope: Problems XXXIII, XXXIV, and XXXIV bis (fols. 0037–0040, pp. 21–24, FIGS. 4 & 5).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1_300w_f0869620.webp",
-      "image_alt": "Archival 1893 engraving FIG. 4 of Problem XXXIII(b) showing power-of-a-point fourth proportional",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv/0037.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 4 (Problem XXXIII(b) power-of-a-point fourth proportional)",
       "facets": {
         "languages": [
           "English",
@@ -1634,8 +1634,8 @@
       "description": "XXXV. — Construire la moyenne proportionnelle entre deux droites données M et N, X^2 = M \\cdot N.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1_300w_63983582.webp",
-      "image_alt": "Gravure originale FIG. 6 (1893, fol. 0042) du Problème XXXV(d) : moyenne proportionnelle AB = sqrt(MN)",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 6 (Problème XXXV(d))",
       "facets": {
         "languages": [
           "English",
@@ -1656,8 +1656,8 @@
       "description": "XXXV. — Construct the mean proportional between two given straight lines M and N, X^2 = M \\cdot N.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1_300w_63983582.webp",
-      "image_alt": "Archival 1893 engraving FIG. 6 of Problem XXXV(d) showing chord-reflection mean proportional AB = sqrt(MN)",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 6 (Problem XXXV(d) mean proportional AB)",
       "facets": {
         "languages": [
           "English",
@@ -1678,8 +1678,8 @@
       "description": "Primary Witness: Folios 0040–0043 (printed pp. 24–27); FIG. 6 on fol. 0042 (p. 26) and FIG. 7 on fol. 0043 (p. 27).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1_300w_63983582.webp",
-      "image_alt": "Archival 1893 engraving FIG. 6 of Problem XXXV(d) showing chord-reflection mean proportional AB = sqrt(MN)",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 6 (Problem XXXV(d) mean proportional AB)",
       "facets": {
         "languages": [
           "English",
@@ -1700,8 +1700,8 @@
       "description": "Scope: Problem XXXV — Five constructions of the mean proportional \\sqrt{MN} (fols. 0040–0043, pp. 24–27, FIGS. 6 & 7).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1_300w_63983582.webp",
-      "image_alt": "Archival 1893 engraving FIG. 6 of Problem XXXV(d) showing chord-reflection mean proportional AB = sqrt(MN)",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv/0042.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 6 (Problem XXXV(d) mean proportional AB)",
       "facets": {
         "languages": [
           "English",
@@ -1722,8 +1722,8 @@
       "description": "XXXVI. — Diviser une droite AB en moyenne et extrême raison.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1_300w_1297f619.webp",
-      "image_alt": "Gravure originale FIG. 8 (1893, fol. 0044) du Problème XXXVI(c) : section d'or en une seule droite",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 8 (Problème XXXVI(c), section d'or)",
       "facets": {
         "languages": [
           "English",
@@ -1745,8 +1745,8 @@
       "description": "XXXVI. — Divide a straight line AB in extreme and mean ratio.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1_300w_1297f619.webp",
-      "image_alt": "Archival 1893 engraving FIG. 8 of Problem XXXVI(c) showing Lemoine's 1-line Golden Section of AB",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 8 (Problem XXXVI(c) Golden Section over Q(sqrt(3), sqrt(5)))",
       "facets": {
         "languages": [
           "English",
@@ -1768,8 +1768,8 @@
       "description": "Primary Witness: Folios 0043–0044 (printed pp. 27–28); FIG. 8 appears on folio 0044 (p. 28).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1_300w_1297f619.webp",
-      "image_alt": "Archival 1893 engraving FIG. 8 of Problem XXXVI(c) showing Lemoine's 1-line Golden Section of AB",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 8 (Problem XXXVI(c) Golden Section over Q(sqrt(3), sqrt(5)))",
       "facets": {
         "languages": [
           "English",
@@ -1898,8 +1898,8 @@
       "description": "Nous allons compléter cette étude par quelques applications prises un peu au hasard et par quelques remarques qui permettront de comprendre mieux l’esprit et, je l’espère, l’utilité de notre méthode.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1_300w_9b6beb16.webp",
-      "image_alt": "Gravure originale FIG. 9 (1893, fol. 0050) du Problème XLVII : carré de Catalan sur AB",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 9 (Problème XLVII, carré de Catalan)",
       "facets": {
         "languages": [
           "English",
@@ -1920,8 +1920,8 @@
       "description": "We shall complete this study with a few applications chosen somewhat at random and a few remarks that will enable the reader to understand better the spirit and, I hope, the usefulness of our method.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1_300w_9b6beb16.webp",
-      "image_alt": "Archival 1893 engraving FIG. 9 of Problem XLVII showing Catalan's 4-circle square construction",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 9 (Problem XLVII Catalan's square on AB)",
       "facets": {
         "languages": [
           "English",
@@ -1942,8 +1942,8 @@
       "description": "Primary Witness: Folios 0050–0052 (printed pp. 34–36); FIG. 9 appears on folio 0050 (p. 34).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1_300w_9b6beb16.webp",
-      "image_alt": "Archival 1893 engraving FIG. 9 of Problem XLVII showing Catalan's 4-circle square construction",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 9 (Problem XLVII Catalan's square on AB)",
       "facets": {
         "languages": [
           "English",
@@ -1964,8 +1964,8 @@
       "description": "Scope: Problems XLVII (Catalan’s square, FIG. 9) and XLVIII (Chasles’s ellipse axes) (fols. 0050–0052, pp. 34–36).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1_300w_9b6beb16.webp",
-      "image_alt": "Archival 1893 engraving FIG. 9 of Problem XLVII showing Catalan's 4-circle square construction",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii/0050.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 9 (Problem XLVII Catalan's square on AB)",
       "facets": {
         "languages": [
           "English",
@@ -1986,8 +1986,8 @@
       "description": "Incircle and excircles (FIG. 1), capable circular segment (FIG. 2), common tangents & centers of similitude (FIG. 3), proportional segments (FIGS. 4–5), mean proportionals (FIGS. 6–7), 1-line Golden Section (FIG. 8), inversion, polarity…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1_300w_49599e64.webp",
-      "image_alt": "Gravure originale FIG. 1 (1893, fol. 0031) du Problème XXVII : cercle inscrit d'un triangle ABC",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 1 (Problème XXVII, cercle inscrit du triangle ABC)",
       "labels": [
         "geometrographie-part_03_circles_and_tangency"
       ]
@@ -2017,8 +2017,8 @@
       "description": "Nous avons dit plus haut que l’art des constructions géométriques ou Géométrographie reposait sur des principes de la plus extrême simplicité ; la digression à propos des constructions de MM. Chasles et Mannheim nous a fait différer…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1_300w_183783ac.webp",
-      "image_alt": "Gravure originale FIG. 10 (1893, fol. 0054) : division simultanée en 1/15 et 1/10 par triangle équilatéral",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 10 (division simultanée en 1/15 et 1/10)",
       "facets": {
         "languages": [
           "English",
@@ -2039,8 +2039,8 @@
       "description": "We said above that the art of geometric constructions, or Geometrography, rested upon principles of the most extreme simplicity; the digression concerning the constructions of Messrs. Chasles and Mannheim caused us to defer the statement…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1_300w_183783ac.webp",
-      "image_alt": "Archival 1893 engraving FIG. 10 showing Lemoine's equilateral-triangle 1/10 and 1/15 division of BC",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 10 (exact Menelaus rational division of equilateral triangle)",
       "facets": {
         "languages": [
           "English",
@@ -2061,8 +2061,8 @@
       "description": "Primary Witness: Folios 0052–0055 (printed pp. 36–39); FIG. 10 appears on folio 0054 (p. 38).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1_300w_183783ac.webp",
-      "image_alt": "Archival 1893 engraving FIG. 10 showing Lemoine's equilateral-triangle 1/10 and 1/15 division of BC",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 10 (exact Menelaus rational division of equilateral triangle)",
       "facets": {
         "languages": [
           "English",
@@ -2083,8 +2083,8 @@
       "description": "Scope: Principes (Five Guiding Principles) and simultaneous 1/10 & 1/15 equilateral-triangle division (fols. 0052–0055, pp. 36–39, FIG. 10).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1_300w_183783ac.webp",
-      "image_alt": "Archival 1893 engraving FIG. 10 showing Lemoine's equilateral-triangle 1/10 and 1/15 division of BC",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 10 (exact Menelaus rational division of equilateral triangle)",
       "facets": {
         "languages": [
           "English",
@@ -2105,8 +2105,8 @@
       "description": "La nouvelle géométrie du triangle rend encore plus évident combien il est indispensable de s’occuper systématiquement de l’art des constructions, car tout ce qui se rapporte à elle, en fait de constructions, revient en dernière analyse à…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1_300w_ef33da7c.webp",
-      "image_alt": "Gravure originale FIG. 11 (1893, fol. 0056) du Problème XLIX : point M par coordonnées normales l, m, n",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 11 (Problème XLIX, coordonnées normales)",
       "facets": {
         "languages": [
           "English",
@@ -2127,8 +2127,8 @@
       "description": "The new geometry of the triangle makes even more evident how indispensable it is to occupy oneself systematically with the art of constructions, for everything relating to it, in the matter of constructions, reduces in the last analysis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1_300w_ef33da7c.webp",
-      "image_alt": "Archival 1893 engraving FIG. 11 of Problem XLIX showing homothetic triangle A2B2C2 locating M from normal coordinates",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 11 (Problem XLIX normal coordinates l, m, n)",
       "facets": {
         "languages": [
           "English",
@@ -2149,8 +2149,8 @@
       "description": "Primary Witness: Folios 0056–0058 (printed pp. 40–42); FIG. 11 (the final printed figure of the 1893 Pau memoir) appears on folio 0056 (p. 40).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1_300w_ef33da7c.webp",
-      "image_alt": "Archival 1893 engraving FIG. 11 of Problem XLIX showing homothetic triangle A2B2C2 locating M from normal coordinates",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 11 (Problem XLIX normal coordinates l, m, n)",
       "facets": {
         "languages": [
           "English",
@@ -2171,8 +2171,8 @@
       "description": "Scope: Problem XLIX — Plotting any point M from proportional (S = 54) or absolute (S = 38) trilinear/normal coordinates (fols. 0056–0058, pp. 40–42, FIG. 11).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1_300w_ef33da7c.webp",
-      "image_alt": "Archival 1893 engraving FIG. 11 of Problem XLIX showing homothetic triangle A2B2C2 locating M from normal coordinates",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix/0056.g1.svg",
+      "image_alt": "Calibrated interactive vectorization of FIG. 11 (Problem XLIX normal coordinates l, m, n)",
       "facets": {
         "languages": [
           "English",
@@ -2535,8 +2535,8 @@
       "description": "Lemoine’s Five Guiding Principles and simultaneous 1/10 & 1/15 division (FIG. 10), normal coordinates (FIG. 11), modern triangle centers X(2), X(6), Brocard, Steiner X(99), Tarry X(98), Gergonne X(7), Spieker X(10), Nagel X(8), Neuberg Φ…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1_300w_183783ac.webp",
-      "image_alt": "Gravure originale FIG. 10 (1893, fol. 0054) : division simultanée en 1/15 et 1/10 par triangle équilatéral",
+      "image": "https://geometor.github.io/lemoine/geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division/0054.g1.svg",
+      "image_alt": "Vectorisation interactive calibrée de la FIG. 10 (division simultanée en 1/15 et 1/10)",
       "labels": [
         "geometrographie-part_04_triangle_and_reflections"
       ]
@@ -3229,6 +3229,21 @@
           "folio-audit",
           "release"
         ]
+      }
+    },
+    "log/26.334-084500/index": {
+      "id": "log/26.334-084500/index",
+      "docname": "log/26.334-084500/index",
+      "type": "log",
+      "title": "Release v0.2.1 — Vector-First Graphic Curation",
+      "url": "https://geometor.github.io/lemoine/log/26.334-084500/",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "Adopted photon-platform/publish v0.9.0 vector-first graphic curation across all 11 geometric diagram manifests (publish_png: false) and src/geometor/lemoine/assemble.py. Removed all 11 superseded routine diagram PNGs from…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Release v0.2.1 — Vector-First Graphic Curation",
+      "facets": {
+        "date": "2026-11-30 08:45:00"
       }
     },
     "log/index": {

@@ -3,15 +3,13 @@
 :canonical_id: Probs. XIX–XX
 :order: 4
 :folio: 0026
+:folios: 0026, 0027, 0028
 
 .. _lemoine-08_diameter_perpendiculars_xix_xx-fr:
 .. _lemoine-fr-perpendiculars-bisector:
 
 Problèmes XIX–XX : Centre d'un cercle et perpendiculaires
 =========================================================
-
-.. folio:: 0026
-   :page: p. 10
 
 **XIX.** — *Décrire un cercle sur une droite donnée* :g:`AB` *comme diamètre.*
 
@@ -28,9 +26,6 @@ Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)` ; simplicité 10 ; e
 *Méthode classique.*
 
 *a*) Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 3C_3)` ; simplicité 9 ; exactitude 5 ; 1 droite, 3 cercles.
-
-.. folio:: 0027
-   :page: p. 11
 
 *Autre méthode.*
 
@@ -69,9 +64,6 @@ Si l'on veut *élever une perpendiculaire quelconque à une droite (non tracée)
 *Abaisser d'un point* :g:`C` *extérieur à une droite (non tracée) donnée par deux points* :g:`A` *et* :g:`B`, *une perpendiculaire sur sa direction.*
 
 On mène :g:`A(AC)`, :g:`B(BC)` l'intersection de ces deux cercles est la perpendiculaire cherchée.
-
-.. folio:: 0028
-   :page: p. 12
 
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 4C_1 + 2C_3)` ; simplicité 9 ; exactitude 6 ; 1 droite, 2 cercles.
 

@@ -2,6 +2,7 @@
 :canonical_id: Probs. XXX–XXXII
 :order: 4
 :folio: 0035
+:folios: 0035, 0036
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-en:
 
@@ -9,9 +10,6 @@ Problems XXX–XXXII: Segment Division & Parallels
 ================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 19–20, fols. ``0035–0036``)
-
-.. folio:: 0035
-   :page: p. 19
 
 **XXX.** — *To construct a straight line* :g:`CD` *that is* :math:`n` *times a given length* :g:`AB'`: *1° without marking the intermediate divisions; 2° marking the divisions.*
 
@@ -30,9 +28,6 @@ I trace two arbitrary straight lines :g:`OH`, :g:`OL` . . . :math:`\mathrm{op.} 
 I lay off :g:`AB` along :g:`OH` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
 
 Along :g:`OL` I take the length :g:`OL` equal to :math:`n` times an arbitrary compass opening and I mark its last two divisions :g:`K` and :g:`L` . . . :math:`\mathrm{op.} : (2C_1 + nC_3)`.
-
-.. folio:: 0036
-   :page: p. 20
 
 Through :g:`K` I draw a parallel to :g:`LH` (without tracing :g:`LH`) . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`
 which cuts :g:`OH` at :g:`G`; :g:`GH` is the sought length.

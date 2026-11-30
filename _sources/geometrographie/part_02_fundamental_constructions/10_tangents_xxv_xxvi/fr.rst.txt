@@ -3,14 +3,12 @@
 :canonical_id: Probs. XXV–XXVI
 :order: 6
 :folio: 0030
+:folios: 0030
 
 .. _lemoine-10_tangents_xxv_xxvi-fr:
 
 Problèmes XXV–XXVI : Tangentes à un cercle donné
 ================================================
-
-.. folio:: 0030
-   :page: p. 14
 
 **XXV.** — *Tracer par un point* :g:`A` *pris sur une circonférence de centre* :g:`O` *une tangente à la circonférence.*
 

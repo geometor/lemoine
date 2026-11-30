@@ -15,8 +15,8 @@
 :excerpt: Lemoine's foundational treatise establishing geometrography—the quantitative measurement of simplicity and exactitude in geometric constructions via five elementary operations across 25 atomic leaves and 11 paired archival plates.
 :kicker: AFAS Pau 1892 / Paris 1893 & Scientia 1902 · 4 Parts · 25 Atomic Leaves
 :description: Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11.
-:card_image: geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.png
-:media_style: inverted-plate
+:card_image: geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg
+:media_style: vector
 
 .. _geometrographie-index:
 

@@ -2,6 +2,7 @@
 :canonical_id: Principes
 :order: 1
 :folio: 0052
+:folios: 0052, 0053, 0054, 0055
 
 .. _lemoine-20_principles_and_rational_division-en:
 
@@ -10,18 +11,12 @@ Five Guiding Principles & Simultaneous 1/10 and 1/15 Division
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 36–39, fols. ``0052–0055``)
 
-.. folio:: 0052
-   :page: p. 36
-
 We said above that the art of geometric constructions, or *Geometrography*, rested upon *principles* of the most extreme simplicity; the digression concerning the constructions of Messrs. :person:`Chasles <chasles>` and :person:`Mannheim <mannheim>` caused us to defer the statement of these principles; here they are:
 
 1° *In each construction, trace no useless line—that is to say, employ, when one can, either the traced lines of the given figure or those already traced in the course of the construction.*
 
 COROLLARY: trace, whenever possible, all circles of a given compass opening once their centers are placed, even though the drawing of these
 circles only appears later in the logical development of the solution; one must therefore, as we have already said, make a preliminary study of the question by a kind of reasoned sketch of the construction.
-
-.. folio:: 0053
-   :page: p. 37
 
 2° *Choose among the solutions of the same problem those whose total system of constructions leads to the simplest symbol.*
 
@@ -46,12 +41,7 @@ Constructions XXX and XXXI are rather complicated and *above all* give rise to a
 reason therefore to seek whether one cannot find another mode of constructions deriving from the properties of certain figures or from the values of the number :math:`n` and yielding a better practical result.
 
 Suppose, for example, that we have to draw a straight line that is :math:`\frac{1}{10}` of :g:`BC` and, at the same time,
-a straight line that is :math:`\frac{1}{15}` of :g:`BC`. By construction XXXI I construct :math:`B_1 C_1` which is :math:`\frac{1}{5}` of :g:`BC` :math:`\mathrm{op.} : (2R_1 + 2R_2 + 11C_1 + 13C_3)`, and to have :math:`\frac{1}{15}` of :g:`BC`, I have only to divide :math:`B_1 C_1` at point :g:`N'` between :math:`B_1` and :math:`C_1`
-
-.. folio:: 0054
-   :page: p. 38
-
-so that
+a straight line that is :math:`\frac{1}{15}` of :g:`BC`. By construction XXXI I construct :math:`B_1 C_1` which is :math:`\frac{1}{5}` of :g:`BC` :math:`\mathrm{op.} : (2R_1 + 2R_2 + 11C_1 + 13C_3)`, and to have :math:`\frac{1}{15}` of :g:`BC`, I have only to divide :math:`B_1 C_1` at point :g:`N'` between :math:`B_1` and :math:`C_1` so that
 :math:`\frac{N'C_1}{B_1 N} = \frac{1}{2}`; :math:`N'C_1` will be :math:`\frac{BC}{15}`. I can, in order to divide :math:`B_1 C_1` in the ratio of 1 to 2, employ the following procedure, simpler than the general procedure given for dividing a given straight line in a given ratio. Through :math:`B_1` I draw any straight line :math:`B_1 A'` and on :math:`B_1 A'` I mark any point :g:`M'` by taking :math:`B_1 M' = M'A'`
 :math:`\mathrm{op.} : (R_1 + R_2 + C_1 + C_2 + C_3)`; I take the symmetric :g:`A''` of :g:`A'` with respect to :math:`C_1` and draw :math:`A'' M'` cutting :math:`B_1 C_1` at :g:`N'` :math:`\mathrm{op.} : (4R_1 + 3R_2 + 2C_1 + C_3)`.
 
@@ -62,10 +52,6 @@ In all: :math:`\mathrm{op.} : (5R_1 + 3R_2 + 3C_1 + C_2 + 2C_3)` to divide :math
    \mathrm{Op.} : \left(7R_1 + 5R_2 + 14C_1 + C_2 + 15C_3\right); \quad \text{simplicity } 42; \quad \text{exactitude } 22; \quad 5\text{ lines}, 15\text{ circles}.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0054.g1.png
-      :alt: Archival 1893 engraving FIG. 10 showing Lemoine's equilateral-triangle 1/10 and 1/15 division of BC
-      :caption: FIG. 10 archival scan (Paris 1893, fol. 0054, p. 38): Simultaneous 1/15 (KG) and 1/10 (KE) division of BC.
 
    .. picture:: 0054.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 10 (exact Menelaus rational division of equilateral triangle)
@@ -91,9 +77,6 @@ It is evident that this figure yields many other divisions of :g:`BC`, for examp
    HF = GE = IH &= \frac{1}{6}\,BC; \qquad MC' = IE = FC' = \frac{1}{3}\,BC; \\
    LA = \frac{4}{7}\,BC; \qquad LC' &= \frac{3}{7}\,BC; \qquad LH = \frac{1}{14}\,BC; \qquad MB' = \frac{4}{3}\,BC; \qquad FG = \frac{BC}{\sqrt{3}};
    \end{aligned}
-
-.. folio:: 0055
-   :page: p. 39
 
 .. math::
 

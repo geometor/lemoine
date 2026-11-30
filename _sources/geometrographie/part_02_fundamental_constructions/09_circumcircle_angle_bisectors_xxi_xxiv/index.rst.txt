@@ -2,6 +2,7 @@
 :canonical_id: Probs. XXI–XXIV
 :order: 5
 :folio: 0028
+:folios: 0028, 0029, 0030
 
 .. _lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-en:
 
@@ -9,9 +10,6 @@ Problems XXI–XXIV: Circumcircle & Angle Bisectors
 =================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 12–14, fols. ``0028–0030``)
-
-.. folio:: 0028
-   :page: p. 12
 
 **XXI.** — *To describe a circumference passing through three given points.*
 
@@ -24,9 +22,6 @@ Problems XXI–XXIV: Circumcircle & Angle Bisectors
 If the given angle :g:`BAC` is determined by its vertex :g:`A` and by two points :g:`B` and :g:`C` each belonging to one of the sides of the angle to be divided, the symbol of the construction would be increased by the drawing of the two straight lines :g:`AB`, :g:`AC`;
 
 but one may save something and trace only one of them by operating as follows:
-
-.. folio:: 0029
-   :page: p. 13
 
 I trace :g:`AB` :math:`\mathrm{op.} : (2R_1 + R_2)`.
 
@@ -59,9 +54,6 @@ I take an arbitrary point :g:`M'` equidistant from :g:`G` and :g:`H`; I trace :g
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + 6C_1 + C_2 + 7C_3)`; simplicity 23; exactitude 13; 3 straight lines, 7 circles.
 
 There is a great number of simple solutions of the same problem which may be useful; but I give only this one, which is the simplest I have found, so as not to expand our memoir unduly. This observation applies to many other problems treated here.
-
-.. folio:: 0030
-   :page: p. 14
 
 :g:`M` is either the center of the circle inscribed in the triangle :g:`ACX`, or that of the escribed circle to the same triangle tangent to the side :g:`AC`, according as :g:`D` and :g:`B` are on one side or the other of :g:`AC` (which must not be drawn). I could have continued the construction by seeking
 

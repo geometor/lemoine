@@ -3,14 +3,12 @@
 :canonical_id: Probs. XXXIII–XXXIV
 :order: 5
 :folio: 0037
+:folios: 0037, 0038, 0039, 0040
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-fr:
 
 Problèmes XXXIII–XXXIV bis : Quatrième et troisième proportionnelles
 ====================================================================
-
-.. folio:: 0037
-   :page: p. 21
 
 **XXXIII.** — *Construire la quatrième proportionnelle* :g:`X` *à trois droites données* :math:`M, N, P` ;
 :math:`X = \frac{N \cdot P}{M}`, ou : *Diviser une longueur* :g:`P` *proportionnellement à deux longueurs données* :g:`M` *et* :g:`N`.
@@ -51,10 +49,6 @@ Je trace la droite :g:`RCD` (:g:`D` sur le cercle passant par :g:`A` et :g:`B`) 
 
 .. container:: lemoine-plate-pair
 
-   .. picture:: 0037.g1.png
-      :alt: Gravure originale FIG. 4 (1893, fol. 0037) du Problème XXXIII(b) : quatrième proportionnelle par sécantes
-      :caption: FIG. 4 — Fac-similé d'archives (Paris 1893, fol. 0037, p. 21) : puissance du point R (externe et interne).
-
    .. picture:: 0037.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 4 (Problème XXXIII(b))
       :caption: FIG. 4 — Vectorisation calibrée : cercles passant par A, B, C donnant directement RD = NP/M.
@@ -63,9 +57,6 @@ Je trace la droite :g:`RCD` (:g:`D` sur le cercle passant par :g:`A` et :g:`B`) 
 de la plus grande des trois lignes :g:`M`, :g:`N`, :g:`P` . . . :math:`\mathrm{op.} : (C_3)`.
 
 Je prends à partir d'un point quelconque :g:`R` de cette circonférence des cordes :g:`RA`, :g:`RB`, :g:`RC` égales respectivement à :g:`N`, :g:`P`, :g:`M`, :math:`\mathrm{op.} : (8C_1 + C_2 + 3C_3)`.
-
-.. folio:: 0038
-   :page: p. 22
 
 :g:`A` et :g:`B` étant de part et d'autre de :g:`R`, je trace :g:`AB` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
 
@@ -78,10 +69,6 @@ Je trace :g:`RE` qui coupe :g:`AB` en :g:`H` . . . :math:`\mathrm{op.} : (2R_1 +
 :math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + C_2 + 5C_3)` ; simplicité 23 ; exactitude 16 ; 2 droites, 5 cercles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0038.g1.png
-      :alt: Gravure originale FIG. 5 (1893, fol. 0038) du Problème XXXIII(c) : cordes dans un cercle arbitraire
-      :caption: FIG. 5 — Fac-similé d'archives (Paris 1893, fol. 0038, p. 22) : quatrième proportionnelle par cordes inscrites.
 
    .. picture:: 0038.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 5 (Problème XXXIII(c))
@@ -115,9 +102,6 @@ de connaître les principales constructions *non générales* des problèmes fon
 à l'occasion, et aussi de connaître les solutions *générales* moins simples que celles que nous donnons ici,
 parce que, quand certaines lignes sont déjà tracées sur la figure, elles peuvent devenir les plus simples ; mais avant de les accepter pour établir le symbole d'une construction, il faut : pour les premières,
 examiner si les conditions restrictives qu'elles exigent sont remplies ; pour les secondes, si leur emploi simplifie effectivement la construction.
-
-.. folio:: 0039
-   :page: p. 23
 
 **XXXIV.** — *Construire la troisième proportionnelle* :math:`X = \frac{N^2}{M}`.
 
@@ -160,9 +144,6 @@ on a :math:`CD = X`.
 
 La construction pour chacune d'elles est plus simple que les constructions générales XXXIII et XXXIV,
 parce qu'elle est exécutée dans un triangle tracé.
-
-.. folio:: 0040
-   :page: p. 24
 
 Je fais l'angle :math:`BAK = C`, :g:`K` étant sur :g:`BC` dans le sens :g:`BC`.
 
