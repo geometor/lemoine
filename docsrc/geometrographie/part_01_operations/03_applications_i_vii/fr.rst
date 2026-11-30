@@ -3,15 +3,13 @@
 :canonical_id: Apps. I–VII
 :order: 3
 :folio: 0021
+:folios: 0021
 
 .. _lemoine-03_applications_i_vii-fr:
 .. _lemoine-fr-fundamental-table:
 
 Applications I–VII
 ==================
-
-.. folio:: 0021
-   :page: p. 5
 
 APPLICATIONS
 ------------

@@ -3,14 +3,12 @@
 :canonical_id: Probs. LIV–LXIII
 :order: 4
 :folio: 0061
+:folios: 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068
 
 .. _lemoine-23_brocard_steiner_nagel_liv_lxiii-fr:
 
 Problèmes LIV–LXIII : Points de Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel et Neuberg
 ============================================================================================
-
-.. folio:: 0061
-   :page: p. 45
 
 **LIV.** — *Placer un* :term:`point de BROCARD <points-de-brocard>`.
 
@@ -34,9 +32,6 @@ sur :g:`B(R)`, etc., la droite :math:`B\omega` :math:`\mathrm{op.} : (2R_1 + R_2
 .. math::
 
    \mathrm{Op.} : \left(8R_1 + 4R_2 + 10C_1 + 6C_3\right) ; \quad \text{simplicité } 28 ; \quad \text{exactitude } 18 ; \quad 4\text{ droites}, 6\text{ cercles}.
-
-.. folio:: 0062
-   :page: p. 46
 
 **LV.** — *Placer les deux points de* BROCARD :math:`\omega` *et* :math:`\omega'`.
 
@@ -92,9 +87,6 @@ Je trace le diamètre :g:`RO` du cercle circonscrit :math:`\mathrm{op.} : (2R_1 
 
    \mathrm{Op.} : \left(10R_1 + 5R_2 + 8C_1 + 5C_3\right) ; \quad \text{simplicité } 28 ; \quad \text{exactitude } 18 ; \quad 5\text{ droites}, 5\text{ cercles}.
 
-.. folio:: 0063
-   :page: p. 47
-
 Remarquons que lorsque l'on place ainsi le point de *Tarry*, le point de
 *Steiner* se trouve préalablement placé par le symbole :math:`\mathrm{op.} : (8R_1 + 4R_2 + 8C_1 + 5C_3)`, symbole simple, mais cependant un peu moins
 que celui que nous venons de donner.
@@ -131,9 +123,6 @@ Si je n'avais pas utilisé la valeur de :math:`A'_c A'_b`,
 je n'aurais construit :math:`\frac{S}{R} = \frac{a h_a}{2R}` que par un symbole beaucoup plus compliqué ; il aurait fallu par exemple :
 mener la hauteur partant de :g:`A`, construire le cercle circonscrit pour avoir le diamètre rayon :math:`2R`, enfin, chercher la quatrième proportionnelle
 entre :g:`BC`, la hauteur, et :math:`2R`.
-
-.. folio:: 0064
-   :page: p. 48
 
 Dans notre première construction de :math:`\frac{S}{R}`, au lieu de mener les perpendiculaires de :g:`A`
 sur :g:`BC`, de :g:`A'` sur :g:`AB` et sur :g:`AC` en plaçant leurs symétriques, j'aurais pu employer la construction classique XX *a*,
@@ -177,9 +166,6 @@ qui se coupent en :g:`I` :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
 En tout : :math:`\mathrm{op.} : (8R_1 + 4R_2 + 10C_1 + 7C_3)` ; simplicité 29 ; exactitude 18 ; 4 droites, 7 cercles.
 
 Par transformation continue en :g:`A`, on placerait d'une façon analogue le point :math:`\frac{b+c}{a}`, :math:`\frac{c-a}{b}`, :math:`\frac{b-a}{c}`.
-
-.. folio:: 0065
-   :page: p. 49
 
 **LXI.** — *Placer le point de* :person:`NAGEL <nagel>` : :math:`\frac{p - a}{a}`, *etc.*
 
@@ -233,9 +219,6 @@ Au moyen des cercles :g:`C(CC')`, :g:`A(AA')`, je prends sur les arcs qu'ils com
 les symétriques :g:`C''` et :g:`A''` de :g:`C'` et de :g:`A'`, par rapport aux bissectrices des angles :g:`C` et :g:`A`, :g:`C''` et :g:`A''`
 sont sur les symédianes partant de :g:`C` et de :g:`A`.
 
-.. folio:: 0066
-   :page: p. 50
-
 Ces symédianes coupent :g:`AB` et :g:`CB` en :math:`C_1` et :math:`A_1` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 10C_1 + 4C_3)`.
 
 Je trace :g:`C' C_1`, :g:`A' A_1` :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
@@ -275,9 +258,6 @@ cinq fois la construction :math:`\mathrm{XXXIV}^{\textit{bis}}`, mais il y a des
 
 Je ne prendrai donc entre les branches du compas qu'une fois la corde, correspondant, dans les trois cercles tracés, aux angles :g:`A, B, C`, puisque ces cercles sont tracés et que je pourrai alors utiliser, pour les constructions des angles, la corde d'un angle au moment où je l'aurai dans les branches du compas ; j'économiserai par là : :math:`\mathrm{op.} : (4C_1)`.
 
-.. folio:: 0067
-   :page: p. 51
-
 J'ai ramené ainsi la solution à construire le point : :math:`\left(l_1 \frac{a}{c} - l_5\right)`, :math:`\left(l_3 - l_1 \frac{c}{b}\right)`, :math:`\left(l_2 - l_4 \frac{b}{c}\right)`, n'ayant encore fait que :math:`5[2R_1 + R_2 + 5C_1 + 3C_3] - 7C_1 - 7C_3 - 4C_1`, ou :math:`\mathrm{op.} : [10R_1 + 5R_2 + 14C_1 + 8C_3]`.
 
 Pour prendre les trois quatrièmes proportionnelles :math:`l_1 \cdot \frac{a}{c}`, :math:`l_1 \cdot \frac{c}{b}`, :math:`l_4 \cdot \frac{b}{c}` que j'appelle :math:`\lambda_1, \lambda_2, \lambda_3`, j'opère ainsi :
@@ -309,9 +289,6 @@ Il ne me restera plus, pour placer :g:`W`, qu'à faire la construction XLIX du p
 .. math::
 
    \mathrm{Op.} : \left(32R_1 + 16R_2 + 68C_1 + 32C_3\right) ; \quad \text{simplicité } 148 ; \quad \text{exactitude } 100 ; \quad 16\text{ droites}, 32\text{ cercles}.
-
-.. folio:: 0068
-   :page: p. 52
 
 *b)* Je m'appuierai, pour effectuer la seconde construction, sur le moyen de construire le point :math:`V_1 : x' x_1 (y' z_1 - z' y_1)`, etc., connaissant les points :math:`M' : x', y', z'` et :math:`M_1 : x_1, y_1, z_1`, moyen que j'ai donné au Congrès de Marseille, *A. F.*, 1891, p. 155, n° 13 [#f_0068_1]_.
 

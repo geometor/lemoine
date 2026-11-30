@@ -2,6 +2,7 @@
 :canonical_id: Prob. XVIII
 :order: 3
 :folio: 0026
+:folios: 0026
 
 .. _lemoine-07_bisector_reflection_xviii-en:
 .. _lemoine-en-bisector-reflection:
@@ -10,9 +11,6 @@ Problems XVIII & XVIII bis: Perpendicular Bisector & Point Reflection
 =====================================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, p. 10, fols. ``0026``)
-
-.. folio:: 0026
-   :page: p. 10
 
 **XVIII.** — *To trace the perpendicular at its midpoint to a straight line bounded by two points, or to place the midpoint of a given length.*
 

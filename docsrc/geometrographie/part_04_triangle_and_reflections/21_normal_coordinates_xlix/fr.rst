@@ -3,14 +3,12 @@
 :canonical_id: Prob. XLIX
 :order: 2
 :folio: 0056
+:folios: 0056, 0057, 0058
 
 .. _lemoine-21_normal_coordinates_xlix-fr:
 
 Problème XLIX : Point déterminé par ses coordonnées normales
 ============================================================
-
-.. folio:: 0056
-   :page: p. 40
 
 La nouvelle géométrie du triangle rend encore plus évident combien il est indispensable de s'occuper systématiquement de *l'art des constructions*, car
 tout ce qui se rapporte à elle, en fait de constructions, revient en dernière analyse à la construction des points *remarquables*,
@@ -22,10 +20,6 @@ dans cette géométrie et de connaître les principales constructions parmi les 
 les plus simples dans tels ou tels tracés d'ensemble.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0056.g1.png
-      :alt: Gravure originale FIG. 11 (1893, fol. 0056) du Problème XLIX : point M par coordonnées normales l, m, n
-      :caption: FIG. 11 — Fac-similé d'archives (Paris 1893, fol. 0056, p. 40) : triangle homothétique A₂B₂C₂ et centre M.
 
    .. picture:: 0056.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 11 (Problème XLIX, coordonnées normales)
@@ -44,9 +38,6 @@ déterminer d'abord des droites proportionnelles à ces quantités, nous en donn
 trois perpendiculaires, une à chaque côté, en décrivant des sommets trois cercles d'un même rayon suffisant mais quelconque.
 Les intersections de ces cercles deux à deux donnent les trois médiatrices, il est évident que les rayons des trois
 cercles n'ont pas besoin d'être égaux pour tracer des perpendiculaires qui ne seraient pas les médiatrices, mais c'est plus commode :math:`\mathrm{op.} : (6R_1 + 3R_2 + 3C_1 + 3C_3)`.
-
-.. folio:: 0057
-   :page: p. 41
 
 Sur chaque côté du triangle, :g:`BC` par exemple, je prends le pied :g:`A'` de la perpendiculaire menée à ce côté
 et je détermine le sommet :g:`A₁` opposé à :g:`A'` d'un carré :math:`A' a A_1 \alpha_1` de côté :math:`l` dont les côtés seraient dirigés suivant
@@ -87,9 +78,6 @@ effectivement définitifs.
 1° Je prends :math:`l` :math:`\mathrm{op.} : (2C_1)`.
 
 Je décris :g:`C(l)` et je mène les deux perpendiculaires en :g:`C` à :g:`CA` et à :g:`CB` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 5C_3)`.
-
-.. folio:: 0058
-   :page: p. 42
 
 Je prends :math:`m` que je porte dans le sens convenable en :math:`C\mu` sur la perpendiculaire à :g:`CA` ; ce transport n'a pas besoin
 d'être fait pour :math:`l` qui se trouve placé sur le cercle :g:`C(l)` :math:`\mathrm{op.} : (3C_1 + C_3)`.

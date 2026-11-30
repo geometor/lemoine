@@ -2,6 +2,7 @@
 :canonical_id: Prob. XVII
 :order: 2
 :folio: 0025
+:folios: 0025, 0026
 
 .. _lemoine-06_parallels_xvii-en:
 .. _lemoine-en-parallel-tarry:
@@ -10,9 +11,6 @@ Problem XVII: Parallel Through an External Point
 ================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 9–10, fols. ``0025–0026``)
-
-.. folio:: 0025
-   :page: p. 9
 
 **XVII.** — *Through a point* :g:`A` *taken outside a straight line* :g:`BC`, *to draw a parallel to that straight line.*
 
@@ -31,9 +29,6 @@ Symbol: :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`; simplicity 9; exactit
 2° I construct a rhombus :g:`ABCD`:
 
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 3C_1 + 3C_3)`; simplicity 9; exactitude 5; 1 straight line, 3 circles.
-
-.. folio:: 0026
-   :page: p. 10
 
 REMARK. — These simplifications are important on account of the frequency of this construction in drafting plates.
 

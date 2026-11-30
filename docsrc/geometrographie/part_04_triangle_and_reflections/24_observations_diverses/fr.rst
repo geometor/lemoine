@@ -3,23 +3,18 @@
 :canonical_id: Observations
 :order: 5
 :folio: 0068
+:folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 
 .. _lemoine-24_observations_diverses-fr:
 
 Observations diverses : Conventions, notation d'Oran et réponses à Mannheim et Brocard
 ======================================================================================
 
-.. folio:: 0068
-   :page: p. 52
-
 J'ai traité cette question surtout pour donner un exemple de la façon de discuter les problèmes de construction ; j'ajouterai que les constructions tirées des théorèmes de la géométrie du triangle (comme la construction *b* de ce point :math:`W`) sont, pour ainsi dire, toujours beaucoup plus simples que celles qui sont déduites simplement de la valeur des coordonnées du point à construire, quelque soin que l'on mette d'ailleurs, comme je l'ai fait ici, à économiser les constructions en profitant de toutes les simplifications que la nature des données suggère.
 
 Toutes ces remarques *très simples* qui se font vite et facilement dès que l'on a un peu l'habitude de construire avec nos principes sont, comme l'on voit, fort longues et assez fastidieuses à détailler, à cause même de leur degré d'évidence ; en suivant ce mémoire, un crayon à la main, on verra qu'il se lit sans aucun effort et que presque partout la pensée du lecteur suivra immédiatement ou même devancera notre exposition, car les connaissances nécessitées par la théorie proprement dite de *l'art des constructions* se bornent aux trois premiers livres de la Géométrie de *Legendre*.
 
 J'ai répété quelquefois diverses observations ; je ne l'ai pas fait sans intention, car le sujet traité étant nouveau, j'ai cru bon d'insister ainsi sur certains détails lorsqu'ils se présentaient à plusieurs endroits d'une façon naturelle, afin de ne pas obliger le lecteur à se souvenir de tout ce qui avait été dit précédemment.
-
-.. folio:: 0069
-   :page: p. 53
 
 Nous n'avons pas eu pour but, dans l'étude de la Simplicité et de l'Exactitude des constructions, de créer quelque chose qui correspondît exactement aux cas de la pratique ; nous croyons, du reste, la chose impossible pour beaucoup de raisons : par exemple, on ne peut que compter également, dans une théorie quelconque, l'intersection de deux droites, quelles qu'elles soient, l'intersection d'un cercle et d'une droite, etc., et si, dans une épure, l'une des droites est tout entière hors du papier, si le cercle a un rayon considérable, si les deux droites coïncident presque, etc., etc., les opérations sont, en réalité, quelquefois impraticables, quelquefois fort difficiles ; aussi l'appréciation de toutes les combinaisons diverses qui peuvent se présenter de cette façon échappe bien évidemment à toute mesure. De ce que nos mesures ne correspondent pas à la réalité immédiate, on ne peut conclure à la stérilité de la méthode, pas plus que — *si parva licet componere magnis* — on ne peut dire de la mécanique rationnelle qu'elle est inutile parce qu'elle ne correspond point à la pratique. Du reste, rien que ce travail, où sont simplifiées effectivement par notre méthode les constructions fondamentales, séculairement admises, de la géométrie, suffit pour établir son utilité, car il est difficile de croire que si l'attention des géomètres avait été attirée de ce côté, ils eussent mis comme à plaisir, de toute antiquité, dans les traités didactiques, des types de construction compliqués, s'ils avaient pensé qu'il en existât de plus simples.
 
@@ -33,9 +28,6 @@ C'est-à-dire que nous opérons sur une feuille infinie et que la grandeur des c
 
 C'est dans le même esprit que nous avons raisonné pour donner le même symbole :math:`C_1` à l'opération qui consiste à mettre la pointe d'un compas en un point :math:`A` lorsqu'une des pointes est libre et à l'opération qui consiste à mettre la seconde pointe du compas en un point :math:`A` lorsque la première est maintenue en un autre point :math:`B`, — opération que l'on fait pour prendre, entre les branches du compas, la distance qui sépare les deux points :math:`A` et :math:`B`. — Nous n'avons considéré que ceci : *dans les deux cas* nous faisons coïncider une pointe avec un point déterminé, ne nous occupant pas de la *manœuvre* à laquelle l'instrument nous oblige pour cela ; on peut remarquer, du reste, que si la *manœuvre* est différente effectivement, le soin à mettre pour faire les deux opérations est le même, si l'on veut obtenir la plus grande exactitude possible. Dans une pareille théorie, l'on se trouvera toujours entre la spéculation pure et les faits, puisqu'il n'y a pas de représentation réelle du point, ce que nous considérons comme tel, étant une petite surface, soit sur l'épure, soit à la pointe du compas, etc.
 
-.. folio:: 0070
-   :page: p. 54
-
 Il pourrait encore sembler nécessaire de tenir compte du nombre de fois que la construction oblige à changer d'instruments en quittant le compas pour reprendre la règle et réciproquement ; on emploierait pour cela un nouveau symbole, — la chose serait, du reste, facile — mais elle nous semble superflue et ne se trouve pas dans le point de vue où nous nous sommes placés ; d'abord, ce changement d'instrument n'est ni une opération de préparation :math:`R_1, C_1, C_2`, ni une opération de tracé :math:`R_2, C_3`, qui importe au résultat ; ensuite l'idée qui la ferait admettre, c'est le désir de tenir compte du temps et nous ne considérons pas directement cet élément. Nous disons que la construction :math:`A` est plus simple que la construction :math:`B` si :math:`A` exige moins d'opérations élémentaires théoriques que la construction :math:`B`, voilà tout.
 
 Les positions des données amènent *en pratique* des impossibilités ou des complications de tracés pour résoudre les difficultés, alors le temps serait évidemment un élément à considérer, mais nous croyons impossible de le faire théoriquement ; on peut objecter aussi que le temps employé à l'étude préliminaire de la construction à exécuter compense celui qu'on gagnerait à exécuter l'épure sans tant de recherches, mais d'abord un peu d'exercice rend cet examen rapide et, surtout, nous ne considérons pas le *temps*, mais nous avons en vue *l'exactitude* de l'épure qui est évidemment d'autant plus grande qu'il y a moins d'opérations à effectuer, puisque chacune d'elles entraîne une erreur [#f_0070_1]_.
@@ -43,9 +35,6 @@ Les positions des données amènent *en pratique* des impossibilités ou des com
 C'est toujours en suivant la même idée théorique que nous avons adopté l'hypothèse que les opérations *élémentaires* :math:`R_1, R_2, C_1, C_2, C_3` étaient égales pour former le coefficient de simplicité, nous les considérons comme des *éléments* et une opération de simplicité :math:`n` est une opération qui exige :math:`n` opérations élémentaires.
 
 Il serait facile d'imaginer des moyens qui *sembleraient* évaluer les rapports de la durée des opérations élémentaires en faisant exécuter en même temps plusieurs constructions *déterminées*, par des ensembles de bons dessinateurs, lesquels répéteraient :math:`m` fois la même construction, de marquer le temps et de déduire de là, en prenant les coefficients de :math:`R_1,` :math:`R_2`, etc. comme inconnues, des équations qui permettraient de déterminer leurs rapports de durée ; mais en y réfléchissant un peu, l'on voit que l'on n'aurait ainsi que des valeurs s'appliquant aux circonstances particulières des épures adoptées pour faire cette expérience, et nullement à la pratique générale ; la chose peut avoir cependant un intérêt de curiosité, quoique nous ne fassions pas intervenir directement le temps dans *l'art de la construction géométrique*, et nous avons le projet de la mettre à exécution, si nous trouvons des circonstances favorables pour cela.
-
-.. folio:: 0071
-   :page: p. 55
 
 J'ai déjà dit que les géomètres n'avaient jusqu'ici cherché que la simplicité spéculative du raisonnement et de l'expression, qu'ils n'ont pas paru soupçonner que la simplicité de la construction réelle était tout autre.
 
@@ -68,9 +57,6 @@ Avec une règle on ne peut faire autre chose, pour une construction, que :
 Et, avec un compas, que : prendre entre les branches du compas la distance de deux points : :math:`\mathrm{op.} : (\gamma_1)`.
 
 Reporter cette distance sur une ligne donnée :
-
-.. folio:: 0072
-   :page: p. 56
 
 - Soit à partir d'un point quelconque : :math:`\mathrm{op.} : (\gamma'_1)`.
 - Soit à partir d'un point donné : :math:`\mathrm{op.} : (\gamma''_1)`.
@@ -103,9 +89,6 @@ Comme achèvement des idées émises dans le mémoire du Congrès d'Oran déjà 
 
 J'ai dit dans le cours du travail que je viens de soumettre à votre appréciation : *Les géomètres ne se sont jamais occupé des constructions jusqu'à leur exécution matérielle finale.* Il est certain que, à la lecture de cette phrase, il viendra à l'esprit des géomètres une protestation contre cette assertion : *mais, au contraire, c'est le but final des théorèmes et l'on* *s'en préoccupe toujours.* Je ne doute pas que cette réflexion ne soit faite, car elle n'a jamais manqué d'être la réponse à mon affirmation quand je la produisais en conversation. Je ne crois pas pouvoir mieux la réfuter et prouver ma thèse qu'en citant ici *(avec l'assentiment des géomètres mis en cause)*, deux faits typiques :
 
-.. folio:: 0073
-   :page: p. 57
-
 Au mois de novembre 1891, j'avais, à une séance de la Société mathématique, parlé de mes idées sur *l'art des constructions géométriques*, et je causais de ce sujet avec M. :person:`Mannheim <mannheim>`, en sortant.
 
 Je suis ravi de pouvoir citer M. :person:`Mannheim <mannheim>` à cette occasion, car, pas un géomètre n'a mieux que lui — avec une préoccupation évidente — donné élégamment, sur les sujets qui l'ont occupé : surface de l'onde, rayons de courbure, vis à filets triangulaires, construction des axes d'une ellipse connaissant deux diamètres conjugués, mémoire d'optique géométrique, géométrie cinématique, et dans ses cours à l'École Polytechnique, etc., des constructions finales claires et simplement *exprimées*.
@@ -125,9 +108,6 @@ Examinons ce qu'il aurait à faire pour tracer ainsi l'axe radical, les deux cer
 1° Tracer deux des tangentes communes aux deux cercles ;
 
 2° Placer les points de contact ; 3° Prendre les deux milieux de la distance qui sépare les points de contact ;
-
-.. folio:: 0074
-   :page: p. 58
 
 4° Enfin, joindre ces deux milieux.
 
@@ -154,9 +134,6 @@ Je copie le passage y relatif de sa réponse.
 Analysons cette construction en l'exécutant à la lettre, mais en prenant cependant les constructions *réduites* de ce mémoire.
 
 1° Je trace le cercle circonscrit (voir construction XXI) : :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)`.
-
-.. folio:: 0075
-   :page: p. 59
 
 2° Je trace les trois tangentes en :math:`A`, en :math:`B` et en :math:`C` (voir construction XXV) : :math:`\mathrm{op.} : (6R_1 + 3R_2 + 12C_1 + 9C_3)`.
 
@@ -193,9 +170,6 @@ J'ai cité deux exemples qui me paraissent caractéristiques.
 *A duobus discete omnes.*
 
 Je crois que tout ce que nous venons d'exposer présente la Géométrographie comme un corps de doctrine à peu près complet en ce qui concerne la géométrie de la droite et du cercle telle que l'entendaient les Grecs, mais il reste deux applications à faire en détail au point de vue moderne :
-
-.. folio:: 0076
-   :page: p. 60
 
 1° L'application à la géométrie descriptive en ajoutant l'usage de l':term:`équerre <equerre>` et d'un nouveau symbole d'opération élémentaire y relatif.
 

@@ -3,14 +3,12 @@
 :canonical_id: Probs. XXX–XXXII
 :order: 4
 :folio: 0035
+:folios: 0035, 0036
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-fr:
 
 Problèmes XXX–XXXII : Division d'une droite en parties égales ou proportionnelles
 =================================================================================
-
-.. folio:: 0035
-   :page: p. 19
 
 **XXX.** — *Construire une droite* :g:`CD` *qui soit* :math:`n` *fois une longueur donnée* :g:`AB'` :
 *1° sans marquer les divisions intermédiaires ; 2° en marquant les divisions.*
@@ -31,9 +29,6 @@ Je porte :g:`AB` en :g:`OH` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
 
 Sur :g:`OL` je prends la longueur :g:`OL` égale à :math:`n` fois une ouverture de compas quelconque
 et j'en marque les deux dernières divisions :g:`K` et :g:`L` . . . :math:`\mathrm{op.} : (2C_1 + nC_3)`.
-
-.. folio:: 0036
-   :page: p. 20
 
 Par :g:`K` je mène une parallèle à :g:`LH` (sans tracer :g:`LH`) . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`
 qui coupe :g:`OH` en :g:`G` ; :g:`GH` est la longueur cherchée.

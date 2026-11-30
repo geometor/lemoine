@@ -2,6 +2,7 @@
 :canonical_id: Probs. LIV–LXIII
 :order: 4
 :folio: 0061
+:folios: 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068
 
 .. _lemoine-23_brocard_steiner_nagel_liv_lxiii-en:
 
@@ -9,9 +10,6 @@ Problems LIV–LXIII: Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel & Neuber
 ===============================================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 45–52, fols. ``0061–0068``)
-
-.. folio:: 0061
-   :page: p. 45
 
 **LIV.** — *Place a* :term:`BROCARD point <points-de-brocard>`.
 
@@ -33,9 +31,6 @@ By means of the arc it intercepts on :g:`C(R)`, I trace, transferring it onto :g
 .. math::
 
    \mathrm{Op.} : \left(8R_1 + 4R_2 + 10C_1 + 6C_3\right); \quad \text{simplicity } 28; \quad \text{exactitude } 18; \quad 4\text{ lines}, 6\text{ circles}.
-
-.. folio:: 0062
-   :page: p. 46
 
 **LV.** — *Place both* BROCARD *points* :math:`\omega` *and* :math:`\omega'`.
 
@@ -80,9 +75,6 @@ I trace the diameter :g:`RO` of the circumscribed circle :math:`\mathrm{op.} : (
 
    \mathrm{Op.} : \left(10R_1 + 5R_2 + 8C_1 + 5C_3\right); \quad \text{simplicity } 28; \quad \text{exactitude } 18; \quad 5\text{ lines}, 5\text{ circles}.
 
-.. folio:: 0063
-   :page: p. 47
-
 Let us remark that when one thus places the *Tarry* point, the *Steiner* point finds itself previously placed by the symbol :math:`\mathrm{op.} : (8R_1 + 4R_2 + 8C_1 + 5C_3)`, a simple symbol, yet slightly less so than the one we have just given.
 
 **LVIII.** — *Construct the length* :math:`\frac{S}{R}` *or* :math:`\frac{2S}{R}` *in a triangle.*
@@ -110,12 +102,7 @@ In all:
 
 I give this construction LVIII only as a very simple example of the remarks that the application of a construction can prompt, and also to show the usefulness of retaining in memory, or of noting down, the value of a fairly large number of elements of the triangle, in order to shorten constructions when the occasion arises.
 
-Had I not used the value of :math:`A'_c A'_b`, I would have constructed :math:`\frac{S}{R} = \frac{a h_a}{2R}` only by a much more complicated symbol; it would have been necessary, for example: to draw the altitude starting from :g:`A`, to construct the circumscribed circle in order
-
-.. folio:: 0064
-   :page: p. 48
-
-to have the diameter radius :math:`2R`, and finally to seek the fourth proportional between :g:`BC`, the altitude, and :math:`2R`.
+Had I not used the value of :math:`A'_c A'_b`, I would have constructed :math:`\frac{S}{R} = \frac{a h_a}{2R}` only by a much more complicated symbol; it would have been necessary, for example: to draw the altitude starting from :g:`A`, to construct the circumscribed circle in order to have the diameter radius :math:`2R`, and finally to seek the fourth proportional between :g:`BC`, the altitude, and :math:`2R`.
 
 In our first construction of :math:`\frac{S}{R}`, instead of drawing the perpendiculars from :g:`A` onto :g:`BC` and from :g:`A'` onto :g:`AB` and :g:`AC` by placing their symmetrics, I could have used the classical construction XX *a*, and I would have obtained the line :math:`\frac{S}{R}` by the symbol :math:`\mathrm{op.} : (6R_1 + 3R_2 + 9C_1 + 9C_3)`, of the same simplicity, yet requiring more lines;
 let us remark, moreover, that I could not then have constructed :math:`\frac{2S}{R}` as simply as I did.
@@ -154,9 +141,6 @@ In all:
    \mathrm{op.} : \left(8R_1 + 4R_2 + 10C_1 + 7C_3\right); \quad \text{simplicity } 29; \quad \text{exactitude } 18; \quad 4\text{ lines}, 7\text{ circles}.
 
 By continuous transformation in :g:`A`, one would place in an analogous way the point :math:`\frac{b+c}{a}`, :math:`\frac{c-a}{b}`, :math:`\frac{b-a}{c}`.
-
-.. folio:: 0065
-   :page: p. 49
 
 **LXI.** — *Place the* :person:`NAGEL <nagel>` *point:* :math:`\frac{p - a}{a}`, *etc.*
 
@@ -197,12 +181,7 @@ I place :g:`A'` and :g:`C'` as follows:
 I take :g:`AC`; I trace the parallel to :g:`AC` drawn through :g:`B` by drawing a rhombus whose side has length :g:`AC`, resting on the straight line :g:`AC`, with one vertex at :g:`B`;
 the points :g:`A'` and :g:`C'` are thus placed by the intersections of this parallel and of the circle :g:`B(AC)` which served to trace it :math:`\mathrm{op.} : (2R_1 + R_2 + 5C_1 + 3C_3)`.
 
-This requires that I have chosen for :g:`B` a vertex such that :g:`AC` is greater than the altitude starting from :g:`B`. By means of circles :g:`C(CC')`, :g:`A(AA')`, I
-
-.. folio:: 0066
-   :page: p. 50
-
-take
+This requires that I have chosen for :g:`B` a vertex such that :g:`AC` is greater than the altitude starting from :g:`B`. By means of circles :g:`C(CC')`, :g:`A(AA')`, I take
 on the arcs they subtend between the sides of angles :g:`C` and :g:`A` the symmetrics :g:`C''` and :g:`A''` of :g:`C'` and :g:`A'`, with respect to the bisectors of angles :g:`C` and :g:`A`; :g:`C''` and :g:`A''` lie on the symmedians starting from :g:`C` and from :g:`A`.
 
 These symmedians cut :g:`AB` and :g:`CB` at :math:`C_1` and :math:`A_1` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 10C_1 + 4C_3)`.
@@ -239,12 +218,7 @@ to obtain :math:`\frac{b^2}{c}`, :math:`\frac{a^2}{c}`, angles :g:`A` and :g:`B`
 
 (Refer to the detail of the cited construction.)
 
-I shall therefore take between the legs of the compass only once the chord
-
-.. folio:: 0067
-   :page: p. 51
-
-corresponding, in the three traced circles, to angles :g:`A, B, C`, since these circles are traced
+I shall therefore take between the legs of the compass only once the chord corresponding, in the three traced circles, to angles :g:`A, B, C`, since these circles are traced
 and I shall then be able to use, for the constructions of the angles, the chord of an angle at the moment when I hold it between the legs of the compass; I shall thereby save :math:`\mathrm{op.} : (4C_1)`.
 
 I have thus reduced the solution to constructing the point :math:`\left(l_1 \frac{a}{c} - l_5\right)`, :math:`\left(l_3 - l_1 \frac{c}{b}\right)`, :math:`\left(l_2 - l_4 \frac{b}{c}\right)`, having as yet performed only :math:`5[2R_1 + R_2 + 5C_1 + 3C_3] - 7C_1 - 7C_3 - 4C_1`, or :math:`\mathrm{op.} : [10R_1 + 5R_2 + 14C_1 + 8C_3]`.
@@ -278,9 +252,6 @@ It will only remain for me, to place :g:`W`, to execute construction XLIX of the
 .. math::
 
    \mathrm{Op.} : \left(32R_1 + 16R_2 + 68C_1 + 32C_3\right); \quad \text{simplicity } 148; \quad \text{exactitude } 100; \quad 16\text{ lines}, 32\text{ circles}.
-
-.. folio:: 0068
-   :page: p. 52
 
 *b)* I shall rely, to carry out the second construction, upon the means of constructing the point :math:`V_1 : x' x_1 (y' z_1 - z' y_1)`, etc., knowing the points :math:`M' : x', y', z'` and :math:`M_1 : x_1, y_1, z_1`, a means which I gave at the Marseille Congress, *A. F.*, 1891, p. 155, no. 13 [*]_.
 

@@ -3,6 +3,7 @@
 :canonical_id: Prob. XXVII
 :order: 1
 :folio: 0031
+:folios: 0031, 0032
 
 .. _lemoine-11_incircle_xxvii-fr:
 .. _geometrographie-part-03-fr:
@@ -11,9 +12,6 @@
 
 Problème XXVII : Inscrire un cercle dans un triangle donné ABC
 ==============================================================
-
-.. folio:: 0031
-   :page: p. 15
 
 **XXVII.** — *Inscrire un cercle dans un triangle donné ABC.*
 
@@ -28,10 +26,6 @@ Si l'on voulait tracer les trois autres cercles tangents, on aurait en plus à a
 Voici une solution plus simple, mais qui ne se présenterait certes point à l'esprit si l'on ne dirigeait point l'attention vers la recherche systématique de la simplicité de la construction (*fig. 1*).
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0031.g1.png
-      :alt: Gravure originale FIG. 1 (1893, fol. 0031) du Problème XXVII : cercle inscrit d'un triangle ABC
-      :caption: FIG. 1 — Fac-similé d'archives (Paris 1893, fol. 0031, p. 15) : construction géométrographique du cercle inscrit.
 
    .. picture:: 0031.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 1 (Problème XXVII, cercle inscrit du triangle ABC)
@@ -52,9 +46,6 @@ Je décris :g:`O(OR)` qui est le cercle cherché . . . :math:`\mathrm{op.} : (2C
 :math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + 6C_3)` ; simplicité 23 ; exactitude 15 ; 2 droites, 6 cercles.
 
 En appliquant la *transformation continue* (voir *A. F.*, Congrès de Marseille, 1891), on arrive immédiatement à la construction qu'il faudrait faire pour tracer un cercle ex-inscrit ; elle a le même symbole que celle du tracé du cercle inscrit.
-
-.. folio:: 0032
-   :page: p. 16
 
 Si l'on veut tracer les quatre cercles tangents, il vaut mieux commencer par les trois cercles ex-inscrits et finir par le cercle inscrit en joignant :math:`\mathrm{AO}_a`, :math:`\mathrm{BO}_b`, etc.
 

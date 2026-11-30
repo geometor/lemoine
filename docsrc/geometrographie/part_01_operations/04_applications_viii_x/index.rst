@@ -2,14 +2,12 @@
 :canonical_id: Apps. VIII–X
 :order: 4
 :folio: 0022
+:folios: 0022
 
 .. _lemoine-04_applications_viii_x-en:
 
 Applications VIII–X
 ===================
-
-.. folio:: 0022
-   :page: p. 6
 
 **VIII.** — *To lay off a given length (to be taken with the compass) upon a given line from an indeterminate point of that line or from a determined point of that line:*
 

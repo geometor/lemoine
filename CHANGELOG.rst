@@ -2,6 +2,11 @@
 changelog
 =========
 
+0.2.1 (2026-11-30)
+------------------
+
+- **changed**: Adopted ``photon-platform/publish`` ``v0.9.0``–``v0.10.0`` across all 11 diagram manifests and ``src/geometor/lemoine/assemble.py``: replaced all 11 routine diagram PNGs in ``docsrc/geometrographie/`` with calibrated ``.euclid-graphic`` ``.g1.svg`` vectors (preserving original archival crops untouched in ``resources/``), updated the Book Root hero card to ``0044.g1.svg`` (``:media_style: vector``), removed inline ``.. folio::`` body milestones for unbroken reading prose, and moved all source-folio links into ``:folios:`` frontmatter for the bottom navigation bar.
+
 0.2.0 (2026-11-30)
 ------------------
 

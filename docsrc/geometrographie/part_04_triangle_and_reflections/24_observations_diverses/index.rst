@@ -2,6 +2,7 @@
 :canonical_id: Observations
 :order: 5
 :folio: 0068
+:folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
 
 .. _lemoine-24_observations_diverses-en:
 
@@ -10,9 +11,6 @@ Various Observations: Idealizations, Oran Notation & Replies to Mannheim and Bro
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 52–60, fols. ``0068–0076``)
 
-.. folio:: 0068
-   :page: p. 52
-
 I have treated this question especially to give an example of how construction problems are discussed; I will add that constructions drawn from theorems of the geometry of the triangle (like construction *b* of this point :math:`W`) are, so to speak, always much simpler than those deduced merely from the value of the coordinates of the point to be constructed, 
 whatever care one takes, moreover, as I have done here, to economize the constructions by taking advantage of all simplifications suggested by the nature of the data.
 
@@ -20,12 +18,7 @@ All these *very simple* remarks, which are made quickly and easily as soon as on
 quite long and somewhat tedious to detail, precisely because of their degree of obviousness; in following this memoir, pencil in hand, one will see that it reads without any effort and that almost everywhere the reader's thought will immediately follow or even anticipate our exposition, since the knowledge required by the theory properly so called of 
 *the art of constructions* is confined to the first three books of Legendre's Geometry.
 
-I have occasionally repeated various observations; I have not done so unintentionally, for the subject treated being new, I thought it well to insist thus
-
-.. folio:: 0069
-   :page: p. 53
-
-on certain details whenever they arose naturally in several places, so as not to compel the reader to remember everything that had been said previously.
+I have occasionally repeated various observations; I have not done so unintentionally, for the subject treated being new, I thought it well to insist thus on certain details whenever they arose naturally in several places, so as not to compel the reader to remember everything that had been said previously.
 
 We did not have as our aim, in studying the Simplicity and Exactitude of constructions, to create something that would correspond exactly to practical cases; indeed, we believe the thing 
 impossible for many reasons: for example, in any theory whatever, one can only count equally the intersection of any two straight lines, the intersection of a circle and a straight line, etc.; and if, in a drawing, one of the lines lies wholly off the paper, if the circle has a considerable radius, 
@@ -42,12 +35,7 @@ That is to say, we operate on an infinite sheet and the size of compasses and ru
 
 It is in the same spirit that we reasoned in assigning the same symbol :math:`C_1` to the operation consisting in placing the point of a compass at a point :math:`A` when one of the points 
 is free and to the operation consisting in placing the second point of the compass at a point :math:`A` when the first is held at another point :math:`B`—an operation performed to take, between the legs of the compass, the distance separating the two points :math:`A` and :math:`B`.—We considered only this: *in both cases* 
-we bring a point into coincidence with a determined point, not concerning ourselves with the *maneuver* to which the instrument obliges us for this; moreover, one may remark that if the *maneuver* is indeed different, the care required to perform the two operations is the same, if one wishes to obtain the greatest possible exactitude. In such a
-
-.. folio:: 0070
-   :page: p. 54
-
-theory, one will always stand between pure speculation and facts, since there is no real representation of a point, what we consider as such being a small surface, either on the drawing sheet or at the tip of the compass, etc.
+we bring a point into coincidence with a determined point, not concerning ourselves with the *maneuver* to which the instrument obliges us for this; moreover, one may remark that if the *maneuver* is indeed different, the care required to perform the two operations is the same, if one wishes to obtain the greatest possible exactitude. In such a theory, one will always stand between pure speculation and facts, since there is no real representation of a point, what we consider as such being a small surface, either on the drawing sheet or at the tip of the compass, etc.
 
 It might still seem necessary to take account 
 of the number of times the construction obliges us to change instruments by putting down the compass to pick up the straightedge and vice versa; one would employ a new symbol for this—the thing would, moreover, be easy—but it seems superfluous to us and does not lie in 
@@ -63,12 +51,7 @@ the drawing without so much searching, but first a little practice makes this ex
 
 It is still in following the same theoretical idea that we adopted the hypothesis that the *elementary* operations :math:`R_1, R_2, C_1, C_2, C_3` were equal in forming the coefficient of simplicity; we consider them as *elements* and an operation of simplicity :math:`n` is an operation requiring :math:`n` elementary operations.
 
-It would be easy to imagine means that would *seem* to evaluate the ratios of the duration of elementary operations by having several *determined* constructions executed at the same time by groups of good draftsmen, who would repeat the same construction :math:`m` times, marking the time and deducing therefrom, by taking the coefficients of :math:`R_1`,
-
-.. folio:: 0071
-   :page: p. 55
-
-:math:`R_2`, etc. as unknowns, equations allowing their duration ratios to be determined; yet upon a little reflection, one sees that one would thus obtain only values applying to the particular circumstances of the drawings adopted for this experiment, and in no way to general practice; 
+It would be easy to imagine means that would *seem* to evaluate the ratios of the duration of elementary operations by having several *determined* constructions executed at the same time by groups of good draftsmen, who would repeat the same construction :math:`m` times, marking the time and deducing therefrom, by taking the coefficients of :math:`R_1`, :math:`R_2`, etc. as unknowns, equations allowing their duration ratios to be determined; yet upon a little reflection, one sees that one would thus obtain only values applying to the particular circumstances of the drawings adopted for this experiment, and in no way to general practice; 
 the thing may however have an interest of curiosity, although we do not make time enter directly into *the art of geometric construction*, and we plan to carry it out if we find favorable circumstances for doing so.
 
 I have already said that geometers had hitherto sought only 
@@ -98,9 +81,6 @@ With a straightedge one can do nothing else, for a construction, than:
 And, with a compass, nothing else than: to take between the legs of the compass the distance of two points: :math:`\mathrm{op.} : (\gamma_1)`.
 
 To transfer this distance onto a given line:
-
-.. folio:: 0072
-   :page: p. 56
 
 - Either from an arbitrary point: :math:`\mathrm{op.} : (\gamma'_1)`.
 - Or from a given point: :math:`\mathrm{op.} : (\gamma''_1)`.
@@ -135,12 +115,7 @@ by putting all propositions into the classical form of the syllogism. We even be
 or experimental axioms that serve as the foundation of geometry and which, in short, are always debated as soon as one deals with them philosophically; we regret being unable, at least for now, to undertake this study, which is of first-rate interest in our opinion.
 
 I have said 
-in the course of the work I have just submitted to your judgment: *Geometers have never concerned themselves with constructions down to their final material execution.* It is certain that, upon reading this sentence, a protest against this assertion will come to geometers' minds: *why, on the contrary, it is the final aim of theorems and one*
-
-.. folio:: 0073
-   :page: p. 57
-
-*always occupies oneself with it.* I do not doubt that this reflection will be made, for it has never failed to be the reply to my statement when I put it forward in conversation. I do not think I can better refute it and prove my thesis than by citing here 
+in the course of the work I have just submitted to your judgment: *Geometers have never concerned themselves with constructions down to their final material execution.* It is certain that, upon reading this sentence, a protest against this assertion will come to geometers' minds: *why, on the contrary, it is the final aim of theorems and one* *always occupies oneself with it.* I do not doubt that this reflection will be made, for it has never failed to be the reply to my statement when I put it forward in conversation. I do not think I can better refute it and prove my thesis than by citing here 
 *(with the assent of the geometers involved)* two typical facts:
 
 In the month of November 1891, at a meeting of the Mathematical Society, I had spoken of my ideas on *the art of geometric constructions*, and I was conversing on this subject with M. :person:`Mannheim <mannheim>` as we left.
@@ -166,12 +141,7 @@ Let us examine what he would have to do to draw the radical axis thus, the two c
 
 1° Draw two of the common tangents to the two circles;
 
-2° Place the points of contact;
-
-.. folio:: 0074
-   :page: p. 58
-
-3° Take the two midpoints of the distance separating the points of contact;
+2° Place the points of contact; 3° Take the two midpoints of the distance separating the points of contact;
 
 4° Finally, join these two midpoints.
 
@@ -204,9 +174,6 @@ draw through :math:`A` the straight line :math:`EAD` parallel to :math:`BC`; it 
 Let us analyze this construction by executing it to the letter, while taking, however, the *reduced* constructions of this memoir.
 
 1° I draw the circumcircle (see construction XXI): :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)`.
-
-.. folio:: 0075
-   :page: p. 59
 
 2° I draw the three tangents at :math:`A`, at :math:`B`, and at :math:`C` (see construction XXV): :math:`\mathrm{op.} : (6R_1 + 3R_2 + 12C_1 + 9C_3)`.
 
@@ -246,9 +213,6 @@ I have cited two examples that seem to me characteristic.
 *A duobus discete omnes.*
 
 I believe that everything we have just set forth presents Geometrography as a nearly complete body of doctrine as regards the geometry of the straight line and circle as understood by the Greeks, but two applications remain to be worked out in detail from the modern point of view:
-
-.. folio:: 0076
-   :page: p. 60
 
 1° The application to descriptive geometry by adding the use of the :term:`set-square (équerre) <equerre>` and a new elementary operation symbol relating thereto.
 

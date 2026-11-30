@@ -2,6 +2,7 @@
 :canonical_id: Probs. XLVII–XLVIII
 :order: 9
 :folio: 0050
+:folios: 0050, 0051, 0052
 
 .. _lemoine-19_square_and_ellipse_axes_xlvii_xlviii-en:
 
@@ -9,9 +10,6 @@ Problems XLVII–XLVIII: Catalan's Square & Axes of an Ellipse
 ============================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 34–36, fols. ``0050–0052``)
-
-.. folio:: 0050
-   :page: p. 34
 
 We shall complete this study with a few applications chosen somewhat at random and a few remarks that will enable the reader to understand better the spirit and, I hope, the usefulness of our method.
 
@@ -26,10 +24,6 @@ I draw :g:`K(KI)` cutting :g:`B(AB)` at :g:`C` and :g:`A(AB)` at :g:`D` :math:`\
 In all: :math:`\mathrm{Op.} : (2R_1 + R_2 + 6C_1 + 4C_3)`; simplicity 13; exactitude 8; 1 line, 4 circles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0050.g1.png
-      :alt: Archival 1893 engraving FIG. 9 of Problem XLVII showing Catalan's 4-circle square construction
-      :caption: FIG. 9 archival scan (Paris 1893, fol. 0050, p. 34): Eugène Catalan's 1847 construction of square vertices C, D on AB.
 
    .. picture:: 0050.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 9 (Problem XLVII Catalan's square on AB)
@@ -46,9 +40,6 @@ its importance lies not principally in the time one can save by practicing it in
 Finally, it offers the advantage of being a *criterion* for judging the simplicity of a construction. The need for this *criterion* will be demonstrated when one observes that *most of the constructions celebrated for their simplicity and elegance are not ordinarily the simplest to construct that are known.* 
 They were thought simple because they were stated simply in picturing themselves and were remembered without difficulty; we shall cite, for example, the famous construction of M. :person:`Chasles <chasles>`, to locate the axes (in magnitude and position) of an ellipse of which two conjugate diameters are placed in magnitude and position; 
 it is far from the simplest to construct; simpler ones were known... without anyone suspecting it.
-
-.. folio:: 0051
-   :page: p. 35
 
 **XLVIII.** — Here is this construction as given in the *Aperçu historique*, note 25; I add to it the letters necessary for understanding what we have to say.
 
@@ -75,9 +66,6 @@ The total construction, *economically conducted according to our principles*, is
 
 It is clear that one of the things that complicates the application, to the particular construction in question, of the master's elegant theorem, is that it is the *axes* that are found by him, and that the semi-axes are needed for the construction, 
 and then their lengths must further be transferred into position on :math:`OC` and on :math:`OD`; it is a detail for the speculative geometer, but by no means for the one who draws the figure.
-
-.. folio:: 0052
-   :page: p. 36
 
 We propose some day to compare the very numerous solutions that have been given of the same problem in order to determine which is the simplest, and to do the same work for various celebrated problems; 
 meanwhile, we shall give, of this same problem, a solution due to M. :person:`Mannheim <mannheim>`, which is much simpler than the classical solution of *Chasles* and which is found in the *N. A.*, 1878, p. 529.

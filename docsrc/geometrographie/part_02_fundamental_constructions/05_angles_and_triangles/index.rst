@@ -2,6 +2,7 @@
 :canonical_id: Probs. XI–XVI
 :order: 1
 :folio: 0023
+:folios: 0023, 0024, 0025
 
 .. _lemoine-05_angles_and_triangles-en:
 .. _geometrographie-part-02-en:
@@ -12,9 +13,6 @@ Problems XI–XVI: Copying Angles & Constructing Triangles
 ========================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 7–9, fols. ``0023–0025``)
-
-.. folio:: 0023
-   :page: p. 7
 
 **XI.** — *Through a given point* :g:`B` *on a straight line* :g:`BC`, *to draw a second straight line making with the first an angle equal to a given angle* :g:`DAE` [*]_ .
 
@@ -42,9 +40,6 @@ I take the length of the chord :g:`FG` that :math:`\beta` intercepts on :math:`\
 I trace :g:`OH` :math:`\mathrm{op.} : (2R_1 + R_2)`; the angle :g:`HOA`, :g:`A` being on :g:`AB` on the opposite side of :g:`O` from :g:`B`, is the required angle.
 
 :math:`\mathrm{Op.} : (2R_1 + 2R_2 + 8C_1 + 6C_3)`; simplicity 18; exactitude 10; 2 straight lines, 6 circles [*]_ .
-
-.. folio:: 0024
-   :page: p. 8
 
 **XIII.** — *To construct a triangle knowing one side* :math:`a` *and the two angles* :math:`xoy, x'o'y'` *adjacent to the side* :math:`a`.
 
@@ -82,9 +77,6 @@ and, in the second case:
 
 I trace an arbitrary straight line :math:`\mathrm{op.} : (R_2)`.
 From an arbitrary point :g:`A` upon this straight line, I take :math:`AC = b` :math:`\mathrm{op.} : (2C_1 + C_2 + C_3)`.
-
-.. folio:: 0025
-   :page: p. 9
 
 I trace :math:`o(AC)` :math:`\mathrm{op.} : (C_1 + C_3)`.
 

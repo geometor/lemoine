@@ -3,15 +3,13 @@
 :canonical_id: Probs. XXXVI–XXXVII
 :order: 7
 :folio: 0043
+:folios: 0043, 0044
 
 .. _lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-fr:
 .. _lemoine-fr-proportions-golden:
 
 Problèmes XXXVI–XXXVII : Moyenne et extrême raison et droites concourantes
 ==========================================================================
-
-.. folio:: 0043
-   :page: p. 27
 
 **XXXVI.** — *Diviser une droite* :g:`AB` *en moyenne et extrême raison.*
 
@@ -44,16 +42,9 @@ est la plus simple que je connaisse ; elle s'appuie sur ce théorème : *Si la l
 Je décris (*fig. 8*) :g:`A(AB)`, :g:`B(AB)` qui se coupent en :g:`C` et :g:`C'` ;
 je décris :g:`C(AB)` . . . :math:`\mathrm{op.} : (4C_1 + 3C_3)`.
 
-.. folio:: 0044
-   :page: p. 28
-
 Je mène par :g:`A` la tangente à :g:`C(AB)`, pour cela je décris :g:`C'(AB)` qui coupe :g:`B(AB)` en :g:`D` et je trace :g:`AD` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + C_1 + C_3)`.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0044.g1.png
-      :alt: Gravure originale FIG. 8 (1893, fol. 0044) du Problème XXXVI(c) : section d'or en une seule droite
-      :caption: FIG. 8 — Fac-similé d'archives (Paris 1893, fol. 0044, p. 28) : division en moyenne et extrême raison (1 droite, 6 cercles).
 
    .. picture:: 0044.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 8 (Problème XXXVI(c), section d'or)

@@ -3,14 +3,12 @@
 :canonical_id: Prob. XXVIII
 :order: 2
 :folio: 0032
+:folios: 0032
 
 .. _lemoine-12_capable_segment_xxviii-fr:
 
 Problème XXVIII : Segment capable d'un angle donné
 ==================================================
-
-.. folio:: 0032
-   :page: p. 16
 
 **XXVIII.** — *Construire sur une droite donnée* :g:`AB` *un segment capable d'un angle donné* :g:`EGD`.
 
@@ -21,10 +19,6 @@ La méthode classique, *conduite sans lignes inutiles*, donne :
 Voici une construction plus simple (*fig. 2*) :
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0032.g1.png
-      :alt: Gravure originale FIG. 2 (1893, fol. 0032) du Problème XXVIII : segment capable d'un angle donné
-      :caption: FIG. 2 — Fac-similé d'archives (Paris 1893, fol. 0032, p. 16) : segment capable sur la corde AB.
 
    .. picture:: 0032.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 2 (Problème XXVIII, segment capable de l'angle DCE)

@@ -2,6 +2,7 @@
 :canonical_id: Prob. XXXV
 :order: 6
 :folio: 0040
+:folios: 0040, 0041, 0042, 0043
 
 .. _lemoine-16_mean_proportional_xxxv-en:
 
@@ -9,9 +10,6 @@ Problem XXXV: Mean Proportional Between Two Segments
 ====================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 24–27, fols. ``0040–0043``)
-
-.. folio:: 0040
-   :page: p. 24
 
 **XXXV.** — *Construct the mean proportional between two given straight lines* :math:`M` *and* :math:`N`, :math:`X^2 = M \cdot N`.
 
@@ -34,9 +32,6 @@ At point :math:`B`, I erect a perpendicular to :math:`AC` cutting :math:`O(OC)` 
 I describe on :math:`CB` as diameter a circumference, using the circumference :math:`A(M)` drawn to find :math:`B` in order to locate the midpoint :math:`O` of :math:`CB` :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 2C_3)`.
 
 On :math:`AO` as diameter, I describe a circumference cutting :math:`O(OC)` at :math:`D` :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`.
-
-.. folio:: 0041
-   :page: p. 25
 
 :math:`AD`, which need not be drawn, is the sought mean proportional.
 
@@ -67,9 +62,6 @@ I draw :math:`PQ` cutting :math:`C(M)` at :math:`A` :math:`\mathrm{op.} : (2R_1 
 
 One cannot say that this method of constructing a mean proportional is fundamentally new, for, save for a very slight graphic modification giving 14 instead of 15 as simplicity, it is found (*N. A.*, 1857, p. 125) under the name of M. :person:`Edm.-Aug. Gouzy <gouzy>`, of Lausanne, yet stated without commentary to bring out its extreme simplicity.
 
-.. folio:: 0042
-   :page: p. 26
-
 Its symbol, executing the operation in the order indicated by M. *Gouzy*'s statement, is :math:`\mathrm{op.} : (R_2 + 8C_1 + C_2 + 5C_3)`, which is half of what the classical operation executed as ordinarily done would be, without the simplifications we have made, suggested by the systematic idea of simplification. 
 Moreover, one had no positive criterion of simplicity; for some years this construction has been noted in teaching journals and several professors have shown it in their courses, yet without saying that it ought to *replace* constructions :math:`a` and :math:`b`.
 
@@ -91,10 +83,6 @@ This perpendicular cuts the circle :g:`O(OB)` at :g:`A`.
 
 .. container:: lemoine-plate-pair
 
-   .. picture:: 0042.g1.png
-      :alt: Archival 1893 engraving FIG. 6 of Problem XXXV(d) showing chord-reflection mean proportional AB = sqrt(MN)
-      :caption: FIG. 6 archival scan (Paris 1893, fol. 0042, p. 26): Mean proportional AB = √(MN) via chord CB = M and reflection line KA.
-
    .. picture:: 0042.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 6 (Problem XXXV(d) mean proportional AB)
       :caption: FIG. 6 vectorization: Exact circle O(OB), chord CB = M, arcs B(N) and O(OK) fixing KA ⊥ OB, and target chord AB = √(MN) (S = 18).
@@ -111,9 +99,6 @@ Then from :math:`C` drop, without drawing :math:`OB`, a perpendicular onto :math
 
 *e*) I will also mention the elegant construction just given by M. *Léon Colette* (*Mathesis*, p. 192, 1892).
 
-.. folio:: 0043
-   :page: p. 27
-
 I draw (*fig. 7*) an arbitrary circle :g:`O(OA)`, :math:`OA` being greater than :math:`M`.
 
 From :g:`A`, an arbitrary point on this circle as center, I draw :math:`A(M)` cutting :g:`O(OA)` at :g:`B` and :g:`C`, then :math:`A(N)` cutting :g:`O(OA)` at :g:`F` and :g:`G`; points :g:`F`, :g:`B`, :g:`C`, :g:`G` following in that order, :math:`F, B, C, G` :math:`\mathrm{op.} : (5C_1 + C_2 + 3C_3)`.
@@ -123,10 +108,6 @@ Let us draw :g:`AB`, :g:`AC` meeting :math:`A(N)` at :g:`D` and :g:`E`; then :g:
 :math:`\mathrm{Op.} : (6R_1 + R_2 + 5C_1 + C_2 + 3C_3)`; simplicity 18; exactitude 12; 3 lines, 3 circles.
 
 .. container:: lemoine-plate-pair
-
-   .. picture:: 0043.g1.png
-      :alt: Archival 1893 engraving FIG. 7 of Problem XXXV(e) showing Léon Colette's symmetric mean proportional AM = sqrt(MN)
-      :caption: FIG. 7 archival scan (Paris 1893, fol. 0043, p. 27): Léon Colette's symmetric chord construction of AM = √(MN).
 
    .. picture:: 0043.g1.svg
       :alt: Calibrated interactive vectorization of FIG. 7 (Problem XXXV(e) Léon Colette's mean proportional)

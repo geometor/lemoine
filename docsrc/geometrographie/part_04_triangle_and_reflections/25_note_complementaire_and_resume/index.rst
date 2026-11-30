@@ -2,6 +2,7 @@
 :canonical_id: Note & Résumé
 :order: 6
 :folio: 0076
+:folios: 0076, 0077, 0078, 0079, 0080, 0081, 0082
 
 .. _lemoine-25_note_complementaire_and_resume-en:
 
@@ -9,9 +10,6 @@ Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index)
 ============================================================================
 
 .. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 60–66, fols. ``0076–0082``)
-
-.. folio:: 0076
-   :page: p. 60
 
 My friend M. :person:`Maurice d'Ocagne <docagne>`, who kindly presented this memoir to the Section of Mathematics, wrote me a gracious letter regarding it from which I extract the following lines: 
 "... I believe that from the point of view of pure speculation, a solution capable of being summed up in briefer language will always be preferred to another, even if the latter were simpler in the absolute sense you give to that word; one must indeed note 
@@ -23,12 +21,7 @@ I thank M. :person:`d'Ocagne <docagne>` doubly, both for having presented this w
 need to answer as regards his observation, for *I am entirely of the same opinion as he* and had no thought of doing or saying anything that implied another; I will only take this opportunity to specify my aim clearly. I am not at all surprised 
 that this aim did not stand out for M. :person:`d'Ocagne <docagne>` from a reading of this long memoir, which could not be thorough since I handed it to him the evening before his departure for Pau, and moreover I fear *especially* that I did not bring this aim into sufficient relief.
 
-I am not concerned at all with the exposition of geometry; for each question, the more concise, elegant, etc. it is, the better, that is obvious, and there is nothing to change in the ideal of perfection the geometer must pursue; I aim at something else, for, *alongside the*
-
-.. folio:: 0077
-   :page: p. 61
-
-*speculative* solution of a question, there is the effected construction of that solution, and the way of realizing constructions constitutes a particular branch of knowledge, an art with which no one has ever occupied himself; it alone is what my work is about.
+I am not concerned at all with the exposition of geometry; for each question, the more concise, elegant, etc. it is, the better, that is obvious, and there is nothing to change in the ideal of perfection the geometer must pursue; I aim at something else, for, *alongside the* *speculative* solution of a question, there is the effected construction of that solution, and the way of realizing constructions constitutes a particular branch of knowledge, an art with which no one has ever occupied himself; it alone is what my work is about.
 
 I do not even claim to follow the real construction exactly, since I assume as a hypothesis that the instruments and the drawing sheet have all possible dimensions up to infinity, that the relative positions of the data are indifferent, etc. It is *rational construction* that I analyze; one cannot, I believe, analyze 
 *in a general way* the real construction, since the execution of one and the same construction is either easy or practically impossible according to the sizes or positions of the data. Thus it is often easy to place the intersections of a straight line and a circle—one need only trace them 
@@ -47,9 +40,6 @@ the Greeks said a solution possible with the straight line and circle: our expre
    *constructions of buildings*; this at least is the opinion of the scholars who have specially studied the question, of M. *Choisy*, for instance, whose fine works on Greek architecture are well known; all dimensions were determined by calculation;
    moreover, had they made some sketches on the ground, on wall surfaces, etc., that had little relation to our drawings and could not give rise among them to the idea of a *proper art* of geometric construction.
 
-.. folio:: 0078
-   :page: p. 62
-
 was not born earlier precisely because geometry comes to us from the Greeks, because we naturally followed in their footsteps, adopted their methods, developed their conceptions, etc., without imagining that at the foundation there lay a detail of which they could not have thought, since its object—effective geometric construction—did not exist 
 for them. Today, *Geometrography* is needed, on the contrary, for people practically use many geometric constructions—and of the most delicate kind—in precision workshops, for machines, etc., etc. I must say, moreover, that this utilitarian point of view did not guide me; I simply thought that, since it is deemed useful 
 to give constructions that can be executed with straightedge and compass, one had to give the simplest possible ones and also indicate the general means of constructing most simply. To show completely that geometric drawings of speculative origin are actually executed in various quarters for practical purposes, 
@@ -64,12 +54,7 @@ a practical verification by drawing, that is, a construction whose result will *
 
 3° Important speculative results have even been *discovered* 
 by the *sole* means of graphical constructions and *proved* afterward; why should preliminary trials be powerless in the hands of the geometer, when the arithmologist makes them an ordinary means of arriving at the probability or falsity of the theorem he has in view? Moreover, here is 
-a case I cite in detail because I believe it little known. M. *Dunesme*, former student of the École des Beaux-Arts, architect, master of graphical drawing at the École Normale and the former Lycée Napoléon, who died some twenty years ago, discovered, compass in hand, very curious propositions; I point out the following among those he
-
-.. folio:: 0079
-   :page: p. 63
-
-communicated to the Institute and which are now standard theorems:
+a case I cite in detail because I believe it little known. M. *Dunesme*, former student of the École des Beaux-Arts, architect, master of graphical drawing at the École Normale and the former Lycée Napoléon, who died some twenty years ago, discovered, compass in hand, very curious propositions; I point out the following among those he communicated to the Institute and which are now standard theorems:
 
 **a)** *Every curve* :math:`C` *is the shadow of a surface of revolution* :math:`S` *(illuminated by parallel rays) onto a plane perpendicular to the axis of* :math:`S` ; *the evolute of* :math:`C` *is the shadow of a conoid having as axis* 
 *the axis of* :math:`S`, *as director plane the plane perpendicular to that axis, and as directrix the shade line (ombre propre) of* :math:`S`.
@@ -88,12 +73,7 @@ simpler, no doubt because it was stated more briefly and he had no other criteri
 
 Intending to draft, as an application of my method, a note which I shall soon present to the Mathematical Society and in which I shall compare all these solutions of the same problem from the standpoint 
 of the simplicity and exactitude of construction, I asked M. :person:`d'Ocagne <docagne>` for some details and, in his reply, he sent me a latest solution which I have just examined and which, indeed, is the simplest of all. I truly believe that, without the idea of *Geometrography*, 
-this problem would not have been treated so thoroughly, for any geometer who had not had
-
-.. folio:: 0080
-   :page: p. 64
-
-this new preoccupation would have been satisfied with the first solution.
+this problem would not have been treated so thoroughly, for any geometer who had not had this new preoccupation would have been satisfied with the first solution.
 
 This example shows further that, even when one's attention is drawn to the simplicity of constructions, one cannot, without our method, judge which are the simplest, for M. :person:`d'Ocagne <docagne>` had evidently believed that the solution 
 presented to the Academy was simpler than the one he had first expounded at the Mathematical Society, and the contrary is true in the most absolute manner.
@@ -108,12 +88,7 @@ a construction is not a magnitude and is executed by means of elementary operati
 To demand absolute rigor here is impossible and would be absurd, for it would lead to rejecting even any comparison between the practical simplicities of certain constructions; how, indeed, can one rigorously judge whether the construction :math:`2C_3` is simpler or less simple than :math:`50R_2`, since the units :math:`C_3` and :math:`R_2` 
 are different. By reflecting a little on the essence of the question and practicing *Geometrography*, one will recognize, I think, as we do, that our assimilations are admissible in the order of speculative exactitude in which geometric drawings themselves are admissible, for we say: I draw a line, I place a point, 
 and neither the line nor the point has objective existence. There are, moreover, *very frequent* cases where even these theoretical scruples would not apply at all; thus the construction whose symbol is :math:`\mathrm{op.} : (4R_1 + 2R_2 + 8C_1 + 3C_3)` is, from whatever point of view one takes, less simple 
-speculatively than the one whose symbol is :math:`\mathrm{op.} : (2R_1 + R_2 + 5C_1 + C_3)`, since the coefficients of all the elementary operations, which are in reality the independent units of our evaluation, are smaller in the
-
-.. folio:: 0081
-   :page: p. 65
-
-latter than in the former; this case occurs, for example, in M. :person:`d'Ocagne <docagne>`'s problem, the problem of which we have just spoken; finally, our method gives, in all cases, a more or less perfect speculative *criterion* whose incontestable practical results we have already shown in this memoir; 
+speculatively than the one whose symbol is :math:`\mathrm{op.} : (2R_1 + R_2 + 5C_1 + C_3)`, since the coefficients of all the elementary operations, which are in reality the independent units of our evaluation, are smaller in the latter than in the former; this case occurs, for example, in M. :person:`d'Ocagne <docagne>`'s problem, the problem of which we have just spoken; finally, our method gives, in all cases, a more or less perfect speculative *criterion* whose incontestable practical results we have already shown in this memoir; 
 before it, no criterion existed.
 
 Analytical Summary by Order of Subject Matter
@@ -164,9 +139,6 @@ Analytical Summary by Order of Subject Matter
 - **XXXI.** — To construct a straight line that is the :math:`n^{\text{th}}` part of a given length.
 - **XXXII.** — To divide a straight line into :math:`p` parts proportional to given straight lines.
 - **XXXIII.** — To construct the fourth proportional to three given straight lines.
-
-.. folio:: 0082
-   :page: p. 66
 
 - **XXXIV.** — To construct the third proportional :math:`X = \frac{N^2}{M}`.
 - **XXXIV bis.** — In a triangle :math:`ABC`, to construct :math:`\frac{b^2}{a}, \frac{c^2}{a}, \frac{c^2}{b}, \frac{a^2}{b}, \frac{a^2}{c}, \frac{b^2}{c}, \frac{bc}{a}, \frac{ca}{b}, \frac{ab}{c}`.
