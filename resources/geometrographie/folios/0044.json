@@ -1,0 +1,17 @@
+{
+  "folio": "0044",
+  "page": "28",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0044.g1.png",
+      "svg_file": "0044.g1.svg",
+      "type": "diagram",
+      "size": [
+        733,
+        723
+      ],
+      "caption": "FIG. 8 — Fac-similé d'archives (Paris 1893, fol. 0044, p. 28) : division en moyenne et extrême raison (1 droite, 6 cercles)."
+    }
+  ]
+}

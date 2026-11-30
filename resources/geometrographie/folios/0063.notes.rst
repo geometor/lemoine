@@ -1,0 +1,8 @@
+Folio 0063 — Page 47 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        47``.
+- **Printer's slip & scan verification**:
+  - Preserves ``A'_c A_b`` (missing prime on ``A_b``) verbatim as printed in 1893.
+  - Note: in the scan, ``peut être construit`` (masculine, agreeing with ``2S/R`` as a length/number) — wait: double-check line 18 of ``0063.png``: it reads ``peut être construit``, NOT ``construite``! Let's verify: yes, ``construit`` on p. 47. Let's make sure ``0063.rst`` has ``construit``!
+- **Continuity**: Ends mid-sentence (``construire le cercle circonscrit pour``), continuing directly onto folio ``0064`` (p. 48, ``avoir le diamètre rayon 2R...``).

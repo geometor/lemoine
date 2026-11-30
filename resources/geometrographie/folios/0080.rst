@@ -1,0 +1,17 @@
+:folio: 0080
+:page: 64
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume
+:title: Page 64 (fol. 0080)
+:language: fr
+:kind: body
+:status: ok
+
+cette préoccupation nouvelle aurait été satisfait de la première solution.
+
+Cet exemple montre de plus que, même quand on a l'attention attirée sur la simplicité des constructions, on ne peut pas, sans notre méthode, juger quelles sont les plus simples, car M. :person:`d'Ocagne <docagne>` avait évidemment cru que la solution présentée à l'Académie était plus simple que celle qu'il avait exposée d'abord à la Soc. Math., et c'est le contraire qui a lieu de la façon la plus absolue.
+
+Sauf cette légère restriction, je ne puis que souscrire à ce qu'a dit M. :person:`d'Ocagne <docagne>`, choses que j'ai, du reste, voulu indiquer en plusieurs endroits du présent mémoire.
+
+Il est un point qui mérite aussi quelques mots d'explications, lesquelles répondront à une objection que je m'étais faite à l'origine et qui doit, tout d'abord, se présenter à l'esprit de ceux qui examinent notre méthode. *Est-il légitime de supposer identiques les opérations* :math:`C_1, C_2, C_3, R_1, R_2`, *dans la composition des coefficients de Simplicité et d'Exactitude ?* Non, évidemment, s'il s'agissait, dans la *Géométrographie*, d'une sorte de métrage absolu ; mais ce n'est nullement le cas, et si j'assimile ces opérations, c'est parce qu'elles sont élémentaires, c'est-à-dire indécomposables en d'autres plus simples et que, spéculativement, elles ne sont ni plus simples ni moins simples l'une que l'autre. Le mot *mesure* ne peut donc pas être rigoureusement introduit, avec le sens qu'il a habituellement, puisqu'il s'applique à la comparaison d'une grandeur avec une autre grandeur de même nature prise pour unité ; une construction n'est pas une grandeur et elle s'exécute au moyen d'opérations élémentaires irréductibles entre elles. Si j'emploie l'expression : mesures de la simplicité, etc., c'est dans un sens imagé, parce que je trouve qu'il convient mieux à mon but que le mot général : comparaison. Exiger la rigueur absolue ici est impossible et serait absurde, car elle conduirait à rejeter même toute comparaison entre les simplicités pratiques de certaines constructions ; comment, en effet, apprécier rigoureusement si la construction :math:`2C_3` est plus ou moins simple que :math:`50R_2`, puisque les unités :math:`C_3` et :math:`R_2` sont différentes. En réfléchissant un peu à l'essence de la question et en pratiquant la *Géométrographie*, on reconnaîtra, je pense, comme nous, que nos assimilations sont admissibles dans l'ordre d'exactitude spéculative où les tracés géométriques le sont eux-mêmes, car nous disons : je trace une ligne, je place un point, et ni la ligne ni le point n'ont d'existence objective. Il y a, du reste, des cas *très fréquents* où même ces scrupules théoriques n'auraient point à s'appliquer ; ainsi la construction dont le symbole est : :math:`\mathrm{op.} : (4R_1 + 2R_2 + 8C_1 + 3C_3)` est, à quelque point de vue que l'on se place, moins simple spéculativement que celle dont le symbole est : :math:`\mathrm{op.} : (2R_1 + R_2 + 5C_1 + C_3)`, puisque les coefficients de toutes les opérations élémentaires, qui sont en réalité les unités indépendantes de notre évaluation, sont plus petits dans la

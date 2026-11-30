@@ -1,0 +1,17 @@
+{
+  "folio": "0043",
+  "page": "27",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0043.g1.png",
+      "svg_file": "0043.g1.svg",
+      "type": "diagram",
+      "size": [
+        663,
+        603
+      ],
+      "caption": "FIG. 7 — Fac-similé d'archives (Paris 1893, fol. 0043, p. 27) : moyenne proportionnelle de Léon Colette."
+    }
+  ]
+}

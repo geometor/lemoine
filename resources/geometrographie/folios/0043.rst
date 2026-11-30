@@ -1,0 +1,62 @@
+:folio: 0043
+:page: 27
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv
+:title: Problème XXXV (fin, Figure 7) et Problème XXXVI — Moyenne et extrême raison
+:language: fr
+:kind: body
+:status: ok
+
+Je trace (*fig. 7*) un cercle quelconque :g:`O(OA)`, :math:`OA` étant plus grand que :math:`M`.
+
+De :g:`A`, point quelconque de ce cercle comme centre, je trace :math:`A(M)` qui coupe :g:`O(OA)` en :g:`B` et en :g:`C`,
+puis :math:`A(N)` qui coupe :g:`O(OA)` en :g:`F` et en :g:`G` ; les points :g:`F`, :g:`B`, :g:`C`, :g:`G` se succédant dans cet ordre, :math:`F, B, C, G` . . . :math:`\mathrm{op.} : 5C_1 + C_2 + 3C_3)`.
+
+Traçons :g:`AB`, :g:`AC` qui rencontrent :math:`A(N)` en :g:`D` et en :g:`E` ; puis :g:`DE` . . . :math:`\mathrm{op.} : (6R_1 + 3R_2)` qui rencontre :g:`O(OA)` en :g:`M` ;
+:g:`AM` est la moyenne cherchée.
+
+:math:`\mathrm{Op.} : (6R_1 + R_2 + 5C_1 + C_2 + 3C_3)` ; simplicité 18 ; exactitude 12 ; 3 droites, 3 cercles.
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0043.g1.png
+      :alt: Gravure originale FIG. 7 (1893, fol. 0043) du Problème XXXV(e) : construction de Léon Colette
+      :caption: FIG. 7 — Fac-similé d'archives (Paris 1893, fol. 0043, p. 27) : moyenne proportionnelle de Léon Colette.
+
+   .. picture:: 0043.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 7 (Problème XXXV(e))
+      :caption: FIG. 7 — Vectorisation calibrée : cordes symétriques AB = AC = M, AD = AE = N et transversale M–D–E–N (AM = √(MN)).
+
+.. unit-break:: geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii
+
+**XXXVI.** — *Diviser une droite* :g:`AB` *en moyenne et extrême raison.*
+
+*a)* Par la méthode classique :
+
+Je prends le milieu :math:`\omega` de :g:`AB` et j'élève en :g:`B` une perpendiculaire à :g:`AB` . . . :math:`\mathrm{op.} : (4R_1 + 2R_2 + 4C_1 + 4C_3)`.
+
+Sur la perpendiculaire à :g:`AB` menée en :g:`B`, je prends :math:`B\omega = BO` et je trace :math:`\omega(BO)` . . . :math:`\mathrm{op.} : (3C_1 + 2C_3)`.
+
+Je trace :math:`A\omega` qui coupe :math:`\omega(BO)` en deux points :math:`l` et :math:`m`, :math:`l` étant entre :math:`A` et :math:`\omega` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Je trace :math:`A(Al)` qui coupe :g:`AB` en :g:`M` entre :g:`A` et :math:`B` . . . :math:`\mathrm{op.} : (2C_1 + C_3)`.
+
+:math:`AM` et :math:`BM` sont les segments cherchés.
+
+:math:`\mathrm{Op.} : (6R_1 + 3R_2 + 9C_1 + 7C_3)` ; simplicité 25 ; exactitude 15 ; 3 droites, cercles.
+
+*b)* Voici un moyen qui m'a été indiqué par le général *Parmentier*,
+mais le symbole en est *un peu* plus compliqué.
+
+J'élève en :g:`B` une perpendiculaire à :g:`AB`
+et je prends sur elle :math:`BC = 2AB`, la bissectrice de l'angle :math:`CAB` coupe :math:`BC` en :math:`D` ;
+je prends sur :math:`BA`, :math:`BM = BD` ; :g:`M` est le point cherché.
+
+*c)* La construction suivante
+est la plus simple que je connaisse ; elle s'appuie sur ce théorème : *Si la longueur de la tangente menée du point* :g:`M` *à un cercle est égale à la longueur*
+*d'une corde* :g:`AB` *de ce cercle, corde passant par* :g:`M`, :math:`MA` *et* :math:`MB` *sont les plus grands segments (additifs ou soustractifs) de* :g:`AB`
+*divisée en moyenne et extrême raison (* :math:`M, B, A` *se succédant dans cet ordre).*
+
+Je décris (*fig. 8*) :g:`A(AB)`, :g:`B(AB)` qui se coupent en :g:`C` et :g:`C'` ;
+je décris :g:`C(AB)` . . . :math:`\mathrm{op.} : (4C_1 + 3C_3)`.

@@ -1,0 +1,11 @@
+Folio 0076 (p. 60) — Notes
+==========================
+
+* **Running header**: ``60`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Scan corrections over legacy RST**:
+  - Under ``2°``, the 1893 scan clearly prints ``statique graphique`` (``24_observations_diverses/fr.rst`` erroneously introduced ``statistique [statique] graphique``).
+* **Printed anomalies preserved**:
+  - Within d'Ocagne's letter, the 1893 scan prints ``contructions`` (missing ``s``, preserved verbatim here; bracketed in ``25_note_complementaire_and_resume/fr.rst``) and ``1\ :sup:`er` Section`` (superscript ``er`` rather than ``re``, silently normalized in ``fr.rst``).
+* **Unit break**: Placed at ``.. unit-break:: geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume`` immediately after item ``2°``, cleanly separating *Observations diverses* from the *Note complémentaire*.
+* **Apparatus**: ``:term:`équerre <equerre>```, ``:person:`Maurice d'Ocagne <docagne>```, and ``:person:`d'Ocagne <docagne>``` preserved from ``fr.rst``.
+* **Continuity**: Continues from fol. ``0075`` (p. 59) with ``1°`` and ``2°``, and ends mid-sentence inside italics (``*à côté de la solution*``), continuing directly onto fol. ``0077`` (p. 61, ``*spéculative* d'une question...``).

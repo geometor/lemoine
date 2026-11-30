@@ -1,0 +1,6 @@
+Folio 0060 — Page 44 (1893)
+==============================
+
+- **Running header**: ``44        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Verification against scan**: Problem LII (droite de Lemoine, with ``3 droites ; 4 cercles``) and Problem LIII prose (including ``LI et LII`` as printed by Lemoine for ``L et LI``) match the 1893 scan verbatim.
+- **Continuity**: Begins cleanly at Problem LII; ends with ``... par le symbole :`` introducing the ``Op.`` formula at the top of folio ``0061``.

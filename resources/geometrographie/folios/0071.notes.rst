@@ -1,0 +1,7 @@
+Folio 0071 (p. 55) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``55`` (outer right).
+* **Printed footnote**: ``(*)`` on ``la règle et le compas`` regarding the set-square (``:term:`équerre <equerre>```) and the 1888 Oran Congress memoir (*A. F.*, 1888, Congrès d'Oran, p. 9).
+* **Printed anomaly preserved**: Unclosed opening parenthesis in ``(cependant utilisables par eux`` (l. 18) preserved verbatim from the 1893 scan.
+* **Continuity**: Continues mid-sentence from fol. ``0070`` (p. 54, ``coefficients de R_1,`` → ``R_2, etc.``) and ends at ``Reporter cette distance sur une ligne donnée :``, continuing directly onto fol. ``0072`` (p. 56, ``Soit à partir d'un point quelconque...``).

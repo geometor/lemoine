@@ -1,0 +1,53 @@
+:folio: 0057
+:page: 41
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix
+:title: Page 41 (fol. 0057) — Problème XLIX (a, b) et réflexions sur la simplicité pratique
+:language: fr
+:kind: body
+:status: ok
+
+décrivant des sommets trois cercles d'un même rayon suffisant mais quelconque.
+Les intersections de ces cercles deux à deux donnent les trois médiatrices, il est évident que les rayons des trois
+cercles n'ont pas besoin d'être égaux pour tracer des perpendiculaires qui ne seraient pas les médiatrices, mais c'est plus commode :math:`\mathrm{op.} : (6R_1 + 3R_2 + 3C_1 + 3C_3)`.
+
+Sur chaque côté du triangle, :g:`BC` par exemple, je prends le pied :g:`A'` de la perpendiculaire menée à ce côté
+et je détermine le sommet :g:`A₁` opposé à :g:`A'` d'un carré :math:`A' a A_1 \alpha_1` de côté :math:`l` dont les côtés seraient dirigés suivant
+:g:`A'B` et la perpendiculaire à :g:`A'B` menée en :g:`A'`.
+
+Je trace :math:`A_1 \alpha_1`, j'ai ainsi fait :math:`\mathrm{op.} : 3\left[2R_1 + R_2 + 5C_1 + 3C_3\right]`.
+Les trois lignes :math:`A_1 \alpha_1, B_1 \beta_1, C_1 \gamma_1` déterminent un triangle :math:`A_2 B_2 C_2` homothétique à :g:`ABC` ; le centre d'homothétie que j'obtiens par
+:math:`\mathrm{op.} : (4R_1 + 2R_2)`, est le point :g:`M` cherché.
+
+Symbole de l'opération totale : :math:`\mathrm{op.} : (16R_1 + 8R_2 + 18C_1 + 12C_3)` ; simplicité 54 ; exactitude 34 ; 8 droites, 12 cercles.
+
+Nous avons traité la *même* question (*Bulletin de la Soc. math.*, 1888, p. 163), en nous appuyant sur le *même*
+*principe géométrique* (c'est-à-dire que le point :g:`M` appartient au lieu des points dont le rapport des distances à :g:`BC` et à :g:`CA`
+est :math:`\frac{l}{m}`, etc.) ;
+
+Nous trouvions pour symbole : :math:`\mathrm{op.} : (34R_1 + 17R_2 + 13C_1 + 7C_3)` ; simplicité 71 ; exactitude 47 ; 17 droites, 7 cercles.
+
+Cette construction est moins simple que la précédente ;
+de plus, dans l'article cité, nous n'en avions pas même tiré le meilleur parti possible.
+
+Je ferai remarquer à ce
+propos qu'il ne nous vient pas à l'idée que nous fixons ici les symboles fondamentaux de *l'art de la construction*
+*géométrique*, comme si nous donnions les constructions *définitivement* les plus simples, car :
+
+1° Un autre géomètre pourra trouver
+une meilleure interprétation graphique de la solution que nous avons adoptée ;
+
+2° Il pourra imaginer une autre solution conduisant
+à un meilleur résultat ; disons même que les constructions ne pourront jamais être *théoriquement* fixées, puisqu'il n'y a
+aucun *critérium* pour reconnaître si une solution est la plus simple qu'il soit possible et si elle est conduite
+graphiquement le mieux possible ; mais *pratiquement* la chose sera bientôt faite quand les géomètres auront dirigé leur attention
+sur un sujet aussi clair et aussi nettement défini ; il suffira d'enregistrer chaque perfectionnement, l'on aura rapidement les résultats
+effectivement définitifs.
+
+*b) Les coordonnées normales* :math:`l, m, n` *sont des coordonnées normales absolues et l'on en connaît deux,*
+:math:`l` *et* :math:`m` *par exemple :*
+
+1° Je prends :math:`l` :math:`\mathrm{op.} : (2C_1)`.
+
+Je décris :g:`C(l)` et je mène les deux perpendiculaires en :g:`C` à :g:`CA` et

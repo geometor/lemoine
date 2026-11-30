@@ -1,0 +1,17 @@
+{
+  "folio": "0034",
+  "page": "18",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0034.g1.png",
+      "svg_file": "0034.g1.svg",
+      "type": "diagram",
+      "size": [
+        1298,
+        663
+      ],
+      "caption": "FIG. 3 — Fac-similé d'archives (Paris 1893, fol. 0034, p. 18) : centres de similitude V et V₁ de deux cercles."
+    }
+  ]
+}

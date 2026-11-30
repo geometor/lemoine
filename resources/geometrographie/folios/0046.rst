@@ -1,0 +1,53 @@
+:folio: 0046
+:page: 30
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi
+:title: Problèmes XXXIX (b, c) et XL (1°) — Polaire et pôle
+:language: fr
+:kind: body
+:status: ok
+
+*b)* Je peux aussi, :math:`D` étant marqué comme précédemment, abaisser une perpendiculaire de :math:`D` sur :math:`OA` (sans tracer :math:`OA`) . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`.
+
+En tout : :math:`\mathrm{op.} : (8R_1 + 5R_2 + 4C_1 + 2C_3)` ; simplicité 19 ; exactitude 12 ; 5 droites, 2 cercles.
+
+Je n'ai pu trouver de construction *générale*
+de la polaire d'un point donné :math:`A` par rapport à un cercle qui soit plus simple que ces deux-là.
+
+C'est par erreur que j'indique 15 comme Simplicité, dans ma note de *Mathesis*, 1888, page 222.
+Je n'avais pas remarqué le cas où :math:`OA < \frac{R}{2}`.
+
+Il y a un grand nombre de constructions *particulières* du même problème.
+
+*c)* Construction *non générale* applicable dans le cas où l'on a : :math:`OA > \frac{R}{2}`.
+
+Je décris :math:`A(OA)` qui coupe le cercle donné en :math:`B` et en :math:`C`.
+
+Je décris :math:`B(R)`, :math:`C(R)` qui se coupent en :math:`A'` réciproque de :math:`A` . . . :math:`\mathrm{op.} : (5C_1 + 3C_3)`.
+
+Je trace :math:`OC` qui coupe :math:`C(R)` en :math:`D` ; je trace :math:`DA'` . . . :math:`\mathrm{op.} : (4R_1 + 2R_2)` ; c'est la polaire cherchée.
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 5C_1 + 3C_3)` ; simplicité 14 ; exactitude 9 ; 2 droites, 3 cercles.
+
+Si :math:`A` est extérieur au cercle donné, on peut aussi tracer un cercle sur :math:`OA` comme diamètre ;
+l'intersection des deux cercles est la polaire cherchée ; le symbole est alors :
+
+:math:`\mathrm{Op.} : (6R_1 + 3R_2 + 4C_1 + 3C_3)` ; simplicité 16 ; exactitude 10 ; 3 droites, 3 cercles.
+
+**XL.** — *Placer le pôle* :math:`L` *d'une droite* :math:`XY` *par rapport à une circonférence donnée de centre* :math:`O` *et de rayon* :math:`R`.
+
+Deux cas à considérer :
+
+1° :math:`XY` coupe le cercle :math:`O(R)` en :math:`M` et en :math:`N`.
+
+Je mène la tangente en :math:`M` au cercle :math:`O(R)` (voir construction XXV) . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`.
+
+Je trace le cercle :math:`N(R)` qui coupe en :math:`O'` le cercle :math:`M(R)` tracé pour avoir la tangente en :math:`M` . . . :math:`\mathrm{op.} : (C_1 + C_3)`.
+
+Je trace :math:`OO'` . . . :math:`\mathrm{op.} : (2R_1 + R_2)` ; :math:`OO'` coupe la tangente en :math:`M` au pôle cherché :math:`L`.
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)` ; simplicité 15 ; exactitude 9 ; 2 droites, 4 cercles.
+
+2° :math:`XY` ne coupe pas le cercle :math:`O(R)`. (Cette solution s'applique même si :math:`XY` coupe le cercle :math:`O(R)`
+pourvu que la distance de :math:`O` à :math:`XY` soit supérieure à :math:`\frac{R}{2}`).

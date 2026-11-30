@@ -32,10 +32,6 @@ Symbol: :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`; simplicity 9; exactit
 
 :math:`\mathrm{Op.} : (2R_1 + R_2 + 3C_1 + 3C_3)`; simplicity 9; exactitude 5; 1 straight line, 3 circles.
 
-.. picture:: /_static/figures/fig_parallel_comparison.svg
-   :alt: Comparison of classical parallel construction (S = 11) and Gaston Tarry's single-aperture rhombus (S = 9, E = 5)
-   :caption: Problem XVII: Classical S = 11 construction contrasted with Gaston Tarry's S = 9, E = 5 single-aperture rhombus APQD.
-
 .. folio:: 0026
    :page: p. 10
 

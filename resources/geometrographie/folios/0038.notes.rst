@@ -1,0 +1,8 @@
+Folio 0038 (p. 22) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``22`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Completes **XXXIII(c)** from fol. ``0037`` (p. 21) and breaks mid-sentence at the bottom of p. 22 (``... elles peuvent``) onto fol. ``0039`` (p. 23).
+- **Plate**: ``0038.g1`` (``FIG. 5.``), depicting the arbitrary circle with inscribed chords ``RA, RB, RC, AB, AE, RE`` and intersection ``H``. Paired with calibrated ``0038.g1.svg``.
+- **Scan arithmetic note**: In **XXXIII(d)**, step 3 prints ``op. : (5C_1 + 2C_3)``, whereas adding step 1 (``4C_1 + C_2 + 2C_3``) and step 3 yields ``9C_1``, while Lemoine's total prints ``Op. : (8C_1 + C_2 + 4C_3) ; simplicité 13 ; exactitude 9 ; 4 cercles`` (because ``A(P)`` and ``B(P)`` share the same radius ``P``, costing ``4C_1 + 2C_3`` rather than ``5C_1 + 2C_3``). Both printed expressions are preserved verbatim.
+- **Typographic note**: ``Journal de Vuibert, 1881-82 p. 59`` lacks a comma before ``p. 59`` in the 1893 scan; preserved.

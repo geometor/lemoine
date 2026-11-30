@@ -1,0 +1,6 @@
+Folio 0053 — Page 37 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        37``.
+- **Typography & scan verification**: Preserves 1893 spelling ``ayions`` and small-caps ``GÉNÉRAL`` inside Principle 4°. The printed symbol ``(2R_1 + 2R_2 + 11C_1 + 13C_3)`` (with ``2R_2`` rather than ``R_2``) matches both the 1893 scan and the subsequent sum ``7R_1 + 5R_2`` on p. 38.
+- **Continuity**: Ends mid-sentence (``entre B_1 et C_1``), continuing directly onto folio ``0054`` (p. 38, ``de façon que ...``).

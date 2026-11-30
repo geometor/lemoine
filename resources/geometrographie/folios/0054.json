@@ -1,0 +1,17 @@
+{
+  "folio": "0054",
+  "page": "38",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0054.g1.png",
+      "svg_file": "0054.g1.svg",
+      "type": "diagram",
+      "size": [
+        828,
+        543
+      ],
+      "caption": "FIG. 10 — Fac-similé d'archives (Paris 1893, fol. 0054, p. 38) : segments rationnels KG = (1/15)BC et KE = (1/10)BC."
+    }
+  ]
+}

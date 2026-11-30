@@ -1,0 +1,61 @@
+:folio: 0026
+:page: 10
+:book: La Géométrographie (1893)
+:section: part_02_fundamental_constructions
+:unit: geometrographie/part_02_fundamental_constructions/06_parallels_xvii
+:title: Page 10 (fol. 0026)
+:language: fr
+:kind: body
+:status: ok
+
+REMARQUE. — Ces simplifications sont importantes à cause de la fréquence de cette construction dans les épures.
+
+3° *Cas où la droite* :g:`BC`, *non tracée, est donnée par deux points* :g:`B` *et* :g:`C`.
+
+Je prends :g:`BC`, je trace :g:`A(BC)` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je prends :g:`AB`, je trace :g:`C(AB)` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Ces deux cercles se coupent en :g:`D`, je trace :g:`AD` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)` ; simplicité 11 ; exactitude 8 ; 1 droite, 2 cercles.
+
+.. unit-break:: geometrographie/part_02_fundamental_constructions/07_bisector_reflection_xviii
+
+**XVIII.** — *Tracer une perpendiculaire en son milieu à une droite limitée par deux points, ou placer le milieu d'une longueur donnée.*
+
+Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 2C_3)` ; simplicité 7 ; exactitude 4 ; 1 droite, 2 cercles.
+
+**XVIII**\ :sup:`bis`\ **.** — *Placer le point symétrique* :g:`A'` *d'un point* :g:`A` *par rapport à une droite donnée* :g:`BC`.
+
+De deux points quelconques :g:`B`, :g:`C`, de :g:`BC`, je décris les cercles :g:`B(BA)` :g:`C(CA)` qui se coupent en :g:`A'` :
+
+:math:`\mathrm{Op.} : (2C_1 + 2C_2 + 2C_3)` ; simplicité 6 ; exactitude 4 ; 2 cercles.
+
+On peut aussi décrire :g:`A(R)` qui coupe :g:`BC` en :g:`B` et en :g:`C` ; décrire :g:`B(AB)`, :g:`C(AB)` qui se coupent en :g:`A'` :
+
+:math:`\mathrm{Op.} : (3C_1 + 3C_3)` ; simplicité 6 ; exactitude 3 ; 3 cercles.
+
+Si la droite :g:`BC` non tracée était donnée par deux points :g:`B` et :g:`C`, le symbole serait :
+
+.. math::
+
+   \mathrm{Op.} : (4C_1 + 2C_3).
+
+.. unit-break:: geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx
+
+**XIX.** — *Décrire un cercle sur une droite donnée* :g:`AB` *comme diamètre.*
+
+On prend le milieu :g:`O` de :g:`AB` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 2C_3)`.
+
+On prend la longueur :g:`OA`, puis on décrit :g:`O(OA)` . . :math:`\mathrm{op.} : (2C_1 + C_3)`.
+
+Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)` ; simplicité 10 ; exactitude 6 ; 1 droite, 3 cercles.
+
+**XX.** — *Tracer par un point* :g:`C` *une perpendiculaire à une droite* :g:`AB`.
+
+1° Le point :g:`C` est hors de la droite.
+
+*Méthode classique.*
+
+*a*) Symbole : :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 3C_3)` ; simplicité 9 ; exactitude 5 ; 1 droite, 3 cercles.

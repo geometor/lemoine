@@ -1,0 +1,9 @@
+Folio 0066 — Page 50 (1893)
+==============================
+
+- **Running header**: ``50        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Typography & scan verification**:
+  - Preserves ``refert`` verbatim in the Marseille citation note.
+  - Preserves the 3-line tabular ditto-mark layout under ``2°`` via an RST line block (``| ``) matching the 1893 print.
+  - The three coordinate expressions ``(\frac{a^2}{c} \cdot \frac{a}{c} - \frac{bc}{a}), ...`` appear inline in the 1893 scan and are rendered inline here.
+- **Continuity**: Continues the broken sentence from folio ``0065`` (``prends sur les arcs...``); ends mid-sentence (``qu'une fois la corde,``), continuing directly onto folio ``0067`` (p. 51).

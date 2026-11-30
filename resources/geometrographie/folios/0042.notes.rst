@@ -1,0 +1,7 @@
+Folio 0042 (p. 26) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``26`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Completes the sentence on Gouzy's construction from fol. ``0041`` (p. 25) and opens **XXXV(e)** (Léon Colette's construction) before breaking onto fol. ``0043`` (p. 27).
+- **Plate**: ``0042.g1`` (``FIG. 6.``), showing circle ``O(OB)``, chord ``CB``, point ``K``, and perpendicular ``KA`` for **XXXV(d)**. Paired with calibrated ``0042.g1.svg``.
+- **Scan details**: In **XXXV(d₁)** step 3, the 1893 scan prints ``op. : 2R₁ + R₂ + 2C₁ + C₃`` without enclosing parentheses; preserved verbatim.

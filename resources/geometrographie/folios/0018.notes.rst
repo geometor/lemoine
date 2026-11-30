@@ -1,0 +1,6 @@
+Folio 0018 — Notes
+===================
+
+* **Printed page & running head**: ``2        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Continuity**: Continues mid-sentence from folio ``0017`` (``étaient`` → ``pour ainsi dire...``) and closes the Introduction with a centered short horizontal rule (``----``).
+* **Typography**: Confirmed italicization of ``*toutes*``, ``*mener par un point donné une parallèle à une droite donnée*``, ``*simplicité*``, ``*exactitude*``, ``*d'application*``, ``*mener la bissectrice d'un angle dont on ne peut prolonger les côtés jusqu'au sommet*``, ``*extrême*``, ``*exprimer*``, and ``*aucun rapport*`` directly against the 1893 scan.

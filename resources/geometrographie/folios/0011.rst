@@ -1,0 +1,17 @@
+:folio: 0011
+:page: [i]
+:book: La Géométrographie (1893)
+:section: 00_frontmatter
+:unit:
+:title: Half-Title 1 — La Géométrographie
+:language: fr
+:kind: frontmatter
+:status: ok
+
+LA
+
+GÉOMÉTROGRAPHIE
+
+OU
+
+L'ART DES CONSTRUCTIONS GÉOMÉTRIQUES.

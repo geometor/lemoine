@@ -1,0 +1,17 @@
+{
+  "folio": "0037",
+  "page": "21",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0037.g1.png",
+      "svg_file": "0037.g1.svg",
+      "type": "diagram",
+      "size": [
+        818,
+        588
+      ],
+      "caption": "FIG. 4 — Fac-similé d'archives (Paris 1893, fol. 0037, p. 21) : puissance du point R (externe et interne)."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+:folio: 0060
+:page: 44
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii
+:title: Page 44 (fol. 0060) — Problème LII (droite de Lemoine) et Problème LIII (combinaison G et K)
+:language: fr
+:kind: body
+:status: ok
+
+**LII.** — *Tracer la* :term:`droite de LEMOINE <droite-de-lemoine>`.
+
+Je fais en :g:`A` et en :g:`B`, de l'autre côté de :g:`AB` que le point :g:`C`, les angles :math:`BAA'`, :math:`ABB'` égaux à :g:`C`.
+:g:`A'` étant sur :g:`CB`, :g:`B'` sur :g:`CA`, je trace :g:`A'B'`, c'est la droite cherchée.
+
+.. math::
+
+   \mathrm{Op.} : \left(6R_1 + 3R_2 + 6C_1 + 4C_3\right) ; \quad \text{simplicité } 19 ; \quad \text{exactitude } 12 ; \quad 3\text{ droites} ; \quad 4\text{ cercles}.
+
+Un cas très intéressant, mais aussi
+beaucoup plus délicat que le problème de trouver une construction déterminée le plus simplement possible, se présentera très souvent dans
+la géométrie du triangle : c'est de combiner une construction qui donne le moyen le plus simple de trouver, dans
+un même ensemble de constructions, plusieurs résultats dont on a également besoin. Si le lecteur veut s'exercer à quelques
+cas simples, il verra rapidement, s'il en doute encore, qu'il y a un *art* véritablement nouveau des constructions géométriques.
+Cette recherche exige que l'on possède à fond la géométrie du triangle, que l'on ait une grande présence d'esprit
+pour choisir les constructions quand on fera le croquis de sa construction, et beaucoup de réflexion.
+
+Il arrivera souvent que la combinaison des constructions les plus simples pour chaque résultat isolé ne donnera pas du tout
+le résultat le plus simple cherché, qui s'obtiendra par des voies différentes. Le problème se complique rapidement et présente souvent
+des difficultés que n'aurait pu faire prévoir la théorie si simple de l'art des constructions.
+
+Nous allons en donner brièvement
+un exemple des plus élémentaires.
+
+**LIII.** — *Placer le centre de gravité et le point de* LEMOINE *d'un triangle* :g:`ABC` *en une même construction.*
+
+L'addition des constructions LI et LII nous donnerait un symbole de simplicité 43 qui se simplifierait évidemment un peu
+en utilisant dans les constructions les cercles de même rayon :math:`a, b` ou :math:`c`, que l'on peut tracer pour une
+des constructions et qui serviraient à l'autre lorsque leur centre se trouverait placé sur l'épure au moment où l'on aurait
+la longueur convenable entre les branches du compas, mais il est facile de prévoir que le compte total dépasserait 32,
+car au moment où nous placerions :g:`K` nous aurions au moins 26 (puisque c'est le nombre que nous considérons comme
+donné par la construction la plus simple de :g:`K`), et il resterait à trouver le barycentre, ce qui exigerait au moins
+le tracé de deux droites ou six opérations élémentaires, car aucune médiane n'a été tracée dans la construction de :g:`K`.
+Les lignes qui précèdent ne sont pas une démonstration *rigoureuse* que 32 serait dépassé, mais elles le montrent suffisamment.
+
+Nous allons donner une construction qui place ces deux points par le symbole :

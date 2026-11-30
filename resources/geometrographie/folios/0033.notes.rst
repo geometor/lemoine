@@ -1,0 +1,8 @@
+Folio 0033 (p. 17) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``17`` (outer right).
+- **Gathering signature**: ``3`` at bottom right.
+- **Continuity**: Continues *Problème XXIX (Première méthode, Premier cas)* from fol. ``0032`` (p. 16) and breaks mid-sentence at the end of *Quatrième cas* (``On trace OO' et l'on mène en A la perpendiculaire à OA :``) onto fol. ``0034`` (p. 18).
+- **Table apparatus**: The 1893 scan prints a 6-column table with blank first header cell, leader dots after each step description, and a horizontal rule above the totals row ``24 | 12 | 13 | [blank] | 8`` (labeled ``**Total**`` in the RST table).
+- **Printed reading preserved**: Under *Troisième cas*, the 1893 print reads ``mener la perpendiculaire en A et OA`` (for expected ``à OA``); preserved verbatim.

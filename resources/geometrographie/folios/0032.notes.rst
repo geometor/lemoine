@@ -1,0 +1,15 @@
+Folio 0032 — Notes
+===================
+
+* **Printed page & running head**: ``16        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Multi-unit splits (3 units on page)**:
+  1. Top: ``11_incircle_xxvii`` (closing paragraph of Problem XXVII).
+  2. ``.. unit-break:: geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii`` before Problem XXVIII.
+  3. ``.. unit-break:: geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix`` before Problem XXIX.
+* **Plate (``0032.g1``)**: Original figure ``FIG. 2`` in the left-hand wrap of Problem XXVIII, showing the capable circular arc on chord ``AB`` with bisector ``PQ``, point ``D``, and center ``O = BD ∩ PQ`` on the left, and the given angle at ``C`` with arc points ``D, E, F`` on the right. Paired in ``.. container:: lemoine-plate-pair`` with calibrated vector ``0032.g1.svg``.
+* **Scan observations & discrepancies fixed**:
+  * In Problem XXVIII's enunciation, the 1893 scan prints ``EGD`` while ``FIG. 2`` and the construction text use ``DCE`` (``C`` at vertex, ``D`` and ``E`` on sides); ``:g:`EGD``` is preserved verbatim as printed.
+  * In the plate reference, the 1893 scan italicizes the whole parenthetical ``(*fig. 2*)`` (``12_capable_segment_xxviii/fr.rst`` had ``(*fig.* 2)``).
+  * Modern editorial diagram ``fig_incircle_lemoine.svg`` omitted per folio-layer purity.
+* **Printed footnote**: ``[#f_0032_1]`` (printed ``(*)``) at the foot of p. 16, anchored after ``extérieures`` in Problem XXIX (comma follows ``(*)``).
+* **Continuity**: Continues Problem XXVII from folio ``0031`` (p. 15); Problem XXIX continues onto folio ``0033`` (p. 17, operations table).

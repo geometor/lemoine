@@ -1,0 +1,45 @@
+:folio: 0063
+:page: 47
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 47 (fol. 0063) — Remarque sur Steiner/Tarry et Problème LVIII (S/R et 2S/R)
+:language: fr
+:kind: body
+:status: ok
+
+Remarquons que lorsque l'on place ainsi le point de *Tarry*, le point de
+*Steiner* se trouve préalablement placé par le symbole :math:`\mathrm{op.} : (8R_1 + 4R_2 + 8C_1 + 5C_3)`, symbole simple, mais cependant un peu moins
+que celui que nous venons de donner.
+
+**LVIII.** — *Construire la longueur* :math:`\frac{S}{R}` *ou* :math:`\frac{2S}{R}` *dans un triangle.*
+
+Soit :g:`A'` le pied
+de la hauteur abaissée de :g:`A` sur :g:`BC` ; :math:`A'_c` et :math:`A'_b` les projections de :g:`A'` sur :g:`AB` et sur :g:`AC` ; on aura :math:`A'_b A'_c = \frac{S}{R}`.
+
+L'intersection de :g:`B(BA)` et de :g:`C(CA)` donnera :math:`A_1` symétrique de :g:`A` par rapport à :g:`BC` ; traçons :math:`AA_1` ; on aura :g:`A'` :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`.
+L'intersection de :g:`B(BA')` et de :g:`A(AA')` donnera :math:`A'_{1c}` symétrique de :g:`A'` par rapport à :g:`AB` ; traçons :math:`A' A'_{1c}`, qui coupera
+:g:`AB` en :math:`A'_c` :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`.
+
+On aura de même :math:`A'_b` par :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`, et :math:`A'_c A_b` (qu'il n'est pas besoin de tracer),
+c'est-à-dire :math:`\frac{S}{R}` est obtenu par :
+
+.. math::
+
+   \mathrm{Op.} : \left(6R_1 + 3R_2 + 12C_1 + 6C_3\right) ; \quad \text{simplicité } 27 ; \quad \text{exactitude } 18 ; \quad 3\text{ droites}, 6\text{ cercles}.
+
+Si l'on remarque que :math:`A'_{1c} A'_{1b} = \frac{2S}{R}`, on s'aperçoit que :math:`\frac{2S}{R}` peut être
+construite plus simplement que :math:`\frac{S}{R}` ; en effet, je construis :g:`A'` comme précédemment par :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)`, puis :math:`A'_{1c}` et :math:`A'_{1b}` en opérant ainsi :
+
+Je construis :g:`A(AA')`, puis :g:`B(BA')` qui coupe :g:`A(AA')` en :math:`A'_{1c}`, puis :g:`C(CA')` qui coupe :g:`A(AA')` en :math:`A'_{1b}` :math:`\mathrm{op.} : (6C_1 + 3C_3)`.
+
+En tout : :math:`\mathrm{op.} : (2R_1 + R_2 + 10C_1 + 5C_3)` ; simplicité 18 ; exactitude 12 ; 1 droite, 5 cercles.
+
+Je ne donne cette construction LVIII que comme exemple très simple
+des remarques que peut susciter l'application d'une construction, et
+aussi pour montrer l'utilité qu'il y a à conserver dans la mémoire, ou de noter la valeur d'un assez grand
+nombre d'éléments du triangle, afin d'abréger, à l'occasion, les constructions.
+
+Si je n'avais pas utilisé la valeur de :math:`A'_c A'_b`,
+je n'aurais construit :math:`\frac{S}{R} = \frac{a h_a}{2R}` que par un symbole beaucoup plus compliqué ; il aurait fallu par exemple :
+mener la hauteur partant de :g:`A`, construire le cercle circonscrit pour

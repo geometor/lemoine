@@ -1,0 +1,12 @@
+Folio 0025 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        9``; gathering **signature**: ``2`` at bottom right below the footnote.
+* **Multi-unit split**: ``.. unit-break:: geometrographie/part_02_fundamental_constructions/06_parallels_xvii`` placed immediately before Problem XVII (between Problem XVI and Problem XVII).
+* **Printer errors emended from the 1893 scan**:
+  * Problem XVII, classical method: the 1893 scan prints ``3C₂`` for ``3C₃`` (emended to ``3C₃`` since the summary explicitly specifies ``3 cercles`` and ``S = 11``).
+  * Problem XVII, 1°, second step: the 1893 scan prints ``3C₃`` for ``C₃`` (emended to ``C₃`` matching ``4C₁ + 2C₃`` and ``2 cercles`` in the immediately following total).
+  * Problem XVII, 2° (rhombus): the 1893 scan prints ``2R₂`` for ``R₂`` (emended to ``R₂`` matching ``simplicité 9 ; 1 droite``).
+* **Typography & discrepancy fixed**: In Problem XV, ``Op. : (6R₁ + 4R₂ + 9C₁ + C₂ + 4C₃); simplicité 24 ; ...`` is set inline as a single paragraph in the scan (``05_angles_and_triangles/fr.rst`` had split it into display math). Short rule between Problems XIV and XV preserved.
+* **Printed footnote**: ``[#f_0025_1]`` (printed ``(*)``) at the foot of p. 9, anchored after ``3 cercles`` (period follows ``(*)``).
+* **Continuity**: Continues Problem XIV from folio ``0024`` (p. 8) and continues Problem XVII (REMARQUE and 3°) onto folio ``0026`` (p. 10).

@@ -1,0 +1,8 @@
+Folio 0062 — Page 46 (1893)
+==============================
+
+- **Running header**: ``46        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Printer's slips & orthography preserved**:
+  - In Problem LVI, ``of the Euclide`` is preserved verbatim as printed in 1893.
+  - Also in Problem LVI, ``AA_2 et EB_2 se coupent`` preserves the 1893 printer's typo ``EB_2`` (for ``BB_2``) verbatim, matching the codex track.
+- **Continuity**: Begins cleanly with Problem LV; ends cleanly after the ``Op.`` block of Problem LVII before folio ``0063``.

@@ -1,0 +1,56 @@
+:folio: 0041
+:page: 25
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv
+:title: Problème XXXV (suite) — Constructions c, c₁ et méthode de Gouzy
+:language: fr
+:kind: body
+:status: ok
+
+:math:`AD`, qu'on n'a pas besoin de tracer, est la moyenne proportionnelle cherchée.
+
+:math:`\mathrm{Op.} : (4R_1 + 3R_2 + 12C_1 + C_2 + 7C_3)` ; simplicité 27 ; exactitude 17 ; 3 droites, 7 cercles.
+
+NOTE. — Si j'emploie deux compas, je puis économiser :math:`\mathrm{op.} : (C_1 + C_3)` en me servant, pour trouver le milieu de :math:`AO`,
+de la circonférence :math:`A(AB)`, et l'on aurait :
+
+:math:`\mathrm{Op.} : (4R_1 + 3R_2 + 11C_1 + C_2 + 6C_3)` ; simplicité 25 ; exactitude 16 ; 3 droites, 6 cercles.
+
+Ce qui montre que, *au point de vue graphique*, contrairement à l'observation faite généralement, les deux solutions classiques :math:`a`
+et :math:`b` sont bien près d'être équivalentes (voir *Rouché* et *de Comberousse*, *Traité de Géométrie*, 1\ :sup:`re` partie, p. 152) ;
+elles sont d'ailleurs toutes deux *très mauvaises*, quoique nous les ayions simplifiées par des économies de lignes. Voici la meilleure que je connaisse :
+
+*c)* Soit toujours :math:`M` la plus grande des deux lignes :math:`M` et :math:`N`, je trace une droite :math:`AB` quelconque . . . :math:`\mathrm{op.} : (R_2)`.
+
+Je trace :math:`A(M)`, :math:`A` étant un point quelconque sur :math:`AB`, :math:`\mathrm{op.} : (2C_1 + C_2 + C_3)`.
+
+:math:`A(M)` coupe :math:`AB` en :math:`B` ;
+je trace :math:`B(N)` qui coupe :math:`BA` en :math:`C` entre :math:`B` et :math:`A` ; je trace :math:`C(N)` qui coupe :math:`B(N)` en :math:`P` et :math:`Q` . . . :math:`\mathrm{op.} : (4C_1 + 2C_3)`.
+
+Je trace :math:`PQ` qui coupe :math:`A(M)` en :math:`H` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+:math:`BH` est la droite cherchée.
+
+:math:`\mathrm{Op.} : (2R_1 + 2R_2 + 6C_1 + C_2 + 3C_3)` ; simplicité 14 ; exactitude 9 ; 2 droites, 3 cercles.
+
+*c*\ :sub:`1`) On peut aussi opérer ainsi :
+
+D'un point quelconque :math:`C` je trace :math:`C(M)`.
+
+Je trace un rayon quelconque :math:`CB` qui coupe :math:`C(M)` en :math:`B` . . . :math:`\mathrm{op.} : (R_1 + R_2 + 2C_1 + C_3)`.
+
+Je décris :math:`B(N)` qui coupe :math:`BC` en :math:`K`, entre :math:`B` et :math:`C` ; je trace :math:`K(N)` qui coupe :math:`B(N)` en :math:`P` et en :math:`Q` . . . :math:`\mathrm{op.} : (4C_1 + 2C_3)`.
+
+Je trace :math:`PQ` qui coupe :math:`C(M)` en :math:`A` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+:math:`AK` ou :math:`AB` est la moyenne proportionnelle cherchée, car les deux triangles isocèles :math:`ACB`, :math:`BAK`
+sont semblables et ont :math:`AB` côté commun.
+
+:math:`\mathrm{Op.} : (3R_1 + 2R_2 + 6C_1 + 3C_3)` ; simplicité 14 ; exactitude 9 ; 2 droites, 3 cercles.
+
+On ne peut dire que cette méthode de construire une moyenne proportionnelle soit foncièrement nouvelle, car, à une très légère modification graphique près,
+qui donne 14 au lieu de 15 comme simplicité, on la trouve (*N. A.*, 1857, p. 125), sous le nom de M. :person:`Edm.-Aug. Gouzy <gouzy>`,
+de Lausanne, mais énoncée sans commentaire qui en fasse ressortir l'extrême simplicité.
+
+Son symbole, en exécutant l'opération dans l'ordre où l'énoncé de

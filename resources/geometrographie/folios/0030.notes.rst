@@ -1,0 +1,8 @@
+Folio 0030 — Notes
+===================
+
+* **Printed page & running head**: ``14        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Multi-unit split**: ``.. unit-break:: geometrographie/part_02_fundamental_constructions/10_tangents_xxv_xxvi`` placed immediately before Problem XXV, separating the closing remark of Problem XXIV from Problems XXV–XXVI.
+* **Printed footnote**: ``[#f_0030_1]`` (printed ``(*)``) at the foot of p. 14, anchored at the end of Problem XXVI's enunciation (period follows ``(*)``).
+* **Scan observations**: Modern editorial diagram ``fig_circle_tangents.svg`` omitted per folio-layer purity.
+* **Continuity**: Closes Problem XXIV (and Part II) cleanly at the bottom of p. 14 before Part III (Problem XXVII) begins on folio ``0031`` (p. 15).

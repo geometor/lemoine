@@ -1,0 +1,17 @@
+:folio: 0014
+:page: [iv]
+:book: La Géométrographie (1893)
+:section: 00_frontmatter
+:unit:
+:title: AFAS Congrès de Pau (1892) Series Imprint
+:language: fr
+:kind: frontmatter
+:status: ok
+
+----
+
+*Association française pour l'avancement des Sciences.*
+
+Congrès de Pau ; 1892.
+
+----

@@ -1,0 +1,8 @@
+Folio 0047 (p. 31) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``31`` (outer right).
+- **Continuity**: Completes **XL(2°)** from fol. ``0046`` (p. 30), presents **XLI** and **XLII(a–b)**, and breaks after the heading of **XLII(c)** onto fol. ``0048`` (p. 32).
+- **Scan details**:
+  - In **XL(2°)**, ``OL . OF`` uses a baseline dot in the 1893 print (rendered ``OL \cdot OF``).
+  - In **XLII(b)**, the 1893 scan prints a period before ``L_1`` (``de R₃. L₁ étant placé en traçant O₁ O₃``); preserved. The total ``16R_1 + 8R_2 + C_3`` accounts for tracing both ``O_1 O_3`` and ``O_2 O_3`` (``2R_1 + R_2`` each) even though step 2 writes ``6R_1 + 3R_2``.

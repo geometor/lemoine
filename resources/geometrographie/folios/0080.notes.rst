@@ -1,0 +1,6 @@
+Folio 0080 (p. 64) — Notes
+==========================
+
+* **Running header**: ``64`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Apparatus**: ``:person:`d'Ocagne <docagne>``` preserved from ``25_note_complementaire_and_resume/fr.rst``.
+* **Continuity**: Continues mid-sentence from fol. ``0079`` (p. 63, ``qui n'aurait point eu`` → ``cette préoccupation nouvelle...``) and ends mid-sentence with ``sont plus petits dans la``, continuing directly onto fol. ``0081`` (p. 65, ``seconde que dans la première...``).

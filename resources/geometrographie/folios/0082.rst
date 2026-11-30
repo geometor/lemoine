@@ -1,0 +1,48 @@
+:folio: 0082
+:page: 66
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume
+:title: Page 66 (fol. 0082)
+:language: fr
+:kind: body
+:status: ok
+
+- **XXXIV.** — Construire la troisième proportionnelle :math:`X = \frac{N^2}{M}`.
+- **XXXIV** *bis.* — Dans un triangle :math:`ABC`, construire :math:`\frac{b^2}{a}, \frac{c^2}{a}, \frac{c^2}{b}, \frac{a^2}{b}, \frac{a^2}{c}, \frac{b^2}{c}, \frac{bc}{a}, \frac{ca}{b}, \frac{ab}{c}`.
+- **XXXV.** — Construire la moyenne proportionnelle entre deux droites données.
+- **XXXVI.** — Diviser une droite en moyenne et extrême raison.
+- **XXXVII.** — Tracer par un point donné une droite passant par le point de rencontre de deux droites données que l'on ne peut prolonger jusque-là.
+- **XXXVIII.** — Placer le point réciproque d'un point donné, par rapport à un cercle donné.
+- **XXXIX.** — Tracer la polaire d'un point donné, par rapport à une circonférence donnée.
+- **XL.** — Placer le pôle d'une droite donnée, par rapport à une circonférence donnée.
+- **XLI.** — Tracer l'axe radical de deux circonférences.
+- **XLII.** — Placer le centre radical de trois circonférences.
+- **XLIII.** — Placer un point donné par ses coordonnées cartésiennes relatives à deux arcs donnés.
+- **XLIV.** — Placer les centres de similitude de deux circonférences données.
+- **XLV.** — Tracer les axes de similitude de trois circonférences données.
+- **XLVI.** — Étant donnés deux points :math:`A` et :math:`B` sur une droite, placer le conjugué harmonique :math:`C'` d'un point donné :math:`C` par rapport à :math:`A` et à :math:`B`.
+- **XLVII.** — Les deux extrémités :math:`A` et :math:`B` du côté d'un carré étant placées, placer les deux autres sommets.
+- **XLVIII.** — Placer les axes d'une ellipse dont on donne, placés, deux diamètres conjugués.
+- Principes de l'art de la construction géométrique.
+- **XLIX.** — Placer un point :math:`M` dont on connaît : 1° les coordonnées normales proportionnelles :math:`l, m, n` par rapport à un triangle de référence ; 2° deux coordonnées normales absolues.
+- **L.** — Placer le centre de gravité d'un triangle.
+- **LI.** — Placer le point de *Lemoine* d'un triangle.
+- **LII.** — Tracer la droite de *Lemoine*.
+- **LIII.** — Placer le centre de gravité et le point de *Lemoine* d'un triangle en une même construction.
+- **LIV.** — Placer un point de *Brocard*.
+- **LV.** — Placer les deux points de *Brocard*.
+- **LVI.** — Placer le point de :person:`Steiner <steiner>`.
+- **LVII.** — Placer le point de :person:`Tarry <tarry>`.
+- **LVIII.** — Construire la longueur :math:`\frac{S}{R}` ou :math:`\frac{2S}{R}` dans un triangle.
+- **LIX.** — Placer le point de :person:`Gergonne <gergonne>` d'un des cercles tangents aux trois côtés d'un triangle.
+- **LX.** — Placer le centre de gravité du périmètre.
+- **LXI.** — Placer le point de :person:`Nagel <nagel>` : :math:`\frac{p - a}{a}`, etc.
+- **LXII.** — Placer le point :math:`\Phi` : :math:`\frac{a^2b^2 + a^2c^2 - b^2c^2}{a}`, etc.
+- **LXIII.** — Placer le point :math:`W` : :math:`\frac{a^4 - b^2c^2}{a}`, etc.
+- Observations diverses sur l'art des *constructions géométriques*.
+- Note complémentaire.
+
+----
+
+*IMPRIMERIE CHAIX, RUE BERGÈRE, 20, PARIS. — 3438-2-93.*

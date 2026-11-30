@@ -1,0 +1,8 @@
+Folio 0055 — Page 39 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        39``.
+- **Printer's slips & 1893 orthography preserved**:
+  - Line 13 prints ``C'D' = d \cdot BC`` (with an extraneous prime on ``D'`` for ``C'D``).
+  - Final paragraph opens with unaccented capital ``A cette question`` and includes the semicolon after ``l, m, n, d, p, q ;``, matching the 1893 scan.
+- **Continuity**: Completes the aligned table of segment lengths from folio ``0054``; ends cleanly at the question mark concluding Section 20 before Part IV (Problem XLIX) begins on folio ``0056``.

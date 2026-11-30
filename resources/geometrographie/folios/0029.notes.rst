@@ -1,0 +1,9 @@
+Folio 0029 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        13``.
+* **Printer errors / typography notes**:
+  * In Problem XXIV's total symbol, the 1893 scan omits the opening parenthesis: ``Op. : 6R₁ + 3R₂ + 6C₁ + C₂ + 7C₃)`` (restored to ``(6R₁ + ...)`` matching ``09_circumcircle_angle_bisectors_xxi_xxiv/fr.rst``).
+  * In Problem XXIV, ``je t race MM'`` exhibits a minor kerning gap in ``trace``; in ``(C₁' + C₃)``, a tiny ink speck appears above ``C₁``.
+* **Printed footnote**: ``[#f_0029_1]`` (printed ``(*)``) at the foot of p. 13, anchored at the end of Problem XXIV's enunciation (period follows ``(*)``).
+* **Continuity**: Continues Problem XXII from folio ``0028`` (p. 12); Problem XXIV's discussion of ``M`` continues onto folio ``0030`` (p. 14).

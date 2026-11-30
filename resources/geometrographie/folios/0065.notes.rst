@@ -1,0 +1,7 @@
+Folio 0065 — Page 49 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        49``.
+- **Wording & typography preserved**:
+  - Preserves ``en point de *Nagel*`` (missing ``le``) in Problem LXI and ``la symétrique`` in Problem LXII verbatim as printed in 1893.
+- **Continuity**: Begins cleanly at Problem LXI; ends mid-sentence (``Au moyen des cercles C(CC'), A(AA'), je``), continuing directly onto folio ``0066`` (p. 50, ``prends sur les arcs...``).

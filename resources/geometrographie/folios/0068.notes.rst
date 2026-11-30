@@ -1,0 +1,12 @@
+Folio 0068 (p. 52) — Notes
+==========================
+
+* **Running header**: ``52`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Printed footnote**: ``(*)`` at the end of the opening paragraph (erratum to *A. F.*, Congrès de Marseille, 1891, p. 155, l. 4 from bottom); note unaccented ``A`` in ``A l'endroit cité`` preserved verbatim.
+* **Printed anomalies preserved**:
+  - ``construction LIV`` (p. 52, l. 7) for placing both Brocard points :g:`M'` and :math:`M_1` (properly construction **LV**, whereas **LIV** places a single Brocard point; the symbol ``12R_1 + 6R_2 + 12C_1 + 8C_3`` matches **LV**).
+  - ``op. : (4R_1 + 2R_1)`` (p. 52, l. 11) printed with ``2R_1`` instead of ``2R_2`` (total symbol ``28R_1 + 14R_2 + 12C_1 + 8C_3`` confirms ``2R_2`` was intended).
+  - ``BM_1. CM_1`` on the scan shows a baseline dot after ``BM_1`` (damaged comma), normalized cleanly to ``BM_1, CM_1``.
+* **Typography**: ``Legendre`` is italicized in the 1893 scan (``*Legendre*``, omitted in ``24_observations_diverses/fr.rst``).
+* **Unit break**: Placed at ``.. unit-break:: geometrographie/part_04_triangle_and_reflections/24_observations_diverses`` immediately after the conclusion of Problem LXIII (``Et rien ne dit...``), matching the opening of ``24_observations_diverses/fr.rst`` (note that the legacy ``23_brocard_steiner_nagel_liv_lxiii/fr.rst`` duplicated the two transitional paragraphs ``J'ai traité...`` and ``Toutes ces remarques...`` before ending at ``Legendre.``).
+* **Continuity**: Ends mid-sentence with ``ainsi``; continues directly onto fol. ``0069`` (p. 53, ``sur certains détails...``).

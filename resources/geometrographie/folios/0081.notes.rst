@@ -1,0 +1,8 @@
+Folio 0081 (p. 65) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``65`` (outer right).
+* **Section heading**: ``RÉSUMÉ ANALYTIQUE PAR ORDRE DE MATIÈRES`` (all-caps with short centered rule underneath in the 1893 scan).
+* **Typography**: Preserves small-caps ``INTRODUCTION.``, italic ``*bis.*`` in ``XVIII *bis.*``, and superscript ``n^{\text{ième}}`` in ``XXXI.``.
+* **Apparatus**: ``:person:`d'Ocagne <docagne>``` preserved from ``25_note_complementaire_and_resume/fr.rst``.
+* **Continuity**: Completes the *Note complémentaire* prose from fol. ``0080`` (p. 64) and begins the *Résumé analytique* (items I–XXXIII), continuing onto fol. ``0082`` (p. 66, item XXXIV).

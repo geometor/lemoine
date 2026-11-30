@@ -1,0 +1,21 @@
+:folio: 0076
+:page: 60
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/24_observations_diverses
+:title: Page 60 (fol. 0076)
+:language: fr
+:kind: body
+:status: ok
+
+1° L'application à la géométrie descriptive en ajoutant l'usage de l':term:`équerre <equerre>` et d'un nouveau symbole d'opération élémentaire y relatif.
+
+2° L'application à la statique graphique qui, outre l'équerre, admettra l'usage de règles divisées pour éviter les difficultés provenant des questions d'arithmologie introduites par l'idée de nombre, difficultés que nous avons signalées précédemment, par exemple : au sujet de la division d'une longueur donnée en parties proportionnelles à des *nombres* donnés ou au sujet de la construction d'une longueur qui soit :math:`m` fois une longueur donnée.
+
+.. unit-break:: geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume
+
+Mon ami M. :person:`Maurice d'Ocagne <docagne>`, qui a eu l'obligeance de présenter ce mémoire à la Section de Mathématiques, m'a écrit à son sujet une lettre aimable dont j'extrais les lignes suivantes : « ... Je crois qu'au point de vue de la spéculation pure, une solution pouvant se résumer dans un langage plus bref sera toujours préférée à une autre, quand bien même celle-ci serait plus simple au sens absolu que vous donnez à ce mot ; il faut bien remarquer, en effet, que la plupart des constructions indiquées en géométrie pure, sont destinées à n'être jamais réalisées effectivement, telles sont les contructions de centre de courbure pour les courbes autres que les courbes usuelles ; il vaut mieux, dès lors, qu'elles s'expriment sous une forme plus concise, plus élégante, plutôt que de se traduire par une opération graphique plus expéditive. Cela est loin, d'ailleurs, de supprimer l'intérêt qui s'attache aux ingénieuses considérations que vous avez développées ; celles-ci trouvent, en effet, un vaste champ d'application dans la géométrie pratique et notamment dans la géométrie descriptive. L'art de dresser les épures a tout à gagner à s'inspirer de vos méthodes... Je vous fais part de ces réflexions que j'ai émises à nos collègues de la 1\ :sup:`er` Section, pour que vous puissiez y répondre... »
+
+Je remercie doublement M. :person:`d'Ocagne <docagne>`, et d'avoir présenté pour moi ce travail, et de m'avoir écrit ces lignes ; mais je n'ai pas à répondre, en ce qui concerne son observation, car *je suis tout à fait du même avis que lui* et je n'ai point eu l'idée de faire ou de dire quelque chose qui en impliquât un autre ; je vais seulement profiter de l'occasion pour bien spécifier mon but. Je ne m'étonne nullement que ce but ne soit pas ressorti pour M. :person:`d'Ocagne <docagne>` d'une lecture de ce long mémoire, qui n'avait pu être approfondie puisque je le lui ai remis la veille de son départ pour Pau, et je crains *surtout* d'ailleurs de ne pas avoir suffisamment mis ce but en relief.
+
+Je ne m'occupe point de l'exposition de la géométrie ; pour chaque question, plus elle sera concise, élégante, etc., mieux cela vaudra, c'est évident, et il n'y a rien à changer à l'idéal de perfection que le géomètre doit poursuivre ; je vise autre chose, car, *à côté de la solution*

@@ -9,14 +9,12 @@
 Problème XLIX : Point déterminé par ses coordonnées normales
 ============================================================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (Texte français de référence, pp. 40–42, fols. ``0056–0058``)
-
 .. folio:: 0056
    :page: p. 40
 
 La nouvelle géométrie du triangle rend encore plus évident combien il est indispensable de s'occuper systématiquement de *l'art des constructions*, car
 tout ce qui se rapporte à elle, en fait de constructions, revient en dernière analyse à la construction des points *remarquables*,
-c'est-à-dire de ceux dont les coordonnées *normales* [*]_ présentent, exprimés en fonction des éléments du triangle, une symétrie tournante.
+c'est-à-dire de ceux dont les coordonnées *normales* [#f_0056_1]_ présentent, exprimés en fonction des éléments du triangle, une symétrie tournante.
 
 Or, chaque propriété trouvée pour un point, donne une construction de ce point plus ou moins simple, plus ou moins
 directe ; il est donc nécessaire de classer ces constructions, de présenter *la plus simple* pour déterminer chaque point remarquable étudié
@@ -43,36 +41,28 @@ Je suppose que :math:`l, m, n` sont des droites (autrement il faudrait
 déterminer d'abord des droites proportionnelles à ces quantités, nous en donnons plus loin un exemple).
 
 *a)* Je trace (*fig. 11*)
-trois perpendiculaires, une à chaque côté, en
+trois perpendiculaires, une à chaque côté, en décrivant des sommets trois cercles d'un même rayon suffisant mais quelconque.
+Les intersections de ces cercles deux à deux donnent les trois médiatrices, il est évident que les rayons des trois
+cercles n'ont pas besoin d'être égaux pour tracer des perpendiculaires qui ne seraient pas les médiatrices, mais c'est plus commode :math:`\mathrm{op.} : (6R_1 + 3R_2 + 3C_1 + 3C_3)`.
 
 .. folio:: 0057
    :page: p. 41
 
-décrivant des sommets trois cercles d'un même rayon suffisant mais quelconque.
-Les intersections de ces cercles deux à deux donnent les trois médiatrices, il est évident que les rayons des trois
-cercles n'ont pas besoin d'être égaux pour tracer des perpendiculaires qui ne seraient pas les médiatrices, mais c'est plus commode :math:`\mathrm{op.} : (6R_1 + 3R_2 + 3C_1 + 3C_3)`.
-
 Sur chaque côté du triangle, :g:`BC` par exemple, je prends le pied :g:`A'` de la perpendiculaire menée à ce côté
 et je détermine le sommet :g:`A₁` opposé à :g:`A'` d'un carré :math:`A' a A_1 \alpha_1` de côté :math:`l` dont les côtés seraient dirigés suivant
-:g:`A'B` et la perpendiculaire à :g:`A'B` menée en :g:`A'`. Je trace :math:`A_1 \alpha_1`, j'ai ainsi fait :math:`\mathrm{op.} : 3\left[2R_1 + R_2 + 5C_1 + 3C_3\right]`.
+:g:`A'B` et la perpendiculaire à :g:`A'B` menée en :g:`A'`.
+
+Je trace :math:`A_1 \alpha_1`, j'ai ainsi fait :math:`\mathrm{op.} : 3\left[2R_1 + R_2 + 5C_1 + 3C_3\right]`.
 Les trois lignes :math:`A_1 \alpha_1, B_1 \beta_1, C_1 \gamma_1` déterminent un triangle :math:`A_2 B_2 C_2` homothétique à :g:`ABC` ; le centre d'homothétie que j'obtiens par
 :math:`\mathrm{op.} : (4R_1 + 2R_2)`, est le point :g:`M` cherché.
 
-Symbole de l'opération totale :
-
-.. math::
-
-   \mathrm{op.} : \left(16R_1 + 8R_2 + 18C_1 + 12C_3\right) ; \quad \text{simplicité } 54 ; \quad \text{exactitude } 34 ; \quad 8\text{ droites}, 12\text{ cercles}.
+Symbole de l'opération totale : :math:`\mathrm{op.} : (16R_1 + 8R_2 + 18C_1 + 12C_3)` ; simplicité 54 ; exactitude 34 ; 8 droites, 12 cercles.
 
 Nous avons traité la *même* question (*Bulletin de la Soc. math.*, 1888, p. 163), en nous appuyant sur le *même*
 *principe géométrique* (c'est-à-dire que le point :g:`M` appartient au lieu des points dont le rapport des distances à :g:`BC` et à :g:`CA`
 est :math:`\frac{l}{m}`, etc.) ;
 
-Nous trouvions pour symbole :
-
-.. math::
-
-   \mathrm{op.} : \left(34R_1 + 17R_2 + 13C_1 + 7C_3\right) ; \quad \text{simplicité } 71 ; \quad \text{exactitude } 47 ; \quad 17\text{ droites}, 7\text{ cercles}.
+Nous trouvions pour symbole : :math:`\mathrm{op.} : (34R_1 + 17R_2 + 13C_1 + 7C_3)` ; simplicité 71 ; exactitude 47 ; 17 droites, 7 cercles.
 
 Cette construction est moins simple que la précédente ;
 de plus, dans l'article cité, nous n'en avions pas même tiré le meilleur parti possible.
@@ -96,18 +86,17 @@ effectivement définitifs.
 
 1° Je prends :math:`l` :math:`\mathrm{op.} : (2C_1)`.
 
-Je décris :g:`C(l)` et je mène les deux perpendiculaires en :g:`C` à :g:`CA` et
+Je décris :g:`C(l)` et je mène les deux perpendiculaires en :g:`C` à :g:`CA` et à :g:`CB` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 5C_3)`.
 
 .. folio:: 0058
    :page: p. 42
-
-à :g:`CB` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 5C_3)`.
 
 Je prends :math:`m` que je porte dans le sens convenable en :math:`C\mu` sur la perpendiculaire à :g:`CA` ; ce transport n'a pas besoin
 d'être fait pour :math:`l` qui se trouve placé sur le cercle :g:`C(l)` :math:`\mathrm{op.} : (3C_1 + C_3)`.
 
 Par les extrémités ainsi obtenues de :math:`l`
 et de :math:`m`, je mène des perpendiculaires aux droites qui joignent ces extrémités à :g:`C` (XX 2° *b*) :math:`\mathrm{op.} : (8R_1 + 4R_2 + 2C_1 + 2C_3)`.
+
 Elle se coupent au point cherché.
 
 .. math::
@@ -130,6 +119,8 @@ Chaque point remarquable peut évidemment se construire
 quand on a l'expression de ses coordonnées normales, mais cette construction est *toujours* beaucoup plus compliquée que d'autres qui se déduisent
 des propriétés du point. Nous allons en donner quelques exemples.
 
-.. [*] Je dis *normales* à l'exclusion de *barycentriques*, parce que ces dernières
+----
+
+.. [#f_0056_1] Je dis *normales* à l'exclusion de *barycentriques*, parce que ces dernières
    sont des coordonnées très utiles à la spéculation géométrique, mais se prêtent mal à la *construction directe* qui n'utilise
    immédiatement que des droites et des cercles et non des poids ou des surfaces.

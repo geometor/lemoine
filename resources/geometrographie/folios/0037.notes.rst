@@ -1,0 +1,10 @@
+Folio 0037 (p. 21) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``21`` (outer right).
+- **Continuity**: Opens unit ``15_fourth_and_third_proportionals_xxxiii_xxxiv`` at **XXXIII.** cleanly after **XXXII** on fol. ``0036`` (p. 20); breaks mid-sentence at the bottom of p. 21 (``... de cette circonférence des``) onto fol. ``0038`` (p. 22).
+- **Plate**: ``0037.g1`` (``FIG. 4.``), illustrating both external and internal secant cases (points ``R, A, B, C, D``) for **XXXIII(b)**. Paired with calibrated ``0037.g1.svg``.
+- **Scan details**:
+  - In **XXXIII(a)**, ``(*sans tracer* BC)`` sets ``sans tracer`` in italics and ``BC`` in roman.
+  - In **XXXIII(b)**, ``(*fig. 4*)`` is italicized as a whole.
+  - Slight ink fading on ``Je trace la droite RCD`` and ``Op. : (2R₁ + ...`` on the lower-left next to ``FIG. 4.``, all clearly legible.

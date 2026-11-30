@@ -1,0 +1,47 @@
+:folio: 0028
+:page: 12
+:book: La Géométrographie (1893)
+:section: part_02_fundamental_constructions
+:unit: geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx
+:title: Page 12 (fol. 0028)
+:language: fr
+:kind: body
+:status: ok
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 4C_1 + 2C_3)` ; simplicité 9 ; exactitude 6 ; 1 droite, 2 cercles.
+
+REMARQUE I. — Si l'on veut *mener la perpendiculaire en* :g:`A` *à une droite* :g:`AB` *non tracée et donnée par deux points* :g:`A` *et* :g:`B`, il faut faire ainsi :
+
+Tracer :g:`B(R)`, :g:`A(R)` d'un même rayon :g:`R` quelconque se coupant en :g:`C`, puis :g:`C(R)` passant en :g:`A` et :g:`B`, tracer :g:`BC` qui coupe :g:`C(R)` en :g:`C'` et tracer :g:`AC'`.
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 3C_1 + 3C_3)` ; simplicité 12 ; exactitude 7 ; 2 droites, 3 cercles.
+
+Il est assez curieux de remarquer que lorsque la droite est donnée par deux points :g:`A` et :g:`B`, il est plus simple de lui mener une perpendiculaire par un point quelconque que par l'un des points donnés.
+
+REMARQUE II. — Lorsque, dans une construction, on aura à élever des perpendiculaires en :math:`n` points :g:`A, B, C, D...` donnés de droites données :g:`L, M, N, P...` il y a avantage, si :math:`n > 5`, à opérer ainsi :
+
+Je mène une première perpendiculaire en :g:`A` à :g:`M` par une opération dont la simplicité est 8 (voir XX, 2° *b*).
+
+Je décris de tous les points donnés comme centres des circonférences de même rayon ; simplicité : :math:`2n`.
+
+Je prends sur la circonférence tracée en :g:`A` la corde du quadrant ; simplicité : 2.
+
+Je la reporte sur toutes les autres circonférences et, par leur moyen, je trace les perpendiculaires ; simplicité : :math:`5(n - 1)`.
+
+Donc elles seront tracées par une opération de simplicité : :math:`5 + 7n`, au lieu de :math:`8n` que donnerait la construction générale. Il y aura donc avantage à la prendre si :
+
+.. math::
+
+   5 + 7n < 8n \quad \text{ou} \quad 5 < n.
+
+.. unit-break:: geometrographie/part_02_fundamental_constructions/09_circumcircle_angle_bisectors_xxi_xxiv
+
+**XXI.** — *Décrire une circonférence passant par trois points donnés.*
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)` ; simplicité 15 ; exactitude 9 ; 2 droites, 4 cercles.
+
+**XXII.** — *Diviser un angle donné en deux parties égales.*
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 3C_1 + 3C_3)` ; simplicité 9 ; exactitude 5 ; 1 droite, 3 cercles.
+
+Si l'angle donné :g:`BAC` est déterminé par son sommet :g:`A` et par deux points :g:`B` et :g:`C` appartenant chacun à l'un des côtés de l'angle à diviser, le symbole de la construction se trouverait augmenté du tracé des deux droites :g:`AB`, :g:`AC` ; mais on peut économiser quelque chose et n'en tracer qu'une en opérant comme il suit :

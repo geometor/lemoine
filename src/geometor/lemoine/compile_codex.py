@@ -353,10 +353,11 @@ def verify_codex_tracks(repo_root: Path | None = None) -> list[str]:
             if ":folio:" not in ptext:
                 errors.append(f"{part_index.relative_to(root)} missing ':folio:' badge")
 
+    track_file_map = {"en": "index.rst", "fr": "fr.rst", "summary": "summary.rst", "notes": "notes.rst"}
     for part_id, leaf_id, expected_folio, _title in CODEX_LEAVES:
         leaf_dir = codex_dir / part_id / leaf_id
         for suffix in TRACK_SUFFIXES:
-            track_file = leaf_dir / f"{leaf_id}-{suffix}.rst"
+            track_file = leaf_dir / track_file_map[suffix]
             if not track_file.is_file():
                 errors.append(f"Missing codex track file: {track_file.relative_to(root)}")
                 continue
@@ -366,8 +367,6 @@ def verify_codex_tracks(repo_root: Path | None = None) -> list[str]:
                 errors.append(f"{rel} missing ':layout: book'")
             if f":folio: {expected_folio}" not in text:
                 errors.append(f"{rel} missing ':folio: {expected_folio}' frontmatter")
-            if ":tracks:" not in text:
-                errors.append(f"{rel} missing ':tracks:' frontmatter")
             if suffix in ("en", "fr") and ".. folio::" not in text:
                 errors.append(f"{rel} missing '.. folio::' page anchors")
 

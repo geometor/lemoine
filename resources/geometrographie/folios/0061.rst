@@ -1,0 +1,59 @@
+:folio: 0061
+:page: 45
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii
+:title: Page 45 (fol. 0061) — Fin du Problème LIII et Problème LIV (point de Brocard)
+:language: fr
+:kind: body
+:status: ok
+
+.. math::
+
+   \mathrm{Op.} : \left(12R_1 + 6R_2 + 9C_1 + 5C_3\right) ; \quad \text{simplicité } 32 ; \quad \text{exactitude } 21 ; \quad 6\text{ droites}, 5\text{ cercles}.
+
+Je trace les trois cercles :g:`A(R)`, :g:`B(R)`, :g:`C(R)` de même rayon :math:`R` suffisant pour qu'ils se coupent deux à deux :math:`\mathrm{op.} : (3C_1 + 3C_3)`.
+Au moyen de deux de leurs intersections, je place les milieux :g:`A'` et :g:`B'` de :g:`BC` et de :g:`CA` :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+Je trace :g:`AA'`, :g:`BB'`, ce qui place
+le barycentre :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+Je prends sur les arcs de :g:`A(R)` et de :g:`B(R)` compris entre les côtés des angles :g:`A` et :g:`B` du triangle
+les arcs qui placent les points où les arcs sont coupés par les symédianes de :g:`A` et de :g:`B` (on sait
+que les médianes et les symédianes d'un même angle, symétriques par rapport à la bissectrice de cet angle, font des angles
+respectivement égaux avec les côtés de angle) :math:`\mathrm{op.} : (6C_1 + 2C_3)` ;
+
+Et enfin je trace les symédianes de :g:`A` et de :g:`B`,
+ce qui place le point :g:`K` :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+Les lecteurs pourront s'exercer à la construction la plus simple pour
+obtenir dans un même ensemble :
+
+* Le point de concours des hauteurs, le centre de gravité, le point de *Lemoine* ;
+* Le centre du cercle inscrit et celui du cercle circonscrit ;
+* Le point de *Nagel* et le point de *Gergonne*, etc., etc.
+
+.. unit-break:: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+
+**LIV.** — *Placer un* :term:`point de BROCARD <points-de-brocard>`.
+
+Le point direct :math:`\omega` par exemple, tel que :math:`\omega AC = \omega CB = \omega BA`.
+
+Je m'appuierai sur la construction de l'angle de *Brocard* donnée par M. :person:`Brocard <brocard>` (*A. F.*, Congrès d'Alger, 1881, 10, p. 146).
+
+Je décris les trois cercles d'un même rayon :math:`R` quelconque, :g:`A(R)`, :g:`B(R)`, :g:`C(R)` :math:`\mathrm{op.} : (3C_1 + 3C_3)`.
+
+Par :g:`A` je mène la parallèle :g:`X'AX` à :g:`BC`
+en faisant au moyen d'arcs égaux pris sur les cercles :g:`A(R)` et :g:`C(R)`, l'angle :math:`CAX' = ACB` :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + C_3)`.
+
+Je fais en :g:`B` (de l'autre côté de :g:`AB` que le point :g:`c`) l'angle :math:`ABX = ACB` :math:`\mathrm{op.} : (2R_1 + R_2 + C_1 + C_3)`.
+
+Je trace :g:`CX` :math:`\mathrm{op} : (2R_1 + R_2)`.
+:g:`CX` contient :math:`\omega` et :math:`XCB` est l'angle de *Brocard*.
+
+Au moyen de l'arc qu'il intercepte sur :g:`C(R)`, je trace, en le reportant
+sur :g:`B(R)`, etc., la droite :math:`B\omega` :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + C_3)`, et j'ai le point :math:`\omega` par le symbole :
+
+.. math::
+
+   \mathrm{Op.} : \left(8R_1 + 4R_2 + 10C_1 + 6C_3\right) ; \quad \text{simplicité } 28 ; \quad \text{exactitude } 18 ; \quad 4\text{ droites}, 6\text{ cercles}.

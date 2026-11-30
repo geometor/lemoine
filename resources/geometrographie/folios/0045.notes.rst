@@ -1,0 +1,6 @@
+Folio 0045 (p. 29) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``29`` (outer right).
+- **Continuity**: Opens unit ``18_inversion_polarity_harmonic_xxxviii_xlvi`` at **XXXVIII.** and ends cleanly after **XXXIX(a)** before **XXXIX(b)** on fol. ``0046`` (p. 30).
+- **Scan printer error preserved**: Under **XXXVIII(1°)**, the 1893 scan prints ``qui se coupent en O et en A.`` (missing prime on ``A'``, although the following line reads ``A' est le point cherché.``); preserved verbatim.

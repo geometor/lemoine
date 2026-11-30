@@ -1,0 +1,8 @@
+Folio 0044 (p. 28) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``28`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Completes **XXXVI(c)** from fol. ``0043`` (p. 27) and presents **XXXVII** in full, ending cleanly at the bottom of p. 28 before **XXXVIII** on fol. ``0045`` (p. 29).
+- **Plate**: ``0044.g1`` (``FIG. 8.``), showing golden-section construction with points ``A, B, C, C', D, E, M, P`` (1 line, 6 circles). Paired with calibrated ``0044.g1.svg``. Note: modern comparative figure ``/_static/figures/fig_golden_section_lemoine.svg`` in ``fr.rst`` is excluded from this primary folio witness.
+- **Scan printer error preserved**: The summary of **XXXVI(c)** prints ``En tout : op. : (2R_1 + R_2 + 6C_1 + 6C_3)`` (an inverted-9 typo for ``9C_1``, as ``4 + 1 + 2 + 2 = 9`` and ``2 + 1 + 9 + 6 = 18``, ``2 + 9 = 11``).
+- **Scan details**: ``REMARQUE.`` is printed in small caps.

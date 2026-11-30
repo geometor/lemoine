@@ -1,0 +1,9 @@
+Folio 0027 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        11``.
+* **Scan observations**:
+  * In ``2° b)``, ``Je trace C'C ... op. : (2R₁ + R₂).`` shows a tiny stray ink speck before ``R₂``.
+  * In the penultimate operation formula ``Op. : (2R₁ + R₂ + 2C₁ + 2C₃)``, the ``2`` before ``C₃`` sits slightly dropped below the baseline in the 1893 typesetting.
+  * Modern editorial diagram ``fig_perpendicular_external.svg`` omitted per folio-layer purity.
+* **Continuity**: Continues Problem XX from folio ``0026`` (p. 10); the final paragraph (``On mène A(AC), B(BC) l'intersection de ces deux cercles est la perpendiculaire cherchée.``) finishes with a period, and its summary symbol follows at the top of folio ``0028`` (p. 12).

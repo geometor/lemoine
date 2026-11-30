@@ -1,0 +1,51 @@
+:folio: 0024
+:page: 8
+:book: La Géométrographie (1893)
+:section: part_02_fundamental_constructions
+:unit: geometrographie/part_02_fundamental_constructions/05_angles_and_triangles
+:title: Page 8 (fol. 0024)
+:language: fr
+:kind: body
+:status: ok
+
+**XIII.** — *Construire un triangle connaissant un côté* :math:`a` *et les deux angles* :math:`xoy, x'o'y'` *adjacents au côté* :math:`a`.
+
+Je trace une droite :g:`BC` et sur cette droite, à partir d'un point quelconque :g:`B`, je prends :math:`BC = a` :math:`\mathrm{op.} : (R_2 + 2C_1 + C_2 + C_3)`.
+
+Je trace :math:`o(\mathrm{BC})` :math:`o'(\mathrm{BC})` :g:`C(BC)` :math:`\mathrm{op.} : (3C_1 + 3C_3)`.
+
+Sur :math:`o(\mathrm{BC})` je prends la corde :math:`xy` interceptée par l'angle :math:`xoy` et je la transporte à partir de :g:`C` en :g:`C'` sur :g:`B(BC)` qui a été tracée pour avoir :g:`C` ; je prends de même sur :math:`o'(\mathrm{BC})` la corde :math:`x'y'` et je la porte à partir de :g:`B` en :g:`B'` sur :g:`C(BC)` :math:`\mathrm{op.} : (6C_1 + 2C_3)`.
+
+Je joins :g:`CB'`, :g:`BC'` :math:`\mathrm{op.} : (4R_1 + 2R_2)`, qui se coupent en :g:`A`.
+
+:g:`ABC` est le triangle cherché.
+
+En tout : :math:`\mathrm{op.} : (4R_1 + 3R_2 + 11C_1 + C_2 + 6C_3)` ; simplicité 25 ; exactitude 16 ; 3 droites, 6 cercles.
+
+Il est clair que si l'on fait la construction soit sur le côté donné, soit en prenant l'un des angles donnés comme angle du triangle cherché, le symbole de la construction sera plus simple.
+
+Dans le premier cas, on n'aura pas besoin de prendre la longueur :math:`a`, ni de tracer une droite, ni de reporter :math:`a` sur cette droite, et les cercles tracés de :math:`o, o'`, :g:`C` comme centres, le seront avec un rayon quelconque :math:`R`, mais il faudra tracer en plus :g:`B(R)` ; le symbole sera donc :
+
+.. math::
+
+   \mathrm{Op.} : (4R_1 + 2R_2 + 10C_1 + 6C_3),
+
+et, dans le second cas :
+
+.. math::
+
+   \mathrm{Op.} : (2R_1 + R_2 + 8C_1 + 4C_3).
+
+**XIV.** — *Construire un triangle* :g:`ABC`, *connaissant le côté* :math:`\mathrm{AB} = c`, *le côté* :math:`\mathrm{AC} = b` *et l'angle* :math:`\mathrm{BAC} = xoy`.
+
+Je trace une droite quelconque :math:`\mathrm{op.} : (R_2)`.
+
+A partir d'un point :g:`A` quelconque sur cette droite, je prends :math:`\mathrm{AC} = b` :math:`\mathrm{op.} : (2C_1 + C_2 + C_3)`.
+
+----
+
+.. rubric:: Suite de la note (\*\*\*) de la page 7
+
+simplifiant s'il y a lieu, et aussi parce que, étant loin de me douter alors que, à peu près *toutes* les constructions fondamentales données depuis *Euclide* dans les Géométries élémentaires étaient trop compliquées ; quelquefois un peu, quelquefois de moitié ; cette répétition apparente me permet de donner des constructions plus simples qui doivent devenir logiquement les constructions classiques. Il est étonnant que des questions didactiques aussi simples, placées au commencement de la Géométrie, soient insuffisamment étudiées après tant de générations ; aussi lorsque le hasard me conduisit à faire cette remarque, je fus très surpris, mais je me l'expliquai, parce que les géomètres, n'ayant pas de critérium à ce sujet, ne se sont occupés que de la simplicité de l'expression, de la liaison évidente d'un théorème avec une construction qu'ils indiquaient sans qu'ils aient systématiquement porté leur attention sur la partie pratique de l'exécution, et sur les conditions raisonnées de sa simplicité.
+
+Par exemple, dans un énoncé : *joindre les pôles de deux droites*, est aussi rapide à dire et forme une phrase aussi simple que : *joindre un point donné au sommet d'un angle*, et, le compas à la main, c'est fort différent, puisqu'il faut d'abord construire les pôles, etc.

@@ -1,0 +1,72 @@
+:folio: 0059
+:page: 43
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii
+:title: Page 43 (fol. 0059) — Problème L (a, b) et Problème LI (point de Lemoine K)
+:language: fr
+:kind: body
+:status: ok
+
+*a)* On utilise la propriété suivante :
+Si :g:`A'` et :g:`B'` sont les milieux de :g:`BC` et de :g:`CA`, :g:`AA'` et :g:`BB'` se coupent au centre de gravité.
+
+.. math::
+
+   \mathrm{Op.} : \left(8R_1 + 4R_2 + 3C_1 + 3C_3\right) ; \quad \text{simplicité } 18 ; \quad \text{exactitude } 11 ; \quad 4\text{ droites}, 3\text{ cercles}.
+
+*b)* On utilise la propriété suivante :
+
+Si l'on construit un parallélogramme :g:`CABA''`, :g:`AA'` passe par le centre de gravité.
+
+Je décris les cercles :g:`B(CA)` et :g:`A(CB)` qui se coupent en :g:`C'` :math:`\mathrm{op.} : (6C_1 + 2C_3)`.
+
+Je trace :g:`C'B` qui coupe :g:`B(CA)` en :g:`A'` :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Je trace :g:`CC'`, :g:`AA'`
+qui se coupent au point cherché :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+.. math::
+
+   \mathrm{Op.} : \left(6R_1 + 3R_2 + 6C_1 + 2C_3\right) ; \quad \text{simplicité } 17 ; \quad \text{exactitude } 12 ; \quad 3\text{ droites}, 2\text{ cercles}.
+
+C'est la construction la plus simple que nous connaissions pour avoir
+le centre de gravité.
+
+**LI.** — *Placer le point de* :term:`LEMOINE <point-de-lemoine>` :g:`K` *d'un triangle* :g:`ABC`.
+
+Ses coordonnées normales étant immédiatement données par les
+côtés du triangle, il serait placé par la construction XLIX ; mais il se construit d'un très grand nombre de façons
+plus simples, nous en avons étudié six (qui pourraient, du reste, être mieux conduites que nous ne l'avons fait alors).
+(Voir *J. E.*, 1889, p. 34.)
+
+Je donne ici seulement la plus simple :
+
+Sur :g:`AC` je prends :math:`AC' = AB` :math:`\mathrm{op.} : (2C_1 + C_3)` ;
+puis laissant la pointe en :g:`A`, je prends sur :g:`AB`, :math:`AB' = AC`, :math:`\mathrm{op.} : (C_1 + C_3)`.
+
+Je décris la circonférence :g:`C'(AC)` dont le rayon est entre
+les branches du compas :math:`\mathrm{op.} : (C_1 + C_3)`.
+
+Je reprends la longueur :g:`AB` et je décris :g:`B'(AB)` :math:`\mathrm{op.} : (3C_1 + C_3)`. :g:`C'(AC)` et :g:`B'(AB)` se coupent en :g:`A'`.
+
+Je trace la symédiane :g:`AA'` qui contient le point :g:`K` :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Je trace l'autre symédiane :g:`BB'` en faisant une économie de :math:`C_1`
+:math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 3C_3)`.
+
+En tout : :math:`\mathrm{op.} : (4R_1 + 2R_2 + 13C_1 + 8C_3)` ; simplicité 27 ; exactitude 17 ; 2 droites, 8 cercles.
+
+Si j'avais deux compas, je pourrais économiser
+:math:`\mathrm{op.} : (4C_1 + C_3)` et j'aurais pour symbole :
+
+.. math::
+
+   \mathrm{Op.} : \left(4R_1 + 2R_2 + 9C_1 + 7R_3\right) ; \quad \text{simplicité } 22 ; \quad \text{exactitude } 13 ; \quad 2\text{ droites}, 7\text{ cercles}.
+
+On voit par ce qui précède que : *l'on peut tracer une symédiane*
+*par le symbole :*
+
+.. math::
+
+   \mathrm{Op.} : \left(2R_1 + R_2 + 7C_1 + 4C_3\right) ; \quad \text{simplicité } 14 ; \quad \text{exactitude } 9 ; \quad 1\text{ droite}, 4\text{ cercles}.

@@ -1,0 +1,17 @@
+{
+  "folio": "0050",
+  "page": "34",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0050.g1.png",
+      "svg_file": "0050.g1.svg",
+      "type": "diagram",
+      "size": [
+        718,
+        588
+      ],
+      "caption": "FIG. 9 — Fac-similé d'archives (Paris 1893, fol. 0050, p. 34) : sommets C, D du carré d'Eugène Catalan."
+    }
+  ]
+}

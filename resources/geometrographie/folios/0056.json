@@ -1,0 +1,17 @@
+{
+  "folio": "0056",
+  "page": "40",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0056.g1.png",
+      "svg_file": "0056.g1.svg",
+      "type": "diagram",
+      "size": [
+        928,
+        823
+      ],
+      "caption": "FIG. 11 — Fac-similé d'archives (Paris 1893, fol. 0056, p. 40) : triangle homothétique A₂B₂C₂ et centre M."
+    }
+  ]
+}

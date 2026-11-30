@@ -1,0 +1,8 @@
+Folio 0064 — Page 48 (1893)
+==============================
+
+- **Running header**: ``48        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Printer's slips & wording preserved**:
+  - Line 1 preserves ``avoir le diamètre rayon 2R`` verbatim as printed in 1893.
+  - In Problem LX, preserves ``op. : (4C_1 + 2C_2)`` verbatim as printed in 1893 (a printer's slip for ``2C_3``, as shown by the total ``7C_3 = 2C_3 + 3C_3 + 2C_3`` on the following line).
+- **Continuity**: Continues the broken sentence from folio ``0063`` (``avoir le diamètre rayon 2R...``); ends cleanly with the continuous transformation formula before Problem LXI on folio ``0065``.

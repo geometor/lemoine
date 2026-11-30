@@ -1,0 +1,14 @@
+Folio 0026 — Notes
+===================
+
+* **Printed page & running head**: ``10        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Multi-unit splits (3 units on page)**:
+  1. Top: ``06_parallels_xvii`` (Remarque and XVII 3°).
+  2. ``.. unit-break:: geometrographie/part_02_fundamental_constructions/07_bisector_reflection_xviii`` before Problem XVIII (Problems XVIII and XVIII bis).
+  3. ``.. unit-break:: geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx`` before Problem XIX (Problems XIX and XX 1° *a*).
+* **Discrepancies fixed & printer error emended against scan**:
+  * Problem XVIII enunciation reads ``Tracer une perpendiculaire en son milieu...`` (``07_bisector_reflection_xviii/fr.rst`` had ``la perpendiculaire``).
+  * Problem XVIII symbol prints ``2C₂`` for ``2C₃`` in the 1893 scan (emended to ``2C₃`` matching ``simplicité 7 ; exactitude 4 ; 1 droite, 2 cercles``).
+  * Problem XVIII\ :sup:`bis` prints superscript ``bis`` and omits the comma between ``B(BA)`` and ``C(CA)`` (preserved).
+  * Modern editorial diagrams (``fig_parallel_comparison.svg``, ``fig_perpendicular_bisector.svg``) omitted per folio-layer purity.
+* **Continuity**: Continues Problem XVII from folio ``0025`` (p. 9); Problem XX continues onto folio ``0027`` (p. 11, *Autre méthode.*).

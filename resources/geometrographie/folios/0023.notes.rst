@@ -1,0 +1,10 @@
+Folio 0023 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        7``.
+* **Printed footnotes**: Three footnotes at the foot of p. 7:
+  * ``[#f_0023_1]`` (printed ``(*)``) anchored at the end of Problem XI's enunciation (period after ``(*)``).
+  * ``[#f_0023_2]`` (printed ``(**)``) anchored at the end of Problem XI's total symbol line (period after ``(**)``); note small caps ``ROUCHÉ`` and ``DE COMBEROUSSE`` in the scan.
+  * ``[#f_0023_3]`` (printed ``(***)``) anchored at the end of Problem XII (period after ``(***)``); this long footnote breaks mid-phrase at the bottom of p. 7 (``en les``) and continues at the foot of folio ``0024`` (p. 8, ``simplifiant s'il y a lieu...``).
+* **Typography note**: In ``[#f_0023_3]``, ``op. : (4R₁ + 3R₂ + 10C₁ + 6C₃);`` is centered on a display line. In the main text of Problem XII, the final summary ``Op. : (2R₁ + 2R₂ + 8C₁ + 6C₃); simplicité 18 ; exactitude 10 ; 2 droites, 6 cercles (***).`` is set as a normal paragraph (placed here inline/flush rather than splitting the footnote anchor onto a separate line—note: let's double-check if inline `[#f_0023_3]_` works cleanly on the summary paragraph).
+* **Continuity**: Problem XII finishes cleanly on p. 7; footnote ``(***)`` continues onto p. 8 (``0024``).

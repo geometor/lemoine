@@ -1,0 +1,58 @@
+:folio: 0039
+:page: 23
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv
+:title: Problèmes XXXIV et XXXIV bis — Troisième proportionnelle
+:language: fr
+:kind: body
+:status: ok
+
+devenir les plus simples ; mais avant de les accepter pour établir le symbole d'une construction, il faut : pour les premières,
+examiner si les conditions restrictives qu'elles exigent sont remplies ; pour les secondes, si leur emploi simplifie effectivement la construction.
+
+**XXXIV.** — *Construire la troisième proportionnelle* :math:`X = \frac{N^2}{M}`.
+
+Si, dans les constructions du problème XXXIII,
+on suppose :math:`N = P`, on aura la construction cherchée.
+
+La construction *a)* donnera . . . :math:`\mathrm{op.} : (4R_1 + 4R_2 + 10C_1 + 4C_3)` ;
+
+» *b)* » . . :math:`\mathrm{op.} : (2R_1 + 2R_2 + 9C_1 + C_2 + 6C_3)`,
+par une modification facile, en remplaçant le cercle passant en :g:`A` et en :g:`B` par un cercle tangent
+en :g:`A` à :g:`RA`, puisque :g:`A` et :g:`B` se confondent.
+
+*c)* donnera . . . :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + C_2 + 3C_3)`.
+
+Il suffira de prendre sur le cercle tracé au commencement de la construction, corde :math:`RA =` corde :math:`RB = N`,
+:g:`A` et :g:`B` étant pris de part et d'autre de :g:`R`, de prendre corde :math:`RC = M`,
+de tracer :g:`RC` qui coupera :g:`AB` en :g:`H`, :g:`RH` est la longueur cherchée [#f_0039_1]_.
+
+*d)* Construction *non générale* puisqu'elle exige :math:`2N < M` ; on trouve . . . :math:`\mathrm{op.} : (6C_1 + C_2 + 4C_3)`.
+
+La plus simple construction *générale* que je connaisse de la troisième proportionnelle :math:`X = \frac{N^2}{M}`,
+dérivée de XXXIII, se déduit donc de *c* par le symbole :
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 5C_1 + C_2 + 3C_3)` ; simplicité 15 ; exactitude 10 ; 2 droites, 3 cercles.
+
+*Si l'on a :* :math:`N < 2M`, en voici encore une fort simple :
+
+Je trace :g:`B(M)`, :g:`B` est quelconque . . . :math:`\mathrm{op.} : (2C_1 + C_3)`.
+
+:g:`A` étant quelconque sur :g:`B(M)`, je trace :g:`A(N)` . . . :math:`\mathrm{op.} : (2C_1 + C_2 + C_3)`.
+
+Je trace :g:`BD` qui coupe :g:`A(N)` en :g:`C` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`,
+on a :math:`CD = X`.
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 4C_1 + C_2 + 2C_3)` ; simplicité 10 ; exactitude 7 ; 1 droite, 2 cercles.
+
+**XXXIV** :sup:`bis`. — *Dans un triangle* :g:`ABC`, *construire les longueurs :*
+
+:math:`\frac{b^2}{a}, \; \frac{c^2}{a}, \; \frac{c^2}{b}, \; \frac{a^2}{b}, \; \frac{a^2}{c}, \; \frac{b^2}{c}, \; \frac{bc}{a}, \; \frac{ca}{b}, \; \frac{ab}{c}`.
+
+La construction pour chacune d'elles est plus simple que les constructions générales XXXIII et XXXIV,
+parce qu'elle est exécutée dans un triangle tracé.
+
+.. [#f_0039_1] Cette construction donne le théorème suivant : *Si dans un triangle* :g:`ARC` *on mène du point* :g:`A`
+   *la perpendiculaire au rayon* :g:`OR` *du cercle circonscrit à* :g:`ARC`, *cette perpendiculaire coupera le côté* :g:`CR`
+   *en un point* :g:`H` *et l'on aura* :math:`AR^2 = RH \cdot RC`.

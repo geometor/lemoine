@@ -1,0 +1,8 @@
+Folio 0082 (p. 66) — Notes
+==========================
+
+* **Running header**: ``66`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Printed anomaly preserved**: Under ``XLIII.``, the 1893 scan prints ``relatives à deux arcs donnés.`` (for ``axes``); preserved verbatim.
+* **Typography & colophon**: Preserves italic ``*bis.*`` in ``XXXIV *bis.*``, all mathematical expressions in ``XXXIV bis``, ``LVIII``, ``LXI``, ``LXII``, ``LXIII``, and the concluding dotted/beaded printer's rule above the colophon ``IMPRIMERIE CHAIX, RUE BERGÈRE, 20, PARIS. — 3438-2-93.`` (small upright serif print in the 1893 scan; italicized here to match ``25_note_complementaire_and_resume/fr.rst``).
+* **Apparatus**: ``:person:`Steiner <steiner>```, ``:person:`Tarry <tarry>```, ``:person:`Gergonne <gergonne>```, and ``:person:`Nagel <nagel>``` preserved from ``25_note_complementaire_and_resume/fr.rst``.
+* **Continuity**: Completes the *Résumé analytique* from fol. ``0081`` (p. 65) and concludes the printed treatise (followed by blank rear flyleaves ``0083``–``0089`` and rear cover ``0090``).

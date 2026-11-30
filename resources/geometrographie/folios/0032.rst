@@ -1,0 +1,54 @@
+:folio: 0032
+:page: 16
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/11_incircle_xxvii
+:title: Page 16 (fol. 0032)
+:language: fr
+:kind: body
+:status: ok
+
+Si l'on veut tracer les quatre cercles tangents, il vaut mieux commencer par les trois cercles ex-inscrits et finir par le cercle inscrit en joignant :math:`\mathrm{AO}_a`, :math:`\mathrm{BO}_b`, etc.
+
+On a :
+
+:math:`\mathrm{Op.} : (18R_1 + 9R_2 + 26C_1 + 13C_3)` ; simplicité 66 ; exactitude 44 ; 9 droites, 13 cercles.
+
+.. unit-break:: geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii
+
+**XXVIII.** — *Construire sur une droite donnée* :g:`AB` *un segment capable d'un angle donné* :g:`EGD`.
+
+La méthode classique, *conduite sans lignes inutiles*, donne :
+
+:math:`\mathrm{Op.} : (6R_1 + 3R_2 + 10C_1 + 7C_3)` ; simplicité 26 ; exactitude 16 ; 3 droites, 7 cercles.
+
+Voici une construction plus simple (*fig. 2*) :
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0032.g1.png
+      :alt: Gravure originale FIG. 2 (1893, fol. 0032) du Problème XXVIII : segment capable d'un angle donné
+      :caption: FIG. 2 — Fac-similé d'archives (Paris 1893, fol. 0032, p. 16) : segment capable sur la corde AB.
+
+   .. picture:: 0032.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 2 (Problème XXVIII, segment capable de l'angle DCE)
+      :caption: FIG. 2 — Vectorisation calibrée : report de la corde double sur A(AB) fixant directement le centre O = BD ∩ PQ.
+
+Je trace :g:`A(AB)`, :g:`B(AB)` qui se coupent en :g:`P` et en :g:`Q` . . . :math:`\mathrm{op.} : (3C_1 + 2C_3)`.
+
+Je trace :g:`C(AB)` qui coupe :g:`CD` en :g:`D`, :g:`CE` en :g:`E` ; je prends :g:`F` sur :g:`C(AB)` tel que arc :math:`\mathrm{EF} = \text{arc }\mathrm{ED}` . . . :math:`\mathrm{op.} : (3C_1 + 2C_3)`.
+
+Je prends :g:`D` sur :g:`A(AB)` tel que arc :math:`\mathrm{BPD} = \text{arc }\mathrm{DEF}` ; je trace :g:`BD`, :g:`PQ` se coupant en :g:`O` ; je trace :g:`O(OA)` . . . :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 2C_3)`, et l'on a le segment cherché :
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + 6C_3)` ; simplicité 23 ; exactitude 15 ; 2 droites, 6 cercles.
+
+.. unit-break:: geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix
+
+**XXIX.** — *Construire les tangentes communes à deux circonférences données* :g:`O` *et* :g:`O'`.
+
+PREMIÈRE MÉTHODE
+----------------
+
+*Premier cas.* — *Les deux circonférences sont extérieures* [#f_0032_1]_, il y a quatre tangentes communes ; soit :g:`O` la plus grande des deux circonférences.
+
+.. [#f_0032_1] Pour éviter les erreurs et faciliter la formation du symbole d'une opération, j'écris ordinairement, de la façon dont je le fais dans cette première méthode, les symboles des opérations composantes.

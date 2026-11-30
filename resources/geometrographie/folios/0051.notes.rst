@@ -1,0 +1,6 @@
+Folio 0051 — Page 35 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        35``.
+- **Verification against scan**: All operation symbols in Problem XLVIII (*a*)—Chasles's *Aperçu historique* note 25 construction—verified against the 1893 scan (intermediate ``op.`` vs. total ``Op.``). Leader dots before operation symbols are omitted in accordance with codex formatting.
+- **Continuity**: Continues the broken sentence from folio ``0050`` (``position ; ...``); ends cleanly with a complete paragraph (``... pour celui qui trace l'épure.``) before folio ``0052``.

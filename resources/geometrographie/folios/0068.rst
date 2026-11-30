@@ -1,0 +1,37 @@
+:folio: 0068
+:page: 52
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 52 (fol. 0068)
+:language: fr
+:kind: body
+:status: ok
+
+*b)* Je m'appuierai, pour effectuer la seconde construction, sur le moyen de construire le point :math:`V_1 : x' x_1 (y' z_1 - z' y_1)`, etc., connaissant les points :math:`M' : x', y', z'` et :math:`M_1 : x_1, y_1, z_1`, moyen que j'ai donné au Congrès de Marseille, *A. F.*, 1891, p. 155, n° 13 [#f_0068_1]_.
+
+On voit que, si :g:`M'` et :math:`M_1` sont les points de *Brocard*, :math:`V_1` est le point :math:`W : \frac{a^4 - b^2 c^2}{a}`, etc., dont nous nous occupons.
+
+Je place les points de *Brocard* :g:`M'` et :math:`M_1` par la construction LIV :math:`\mathrm{op.} : (12R_1 + 6R_2 + 12C_1 + 8C_3)`.
+
+Comme, dans cette construction, je n'ai tracé que deux des droites :g:`AM'`, :g:`BM'`, :g:`CM'` et deux des droites :math:`AM_1, BM_1, CM_1`, je trace les deux autres, qui me sont nécessaires ici :math:`\mathrm{op.} : (4R_1 + 2R_1)`.
+
+Je place le point appelé :math:`\alpha` (*loco citato*) :math:`\mathrm{op.} : (4R_1 + 2R_2)`, et je trace la droite :math:`A\alpha`, qui contient :g:`W` et la droite :math:`B\beta`, qui contient aussi :g:`W` :math:`\mathrm{op.} : (8R_1 + 4R_2)`.
+
+:g:`W` se trouve alors placé au moyen du symbole :
+
+.. math::
+
+   \mathrm{Op.} : \left(28R_1 + 14R_2 + 12C_1 + 8C_3\right) ; \quad \text{simplicité } 62 ; \quad \text{exactitude } 40 ; \quad 14\text{ droites}, 8\text{ cercles}.
+
+Et rien ne dit, naturellement, qu'en s'appuyant sur d'autres propriétés du point :g:`W`, on ne trouverait pas mieux.
+
+.. unit-break:: geometrographie/part_04_triangle_and_reflections/24_observations_diverses
+
+J'ai traité cette question surtout pour donner un exemple de la façon de discuter les problèmes de construction ; j'ajouterai que les constructions tirées des théorèmes de la géométrie du triangle (comme la construction *b* de ce point :math:`W`) sont, pour ainsi dire, toujours beaucoup plus simples que celles qui sont déduites simplement de la valeur des coordonnées du point à construire, quelque soin que l'on mette d'ailleurs, comme je l'ai fait ici, à économiser les constructions en profitant de toutes les simplifications que la nature des données suggère.
+
+Toutes ces remarques *très simples* qui se font vite et facilement dès que l'on a un peu l'habitude de construire avec nos principes sont, comme l'on voit, fort longues et assez fastidieuses à détailler, à cause même de leur degré d'évidence ; en suivant ce mémoire, un crayon à la main, on verra qu'il se lit sans aucun effort et que presque partout la pensée du lecteur suivra immédiatement ou même devancera notre exposition, car les connaissances nécessitées par la théorie proprement dite de *l'art des constructions* se bornent aux trois premiers livres de la Géométrie de *Legendre*.
+
+J'ai répété quelquefois diverses observations ; je ne l'ai pas fait sans intention, car le sujet traité étant nouveau, j'ai cru bon d'insister ainsi
+
+.. [#f_0068_1] A l'endroit cité, il y a quelques mots sautés à l'impression : page 155, ligne 4, en remontant, il faut, après *points de Brocard*, ajouter : :math:`V_1` est le point :math:`\frac{a^4 - b^2 c^2}{a}`, etc.

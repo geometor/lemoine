@@ -1,0 +1,62 @@
+:folio: 0058
+:page: 42
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix
+:title: Page 42 (fol. 0058) — Fin du Problème XLIX (b) et Problème L (centre de gravité)
+:language: fr
+:kind: body
+:status: ok
+
+à :g:`CB` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 5C_3)`.
+
+Je prends :math:`m` que je porte dans le sens convenable en :math:`C\mu` sur la perpendiculaire à :g:`CA` ; ce transport n'a pas besoin
+d'être fait pour :math:`l` qui se trouve placé sur le cercle :g:`C(l)` :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Par les extrémités ainsi obtenues de :math:`l`
+et de :math:`m`, je mène des perpendiculaires aux droites qui joignent ces extrémités à :g:`C` (XX 2° *b*) :math:`\mathrm{op.} : (8R_1 + 4R_2 + 2C_1 + 2C_3)`.
+
+Elle se coupent au point cherché.
+
+.. math::
+
+   \mathrm{Op.} : \left(12R_1 + 6R_2 + 12C_1 + 8C_3\right) ; \quad \text{simplicité } 38 ; \quad \text{exactitude } 24 ; \quad 6\text{ droites}, 8\text{ cercles}.
+
+2° Je trace un cercle passant par :g:`C`
+au moyen duquel je trace les deux perpendiculaires à :g:`CB` et à :g:`CA` menées en :g:`C` (XX 2° *b*, en économisant :math:`C_1 + C_3`
+puisqu'un seul cercle suffit) :math:`\mathrm{op.} \left(8R_1 + 4R_2 + C_1 + C_3\right)`.
+
+Sur ces perpendiculaires, je place dans le sens convenable les coordonnées :math:`l` et :math:`m` :math:`\mathrm{op.} : (6C_1 + 2C_3)`,
+et, comme dans la construction précédente, je trace par les extrémités ainsi obtenues des perpendiculaires aux droites qui joignent ces extrémités
+à :g:`C` :math:`\mathrm{op.} : (8R_1 + 4R_2 + 2C_1 + 2C_3)`.
+
+.. math::
+
+   \mathrm{Op.} : \left(16R_1 + 8R_2 + 9C_1 + 5C_3\right) ; \quad \text{simplicité } 38 ; \quad \text{exactitude } 25 ; \quad 8\text{ droites}, 5\text{ cercles}.
+
+Chaque point remarquable peut évidemment se construire
+quand on a l'expression de ses coordonnées normales, mais cette construction est *toujours* beaucoup plus compliquée que d'autres qui se déduisent
+des propriétés du point. Nous allons en donner quelques exemples.
+
+.. unit-break:: geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii
+
+**L.** — *Placer le centre de gravité d'un triangle* :g:`ABC`.
+
+Les coordonnées du centre de gravité étant :math:`\frac{1}{a}, \frac{1}{b}, \frac{1}{c}`,
+pour trouver, sans avoir égard aux propriétés de ce point, des *longueurs* proportionnelles à ces quantités, le plus simple
+serait, je crois, de les multiplier par :math:`a^2`, ce qui donnerait :
+
+.. math::
+
+   a, \frac{a^2}{b}, \frac{a^2}{c},
+
+de construire :
+
+.. math::
+
+   b' = \frac{a^2}{b}, \qquad c' = \frac{a^2}{c},
+
+ce qui donnerait (construction XXXIV) une simplicité 30 et de construire le point correspondant par la construction XLIX. En tout
+une simplicité 84.
+
+Voici d'autres moyens, seuls pratiques, déduits des propriétés du triangle :

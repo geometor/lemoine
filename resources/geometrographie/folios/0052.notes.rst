@@ -1,0 +1,7 @@
+Folio 0052 — Page 36 (1893)
+==============================
+
+- **Running header**: ``36        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Unit break**: Split across two units in ``structure_map.json``. ``.. unit-break:: geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division`` is inserted right after the conclusion of Problem XLVIII (*b*) (``... de plus simples encore.``) and before ``Nous avons dit plus haut...``.
+- **Verification against scan**: Preserves lowercase ``op.`` on ``En tout : op. : (12R_1 + 6R_2 + 16C_1 + 9C_3)`` and small-caps ``COROLLAIRE :`` inline with its paragraph, matching the 1893 scan.
+- **Continuity**: Ends cleanly with the complete paragraph of the Corollary (``... raisonné de la construction.``) before Principle 2° on folio ``0053``.

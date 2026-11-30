@@ -7,6 +7,7 @@ Scholarly Digital Scriptorium Book Codex (`:layout: book`) and Dual Minimal-Inst
 - `src/geometor/lemoine/`:
   - `concordance.py`: `OpCount` operation-vector algebra (`S = l1+l2+m1+m2+m3`, `E = l1+m1+m2`, `lines = l2`, `circles = m3`), `ConcordanceEntry`, `LemoineApparatus`, and SHA-256 `sources_manifest.json` verification.
   - `compile_codex.py`: Deterministic compiler generating `docsrc/geometrographie/{concordance,bibliography,persons,glossary}.rst`, mirroring JSON apparatus to `resources/`, and verifying 4-track synchronization, `.euclid-graphic` SVG layers, and zero embedded Python in treatise RST.
+  - `assemble.py`: Auditable folio-to-codex assembler powered by `photon_platform.publish.folio_assemble`, compiling all **70** visually verified 1893 content folios (`resources/geometrographie/folios/`) into the 25 `fr.rst` leaves, syncing all 11 paired archival plates, and injecting GitHub PR provenance tables into `notes.rst`.
   - `sphinx_ext.py`: Runtime registration of the `fr` (`"French (1902)"`) Book Codex track in `photon_platform.publish.book` and offline-safe local intersphinx binding across sister `geometor/*` repositories.
   - `cli.py`: `geometor-lemoine` CLI (`summary`, `compile-apparatus`, `verify`).
 - `scripts/build_figures.py`: Exact SymPy generator emitting all 9 standalone theme-adaptive `.euclid-graphic` SVG plates into `docsrc/_static/figures/`.

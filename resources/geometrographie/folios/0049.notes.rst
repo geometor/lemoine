@@ -1,0 +1,10 @@
+Folio 0049 (p. 33) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``33`` (outer right).
+- **Gathering signature**: ``5`` at bottom right.
+- **Continuity**: Completes **XLIV** from fol. ``0048`` (p. 32), presents **XLV** and **XLVI** plus the closing general remark on fundamental symbols, ending cleanly at the end of unit ``18_inversion_polarity_harmonic_xxxviii_xlvi`` before **XLVII** on fol. ``0050`` (p. 34).
+- **Scan printer errors noted**:
+  - In **XLIV**, line 1 prints ``2 ceroles.`` (broken/foul-case ``o`` for ``c``); normalized to ``2 cercles.``.
+  - In **XLV(b)**, the total prints ``4 cercles`` despite ``2C_3`` (``24 + 12 + 4 + 2 = 42``); preserved verbatim.
+  - In **XLVI**, step 3 prints ``qui coupe AB en C`` (omitting the prime on ``C'``); preserved verbatim.

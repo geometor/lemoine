@@ -1,0 +1,9 @@
+Folio 0031 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        15``.
+* **Plate (``0031.g1``)**: Original woodcut/zincograph ``FIG. 1`` in the right-hand wrap of Problem XXVII, depicting triangle ``ABC``, extended ray ``BAD`` with points ``D, E``, incircle touchpoints ``P, Q, R``, auxiliary points ``Q', R'`` on ``A(DE)``, and perpendicular bisectors intersecting at ``O``. Paired in ``.. container:: lemoine-plate-pair`` with calibrated vector ``0031.g1.svg``.
+* **Printer errors / scan observations**:
+  * In the classical four-circle summary, the 1893 scan prints ``18 droites`` alongside ``9R₂`` (preserved as printed; ``l₂ = 9``).
+  * In the final sentence, the 1893 scan prints ``du tracé du cercle ex-inscrit.`` by dittography from the preceding clause (emended to ``du tracé du cercle inscrit.`` matching ``11_incircle_xxvii/fr.rst``).
+* **Continuity**: Problem XXVII continues onto folio ``0032`` (p. 16, ``Si l'on veut tracer les quatre cercles tangents...``).

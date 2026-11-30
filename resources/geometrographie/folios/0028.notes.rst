@@ -1,0 +1,8 @@
+Folio 0028 — Notes
+===================
+
+* **Printed page & running head**: ``12        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Multi-unit split**: ``.. unit-break:: geometrographie/part_02_fundamental_constructions/09_circumcircle_angle_bisectors_xxi_xxiv`` placed immediately before Problem XXI, separating Problem XX Remarks I–II from Problems XXI–XXII.
+* **Scan observations**:
+  * In Problem XXII, ``1 droite`` shows a slightly damaged/smudged ``1`` (resembling ``4`` at low resolution, verified as ``1`` from ``R₂`` coefficient ``1`` and ``simplicité 9``).
+* **Continuity**: Continues Problem XX from folio ``0027`` (p. 11); Problem XXII continues onto folio ``0029`` (p. 13, ``Je trace AB...``).

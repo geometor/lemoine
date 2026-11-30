@@ -1,0 +1,6 @@
+Folio 0073 (p. 57) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``57`` (outer right).
+* **Apparatus**: ``:person:`Mannheim <mannheim>```, ``:person:`Gergonne <gergonne>```, and ``:term:`axe radical <linie-der-gleichen-potenzen>``` preserved from ``24_observations_diverses/fr.rst``.
+* **Continuity**: Completes the italicized sentence from fol. ``0072`` (p. 56, ``*s'en préoccupe toujours.*``) and ends after item ``2°`` of the radical-axis steps, continuing onto fol. ``0074`` (p. 58, ``3° Prendre les deux milieux...``).

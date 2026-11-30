@@ -1,0 +1,6 @@
+Folio 0014 — Notes
+===================
+
+* **Printed page**: ``[iv]`` (unnumbered verso of the second half-title ``0013``).
+* **Typography & punctuation**: Centered between two thin horizontal rules; first line in italic (*Association française pour l'avancement des Sciences.*, capital ``S`` in ``Sciences``), second line in roman with a semicolon (``Congrès de Pau ; 1892.``).
+* **Scan condition**: Minor dark flecks in the lower-left margin and thin scan line along the outer right edge.

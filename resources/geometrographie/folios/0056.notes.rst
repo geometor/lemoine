@@ -1,0 +1,7 @@
+Folio 0056 — Page 40 (1893)
+==============================
+
+- **Running header**: ``40        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Plate**: ``0056.g1`` (FIG. 11) placed between the opening prose and Problem XLIX; both ``0056.g1.png`` and ``0056.g1.svg`` are paired via ``.. container:: lemoine-plate-pair``.
+- **Footnote**: Printed footnote ``(*)`` at the foot of p. 40 (distinguishing normal coordinates from barycentric coordinates) is encoded as ``.. [#f_0056_1]`` and linked inline via ``[#f_0056_1]_``.
+- **Continuity**: Begins unit ``21_normal_coordinates_xlix``; ends mid-sentence (``une à chaque côté, en``), continuing directly onto folio ``0057`` (p. 41, ``décrivant des sommets...``).

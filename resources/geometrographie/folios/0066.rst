@@ -1,0 +1,52 @@
+:folio: 0066
+:page: 50
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 50 (fol. 0066) — Fin du Problème LXII et Problème LXIII (a, point W)
+:language: fr
+:kind: body
+:status: ok
+
+prends sur les arcs qu'ils comprennent entre les côtés des angles :g:`C` et :g:`A`
+les symétriques :g:`C''` et :g:`A''` de :g:`C'` et de :g:`A'`, par rapport aux bissectrices des angles :g:`C` et :g:`A`, :g:`C''` et :g:`A''`
+sont sur les symédianes partant de :g:`C` et de :g:`A`.
+
+Ces symédianes coupent :g:`AB` et :g:`CB` en :math:`C_1` et :math:`A_1` :math:`\mathrm{op.} : (4R_1 + 2R_2 + 10C_1 + 4C_3)`.
+
+Je trace :g:`C' C_1`, :g:`A' A_1` :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+Ces droites se coupent au point :math:`\Phi`, obtenu ainsi par le symbole :
+
+.. math::
+
+   \mathrm{Op.} : \left(10R_1 + 5R_2 + 15C_1 + 7C_3\right) ; \quad \text{simplicité } 37 ; \quad \text{exactitude } 25 ; \quad 5\text{ droites}, 7\text{ cercles}.
+
+**LXIII.** — *Placer le point* :g:`W` : :math:`\frac{a^4 - b^2 c^2}{a}`, *etc.*
+
+Ce point s'est aussi très souvent présenté à nous. (*N. A.*, 1885, § 1,
+n° 4, p. 204 ; *A. F.*, Congrès de Limoges, 1890, p. 124 ; Congrès de Marseille, 1891, p. 155, n° 13 ;
+voir, à propos de ce dernier *refert*, le renvoi indiqué à la construction *b* donnée plus loin, du problème qui nous occupe.)
+
+Je vais d'abord placer ce point en me servant des valeurs de ses coordonnées, je donnerai ensuite une autre méthode
+plus simple.
+
+*a)* Pour réduire les coordonnées données de :g:`W` à des lignes, je les diviserai toutes trois par une même
+quantité qui devra être le produit de deux lignes. Je choisis le produit :math:`bc` de deux côtés du triangle, ce
+qui me paraît permettre les plus grandes réductions possibles dans la construction ; ces coordonnées peuvent alors s'écrire : :math:`\left(\frac{a^2}{c} \cdot \frac{a}{c} - \frac{bc}{a}\right)`, :math:`\left(\frac{b^2}{c} - \frac{a^2}{b} \cdot \frac{c}{b}\right)`, :math:`\left(\frac{c^2}{b} - \frac{a^2}{c} \cdot \frac{b}{c}\right)`.
+
+Il faut donc construire d'abord les lignes :math:`\frac{a^2}{b}`, :math:`\frac{c^2}{b}`, :math:`\frac{b^2}{c}`, :math:`\frac{a^2}{c}`, :math:`\frac{bc}{a}` que, pour abréger, j'appelle respectivement :math:`l_1, l_2, l_3, l_4, l_5`.
+
+On pourrait faire pour cela
+cinq fois la construction :math:`\mathrm{XXXIV}^{\textit{bis}}`, mais il y a des économies possibles.
+
+1° Je n'ai, pour les cinq constructions,
+à tracer que trois cercles ayant pour centres :g:`A, B, C`, en les prenant d'un même rayon ; cela économisera : :math:`\mathrm{op.} : (7C_1 + 7C_3)`.
+
+| 2° Pour avoir :math:`\frac{a^2}{b}`, :math:`\frac{c^2}{b}`, j'ai à faire les angles :g:`A` et :g:`C` en :g:`B` ;
+|    »          :math:`\frac{b^2}{c}`, :math:`\frac{a^2}{c}`,   »     »       :g:`A` et :g:`B` en :g:`C` ;
+|    »          :math:`\frac{bc}{a}`,       »     »       l'angle :g:`C` ou l'angle :g:`B` en :g:`A`.
+
+(Se reporter au détail de la construction citée.)
+
+Je ne prendrai donc entre les branches du compas qu'une fois la corde,

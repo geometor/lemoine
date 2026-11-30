@@ -1,0 +1,37 @@
+:folio: 0015
+:page: [v]
+:book: La Géométrographie (1893)
+:section: 00_frontmatter
+:unit:
+:title: Title Page — Paris, Gauthier-Villars et Fils (1893)
+:language: fr
+:kind: frontmatter
+:status: ok
+
+LA
+
+GÉOMÉTROGRAPHIE
+
+OU
+
+L'ART DES CONSTRUCTIONS GÉOMÉTRIQUES,
+
+PAR
+
+:person:`ÉMILE LEMOINE <lemoine>`,
+
+ANCIEN ÉLÈVE DE L'ÉCOLE POLYTECHNIQUE.
+
+----
+
+PARIS,
+
+GAUTHIER-VILLARS ET FILS, IMPRIMEURS-LIBRAIRES
+
+DU BUREAU DES LONGITUDES, DE L'ÉCOLE POLYTECHNIQUE,
+
+Quai des Grands-Augustins, 55.
+
+1893
+
+(Tous droits réservés.)

@@ -1,0 +1,53 @@
+:folio: 0047
+:page: 31
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi
+:title: Problèmes XL (2°), XLI et XLII (a, b, c) — Axe radical et centre radical
+:language: fr
+:kind: body
+:status: ok
+
+De :math:`O` j'abaisse sur :math:`XY` une perpendiculaire dont le pied sur :math:`XY` est :math:`F` et qui coupe :math:`O(R)` en :math:`K`
+du même côté de :math:`O` que :math:`F` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 3C_3)`.
+
+Je décris :math:`F(FO)` qui coupe :math:`O(R)` en :math:`H` ; je décris :math:`H(R)` qui coupe :math:`OF` en :math:`L` . . . :math:`\mathrm{op.} : (4C_1 + 2C_3)`.
+
+:math:`L` est le pôle cherché ; car les deux triangles isocèles semblables :math:`OFH`, :math:`OHL` ont le côté commun :math:`OH`, donc :math:`\overline{OH}^2` ou :math:`R^2 = OL \cdot OF`.
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 7C_1 + 5C_3)` ; simplicité 15 ; exactitude 9 ; 1 droite, 5 cercles.
+
+Ces deux cas constituent par leur ensemble une construction générale de simplicité 15,
+car si l'une n'est pas applicable, l'autre l'est.
+
+Il y a encore un grand nombre de constructions générales
+pour le même problème, mais je n'en connais pas d'aussi simples que les deux que je donne ici.
+
+**XLI.** — *Tracer l'axe radical de deux circonférences données* :math:`O(R)`, :math:`O'(R')`.
+
+Je trace deux circonférences : :math:`\omega(\rho)`, :math:`\omega'(\rho')` qui coupent chacune les deux circonférences données, etc.
+
+:math:`\mathrm{Op.} : (10R_1 + 5R_2 + 2C_3)` ; simplicité 17 ; exactitude 10 ; 5 droites, 2 cercles.
+
+Si les circonférences se touchent, le symbole se réduit à celui de la tangente au point de contact . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`.
+
+Si elles se coupent, à . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+**XLII.** — *Placer le centre radical de trois circonférences* :math:`R_1, R_2, R_3`.
+
+*a)* :math:`R_1, R_2, R_3` sont extérieures l'une à l'autre, ou bien l'une, :math:`R_3`, par exemple, est tangente à l'une seulement des deux premières.
+
+On trace les deux circonférences :math:`\omega(\rho)`, :math:`\omega'(\rho')` du problème précédent de façon qu'elles coupent les trois circonférences données ; on trouve :
+
+:math:`\mathrm{Op.} : (16R_1 + 8R_2 + 2C_3)`.
+
+*b)* :math:`R_1` et :math:`R_2` sont extérieures et :math:`R_3` touche :math:`R_1` et :math:`R_2`, ou elles se touchent deux à deux.
+
+Je trace :math:`\omega(\rho)` seulement ; au moyen de :math:`\omega(\rho)`, je construis un point :math:`K_1` de l'axe radical de :math:`R_1` et :math:`R_3` ;
+je joins :math:`K_1` au point de contact :math:`L_1` de :math:`R_1` et de :math:`R_3`. :math:`L_1` étant placé en traçant :math:`O_1 O_3` . . . :math:`\mathrm{op.} : (8R_1 + 4R_2 + C_3)`.
+
+De même, je construis un point :math:`K_2` de l'axe radical de :math:`R_2` et :math:`R_3` et je joins :math:`K_2` au point de contact :math:`L_2` de :math:`R_2` et de :math:`R_3` . . . :math:`\mathrm{op.} : (6R_1 + 3R_2)`.
+
+En tout : :math:`\mathrm{Op.} : (16R_1 + 8R_2 + C_3)`.
+
+*c)* :math:`R_1, R_2` se coupent, :math:`R_3` est extérieur.

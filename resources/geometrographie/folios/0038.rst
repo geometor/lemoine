@@ -1,0 +1,59 @@
+:folio: 0038
+:page: 22
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv
+:title: Problème XXXIII (fin) — Figure 5 et constructions non générales
+:language: fr
+:kind: body
+:status: ok
+
+cordes :g:`RA`, :g:`RB`, :g:`RC` égales respectivement à :g:`N`, :g:`P`, :g:`M`, :math:`\mathrm{op.} : (8C_1 + C_2 + 3C_3)`.
+
+:g:`A` et :g:`B` étant de part et d'autre de :g:`R`, je trace :g:`AB` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Je prends sur la circonférence passant par :g:`A`, :g:`B`, :g:`C`, :math:`AE = BC`, :g:`E` et :g:`C` étant du même côté de :g:`AB` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je trace :g:`RE` qui coupe :g:`AB` en :g:`H` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+:g:`RH` est :g:`X`, car les deux triangles :g:`ARH`, :g:`CRB` sont semblables, etc.
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 11C_1 + C_2 + 5C_3)` ; simplicité 23 ; exactitude 16 ; 2 droites, 5 cercles.
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0038.g1.png
+      :alt: Gravure originale FIG. 5 (1893, fol. 0038) du Problème XXXIII(c) : cordes dans un cercle arbitraire
+      :caption: FIG. 5 — Fac-similé d'archives (Paris 1893, fol. 0038, p. 22) : quatrième proportionnelle par cordes inscrites.
+
+   .. picture:: 0038.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 5 (Problème XXXIII(c))
+      :caption: FIG. 5 — Vectorisation calibrée : cordes RA, RB, RC et intersection H fixant RH = NP/M.
+
+Les constructions que nous indiquons dans tout ce travail sont *générales*, à moins que nous n'avertissions du contraire,
+c'est-à-dire qu'elles peuvent toujours s'appliquer avec n'importe quelles données, et cela est indispensable pour l'étude générale
+de la simplicité d'une question donnée, puisque ce sont des constructions fondamentales d'où l'on part pour établir
+le symbole d'une construction à effectuer. Ainsi, par les constructions *a*, *b*, *c*, quels que soient :g:`M`, :g:`N`, :g:`P`,
+la quatrième proportionnelle :math:`\frac{N \cdot P}{M}` peut se construire. Il y a quelquefois des constructions plus simples
+que celles que nous venons de donner, mais alors elles ne sont pas générales ; par exemple,
+pour tracer la quatrième proportionnelle :math:`\frac{N \cdot P}{M}`, on peut opérer ainsi *lorsque* :g:`N` *et* :g:`P` *sont plus petits que* :math:`2M`
+(voir *Journal de Vuibert*, 1881-82, p. 58).
+
+*d)* Je trace d'un point quelconque :g:`O` le cercle :g:`O(M)` ;
+d'un point quelconque :g:`R` du cercle, je trace :g:`R(N)` qui coupe :g:`O(M)` en :g:`A` . . . :math:`\mathrm{op.} : (4C_1 + C_2 + 2C_3)`.
+
+Je trace :g:`A(P)` qui coupe :g:`O(M)` en :g:`B` (:g:`R`, :g:`A`, :g:`B` étant dans le même sens) ;
+je trace :g:`B(P)` qui coupe :g:`R(N)` en :g:`A` et en :g:`A'`.
+
+:g:`AA'` est la quatrième proportionnelle cherchée . . . :math:`\mathrm{op.} : (5C_1 + 2C_3)`.
+
+:math:`\mathrm{Op.} : (8C_1 + C_2 + 4C_3)` ; simplicité 13 ; exactitude 9 ; 4 cercles.
+
+Il y en a beaucoup d'autres du même genre
+(voir, par exemple, *Journal de Vuibert*, 1881-82 p. 59). Cette dernière est aussi indiquée dans *Mathesis*, 1892, p. 158,
+mais sans que l'on y ait fait observer son défaut de généralité.
+
+Il est, du reste, fort intéressant
+de connaître les principales constructions *non générales* des problèmes fondamentaux de la construction, parce qu'on doit les appliquer
+à l'occasion, et aussi de connaître les solutions *générales* moins simples que celles que nous donnons ici,
+parce que, quand certaines lignes sont déjà tracées sur la figure, elles peuvent

@@ -1,0 +1,62 @@
+:folio: 0048
+:page: 32
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi
+:title: Problèmes XLII (c–e), XLIII et XLIV — Coordonnées cartésiennes et centres de similitude
+:language: fr
+:kind: body
+:status: ok
+
+Je trace :math:`\omega(\rho)`, :math:`\omega'(\rho')` ; je détermine l'axe radical de :math:`R_1` et de :math:`R_3`
+ou de :math:`R_2` et de :math:`R_3` qui coupe l'intersection de :math:`R_1` et de :math:`R_2` au point cherché.
+
+:math:`\mathrm{Op.} : (16R_1 + 8R_2 + 2C_3)`.
+
+*d)* :math:`R_1, R_2` se coupent, :math:`R_3` touche l'une des deux premières ou toutes les deux.
+
+Je ne trace que :math:`\omega(\rho)` et
+je détermine avec cette circonférence l'axe radical de deux circonférences se touchant :
+
+:math:`\mathrm{Op.} : (8R_1 + 4R_2 + C_3)`.
+
+*e)* :math:`R_1, R_2, R_3` se coupent deux à deux :
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2)`.
+
+**XLIII.** — *Placer un point* :math:`M` *donné par ses coordonnées cartésiennes* :math:`x, y` *relatives à deux axes donnés* :math:`ox, oy`.
+
+Je prends :math:`OA = x` sur l'axe des :math:`x` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je prends :math:`OB = y` sur l'axe des :math:`y` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je décris :math:`A(y)` . . . :math:`\mathrm{op.} : (C_1 + C_3)`.
+
+Puis, reprenant :math:`x` entre les branches du compas, je décris :math:`B(x)` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+:math:`A(y)` et :math:`B(x)` se coupent en :math:`M` :
+
+:math:`\mathrm{Op.} : (10C_1 + 4C_3)` ; simplicité 14 ; exactitude 10 ; 4 cercles.
+
+Si je me sers de deux compas, je n'ai pas à reprendre :math:`x`, mais à me servir du premier ;
+j'économise ainsi :math:`2C_1` et j'ai seulement :
+
+:math:`\mathrm{Op.} : (8C_1 + 4C_3)` [#f_0048_1]_.
+
+**XLIV.** — *Placer les centres de similitude* :math:`V` *et* :math:`V_1` *de deux circonférences* :math:`O(R)`, :math:`O'(R')`.
+
+En se reportant à la construction XXIX (deuxième méthode), on voit que ces points se déterminent par le symbole :
+
+.. [#f_0048_1] Cette question est l'une de celles que j'ai déjà traitées (Congrès d'Oran, 1888, p. 92, construction XXXI,
+   et *Bulletin de la Soc. math. de France*, t. XVI, 1887-88, p. 163) ; mais, quelque simple qu'elle soit,
+   j'avais donné un symbole trop compliqué, parce que j'avais adopté une autre construction usuelle,
+   aussi simple que celle-ci à exprimer ; mon attention n'étant pas alors fixée comme maintenant sur les différences
+   qui existent entre les diverses constructions fondamentales, j'avais choisi et évalué la première construction classique
+   qui m'était venue à l'esprit, la regardant, sans examen, comme équivalente aux autres ;
+   il y a des erreurs analogues dans beaucoup des constructions que j'ai données jusqu'ici. Celles de ce mémoire
+   sont les plus simples *que j'ai pu trouver*, mais elles ne sont fixées, comme les plus simples effectivement,
+   que tant que les géomètres n'en auront pas trouvé de préférables. C'est un petit travail expérimental
+   qui sera fait très rapidement, par les uns et par les autres, si la question intéresse.
+   Il y a deux ans, j'ai eu à ce sujet une assez longue correspondance avec M. :person:`G. Tarry <tarry>`
+   et je saisis cette occasion de le remercier, car un grand nombre des simplifications que j'ai faites ici
+   m'ont été indiquées par lui dans cette correspondance.

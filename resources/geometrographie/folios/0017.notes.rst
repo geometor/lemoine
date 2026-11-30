@@ -1,0 +1,7 @@
+Folio 0017 — Notes
+===================
+
+* **Printed page**: ``1`` (bottom right); gathering **signature**: ``5`` (bottom left, from the AFAS *Compte Rendu* imposition).
+* **Printed header & title block**: Full AFAS masthead including *Fusionnée avec* / ``L'ASSOCIATION SCIENTIFIQUE DE FRANCE`` / ``(Fondée par Le Verrier en 1864)`` / ``CONGRÈS DE PAU. — 1892``, author line ``M. Émile LEMOINE`` / ``Ancien Élève de l'École Polytechnique, à Paris.``, treatise title, session date ``— Séance du 16 septembre 1892 —``, and section heading ``INTRODUCTION``. (Note: ``docsrc/.../01_introduction/fr.rst`` abridges the masthead and omits the ``INTRODUCTION`` subheading; preserved verbatim here from the 1893 scan.)
+* **Marginalia**: Handwritten pencil/ink note rotated 90° in the upper-left margin reading ``Sept. 28, 1922 E M``.
+* **Continuity**: Ends mid-sentence with ``étaient``; continues directly onto folio ``0018`` (p. 2, ``pour ainsi dire...``).

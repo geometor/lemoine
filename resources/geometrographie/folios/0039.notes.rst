@@ -1,0 +1,10 @@
+Folio 0039 (p. 23) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``23`` (outer right).
+- **Continuity**: Completes the paragraph from fol. ``0038`` (p. 22), presents **XXXIV**, and opens **XXXIV bis** before breaking onto fol. ``0040`` (p. 24).
+- **Printed footnote**: ``(*)`` at bottom of p. 23 (``.. [#f_0039_1]``), stating the theorem on the perpendicular from ``A`` to radius ``OR`` of the circumcircle of ``ARC`` giving ``AR² = RH · RC``.
+- **Scan details**:
+  - The 1893 scan uses French ditto marks ``»  b)  »`` under ``La construction`` and ``donnera``; preserved in ``0039.rst`` (whereas ``fr.rst`` expanded them to ``La construction *b)* donnera``).
+  - Under **XXXIV(c)**, the 1893 print literally reads ``de tracer RC qui coupera AB en H`` (both lines ``AB`` and ``RC`` being drawn to intersect at ``H``).
+  - ``XXXIV bis`` is printed with superscript ``bis``.

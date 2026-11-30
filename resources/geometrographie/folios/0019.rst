@@ -1,0 +1,41 @@
+:folio: 0019
+:page: 3
+:book: La Géométrographie (1893)
+:section: part_01_operations
+:unit: geometrographie/part_01_operations/02_five_operations
+:title: Page 3 (fol. 0019)
+:language: fr
+:kind: body
+:status: ok
+
+EXPOSITION DE LA THÉORIE DE LA SIMPLICITÉ
+ET DE L'EXACTITUDE
+=========================================
+
+Une construction exécutée avec la règle et le compas ne comporte que les opérations élémentaires suivantes :
+
+* Mettre le bord de la règle en coïncidence avec un point :math:`\mathrm{op.} :` (:term:`R₁ <r1>`).
+* Tracer la ligne droite :math:`\mathrm{op.} :` (:term:`R₂ <r2>`).
+* Mettre une pointe du compas en un point déterminé :math:`\mathrm{op.} :` (:term:`C₁ <c1>`).
+* Mettre une pointe du compas en un point indéterminé d'une ligne :math:`\mathrm{op.} :` (:term:`C₂ <c2>`).
+* Tracer la circonférence :math:`\mathrm{op.} :` (:term:`C₃ <c3>`).
+
+(Op. : est l'abrégé du mot opération.)
+
+Nous ne tenons pas compte de la longueur *tracée* des lignes.
+
+Si l'on trace, par exemple, un petit arc ou le cercle entier, c'est toujours :math:`C_3` ; toujours :math:`R_2` pour une portion quelconque de droite tracée.
+
+Toute construction est donc finalement représentée par :
+
+.. math::
+
+   \mathrm{Op.} : l_1 R_1 + l_2 R_2 + m_1 C_1 + m_2 C_2 + m_3 C_3.
+
+Nous appelons *coefficient de simplicité*, ou plus brièvement *Simplicité de la construction*, le nombre :math:`l_1 + l_2 + m_1 + m_2 + m_3`, et *coefficient d'exactitude*, ou plus brièvement *Exactitude de la construction*, le nombre :math:`l_1 + m_1 + m_2`, parce que l'on voit facilement que, en réalité, l'exactitude dépend des opérations préparatoires :math:`l_1, m_1, m_2` et non des opérations de tracé ; :math:`l_2` est le nombre de droites tracées, :math:`m_3` le nombre des cercles [#f_0019_1]_.
+
+Pour abréger l'écriture, au lieu d'écrire : la circonférence qui a :g:`O` pour centre, et la longueur :g:`AB` ou la longueur :math:`R` pour rayon, nous écrirons : :g:`O(AB)` ou :math:`O(R)`.
+
+Nous ferons ici une remarque importante qui s'applique toutes les fois que la notion générale de *nombre* intervient dans un problème de *Géométrographie* ; c'est que la question sort alors du domaine de la *Géométrographie* pure et qu'il s'y mêle de l'arithmologie, comme on le verra dans la suite de ce travail. Ainsi : *Diviser une droite dans le rapport de deux longueurs données* est un problème de *Géométrographie* pure, et : *Diviser une droite dans le rapport de deux nombres* :math:`m` *et* :math:`n` *donnés* n'est point du tout dans le même cas ; il n'y a même pas de méthode *générale* purement graphique pour faire le plus simplement possible cette
+
+.. [#f_0019_1] Nous n'avons pas été sans voir que la *simplicité* et l'*exactitude* d'une opération varient dans le même sens que l'inverse des nombres que nous nommons : coefficient de simplicité et coefficient d'exactitude ; mais comme il n'y a aucune confusion possible et que ce ne sont *que des noms*, nous avons préféré des dénominations rappelant le but à atteindre à celles de *coefficient de complication* et de *coefficient d'inexactitude* plus logiques certainement.

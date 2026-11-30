@@ -1,0 +1,47 @@
+:folio: 0053
+:page: 37
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division
+:title: Page 37 (fol. 0053) — Principes 2° à 5° et division rationnelle en 1/10 et 1/15
+:language: fr
+:kind: body
+:status: ok
+
+2° *Choisir celles des solutions d'un même problème dont l'ensemble des constructions conduit au symbole le plus simple.*
+
+3° *Examiner, dans chaque problème, tous les cas particuliers de données qui peuvent se présenter et simplifier alors le symbole*
+*général pour ces cas particuliers.*
+
+Cette discussion dans les problèmes un peu complexes, comme, par exemple, le problème d'*Apollonius* (cercles tangents à trois
+cercles donnés) est fort délicate, et c'est le meilleur exercice de sagacité et de discussion que l'on puisse proposer aux élèves.
+
+4° *Dans la recherche du symbole* GÉNÉRAL *d'une construction, n'employer que des constructions générales, à moins que l'on démontre qu'une*
+*solution particulière s'applique toujours au problème que l'on examine.*
+
+Ainsi, par exemple, si dans une construction générale il y a à
+tracer les polaires de points par rapport à des cercles, il faudra adopter, pour le symbole général du tracé de ces
+polaires soit *a*, soit *b* de la construction XXXIX, et non *c* qui est plus simple, mais ne s'applique que si
+la distance du pôle au centre est plus grande que la moitié du rayon ; à moins, bien évidemment, que l'on ne
+démontre que cette circonstance se présente toujours dans le problème général que l'on étudie.
+
+5° *Pour une construction effectuée avec des*
+*données particulières, profiter de toutes les constructions particulières plus simples que les constructions générales qui peuvent s'appliquer dans le*
+*cas où l'on se trouve.*
+
+Il y a évidemment à faire une étude générale de procédés pour arriver à des constructions
+simples ; rien n'est encore fait à ce point de vue, nous allons seulement donner ici un exemple pour faire
+comprendre clairement notre pensée.
+
+Examinons les deux problèmes : *Prendre une droite* :math:`n` *fois plus grande ou une droite* :math:`n`
+*fois plus petite qu'une droite donnée* :g:`BC` ; :math:`n` *étant supposé entier.*
+
+Les constructions XXX et XXXI sont assez compliquées
+et *surtout* donnent lieu à une grande probabilité d'erreur lorsque :math:`n` est un peu considérable ; il y a
+donc lieu de chercher si l'on ne peut trouver d'autre mode de constructions dérivant des propriétés de certaines figures
+ou des valeurs du nombre :math:`n` et qui donneraient un meilleur résultat pratique.
+
+Supposons, par exemple, que nous
+ayions à tracer une droite qui soit le :math:`\frac{1}{10}` de :g:`BC` et, en même temps, une droite qui soit le :math:`\frac{1}{15}`
+de :g:`BC`. Par la construction XXXI je construis :math:`B_1 C_1` qui soit le :math:`\frac{1}{5}` de :g:`BC` :math:`\mathrm{op.} : (2R_1 + 2R_2 + 11C_1 + 13C_3)`,
+et pour avoir le :math:`\frac{1}{15}` de :g:`BC`, je n'ai qu'à diviser :math:`B_1 C_1` au point :g:`N'` entre :math:`B_1` et :math:`C_1`

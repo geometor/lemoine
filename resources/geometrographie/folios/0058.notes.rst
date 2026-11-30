@@ -1,0 +1,8 @@
+Folio 0058 — Page 42 (1893)
+==============================
+
+- **Running header**: ``42        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Unit break**: Split across two units in ``structure_map.json``. ``.. unit-break:: geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii`` is inserted immediately before ``**L.** — *Placer le centre de gravité d'un triangle* :g:`ABC`.``.
+- **Printer's slips & typography preserved**:
+  - Preserves ``Elle se coupent au point cherché.`` (for *Elles*) and the omitted colon after ``op.`` in ``op. (8R_1 + 4R_2 + C_1 + C_3)`` under 2°, both verbatim from the 1893 scan.
+- **Continuity**: Continues the broken sentence from folio ``0057`` (``à CB ...``); ends cleanly with ``... du triangle :`` before ``a)`` of Problem L on folio ``0059``.

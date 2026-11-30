@@ -1,0 +1,7 @@
+Folio 0035 (p. 19) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``19`` (outer right).
+- **Unit break**: Closes ``13_common_tangents_xxix`` after *Quatrième cas* of *Problème XXIX* and opens ``14_multiples_and_division_xxx_xxxii`` at **XXX.** via ``.. unit-break::``.
+- **Continuity**: Completes **XXIX** from fol. ``0034`` (p. 18); breaks at the end of the third step of **XXXI** onto fol. ``0036`` (p. 20).
+- **Scan details**: In the enunciation of **XXX.**, the 1893 print literally bears ``donnée AB' :`` with a prime on ``B`` (for ``AB``); preserved.

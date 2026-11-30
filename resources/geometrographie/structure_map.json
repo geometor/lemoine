@@ -1,0 +1,638 @@
+{
+  "edition": "geometrographie",
+  "title": "La Géométrographie, ou Art des constructions géométriques (Pau 1892 / Paris 1893)",
+  "author": "Émile Lemoine",
+  "year": 1893,
+  "source": "AFAS Congrès de Pau (1892) / Paris: Gauthier-Villars et Fils (1893), 66 pp.",
+  "total_scans": 90,
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "note": "Google Books English digitization notice"
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "note": "Google Books French digitization notice"
+    },
+    "0003": {
+      "kind": "blank",
+      "note": "Front binding cover scan"
+    },
+    "0004": {
+      "kind": "blank",
+      "note": "Front marbled endpaper"
+    },
+    "0005": {
+      "kind": "blank",
+      "note": "Front pastedown endpaper"
+    },
+    "0006": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0007": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0008": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0009": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0010": {
+      "kind": "blank",
+      "note": "Blank front flyleaf"
+    },
+    "0011": {
+      "kind": "frontmatter",
+      "page": "[i]",
+      "section": "00_frontmatter",
+      "unit": "",
+      "title": "Half-Title 1 — La Géométrographie"
+    },
+    "0012": {
+      "kind": "blank",
+      "note": "Blank verso of first half-title"
+    },
+    "0013": {
+      "kind": "frontmatter",
+      "page": "[iii]",
+      "section": "00_frontmatter",
+      "unit": "",
+      "title": "Half-Title 2 — La Géométrographie"
+    },
+    "0014": {
+      "kind": "frontmatter",
+      "page": "[iv]",
+      "section": "00_frontmatter",
+      "unit": "",
+      "title": "AFAS Congrès de Pau (1892) Series Imprint"
+    },
+    "0015": {
+      "kind": "frontmatter",
+      "page": "[v]",
+      "section": "00_frontmatter",
+      "unit": "",
+      "title": "Title Page — Paris, Gauthier-Villars et Fils (1893)"
+    },
+    "0016": {
+      "kind": "blank",
+      "note": "Blank verso of 1893 title page"
+    },
+    "0017": {
+      "kind": "body",
+      "page": "1",
+      "section": "part_01_operations",
+      "unit": "geometrographie/part_01_operations/01_introduction",
+      "title": "Page 1 (fol. 0017)"
+    },
+    "0018": {
+      "kind": "body",
+      "page": "2",
+      "section": "part_01_operations",
+      "unit": "geometrographie/part_01_operations/01_introduction",
+      "title": "Page 2 (fol. 0018)"
+    },
+    "0019": {
+      "kind": "body",
+      "page": "3",
+      "section": "part_01_operations",
+      "unit": "geometrographie/part_01_operations/02_five_operations",
+      "title": "Page 3 (fol. 0019)"
+    },
+    "0020": {
+      "kind": "body",
+      "page": "4",
+      "section": "part_01_operations",
+      "unit": "geometrographie/part_01_operations/02_five_operations",
+      "title": "Page 4 (fol. 0020)"
+    },
+    "0021": {
+      "kind": "body",
+      "page": "5",
+      "section": "part_01_operations",
+      "unit": "geometrographie/part_01_operations/02_five_operations",
+      "title": "Page 5 (fol. 0021)",
+      "units": [
+        "geometrographie/part_01_operations/02_five_operations",
+        "geometrographie/part_01_operations/03_applications_i_vii"
+      ]
+    },
+    "0022": {
+      "kind": "body",
+      "page": "6",
+      "section": "part_01_operations",
+      "unit": "geometrographie/part_01_operations/04_applications_viii_x",
+      "title": "Page 6 (fol. 0022)"
+    },
+    "0023": {
+      "kind": "body",
+      "page": "7",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles",
+      "title": "Page 7 (fol. 0023)"
+    },
+    "0024": {
+      "kind": "body",
+      "page": "8",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles",
+      "title": "Page 8 (fol. 0024)"
+    },
+    "0025": {
+      "kind": "body",
+      "page": "9",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles",
+      "title": "Page 9 (fol. 0025)",
+      "units": [
+        "geometrographie/part_02_fundamental_constructions/05_angles_and_triangles",
+        "geometrographie/part_02_fundamental_constructions/06_parallels_xvii"
+      ]
+    },
+    "0026": {
+      "kind": "body",
+      "page": "10",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/06_parallels_xvii",
+      "title": "Page 10 (fol. 0026)",
+      "units": [
+        "geometrographie/part_02_fundamental_constructions/06_parallels_xvii",
+        "geometrographie/part_02_fundamental_constructions/07_bisector_reflection_xviii",
+        "geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx"
+      ]
+    },
+    "0027": {
+      "kind": "body",
+      "page": "11",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx",
+      "title": "Page 11 (fol. 0027)"
+    },
+    "0028": {
+      "kind": "body",
+      "page": "12",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx",
+      "title": "Page 12 (fol. 0028)",
+      "units": [
+        "geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx",
+        "geometrographie/part_02_fundamental_constructions/09_circumcircle_angle_bisectors_xxi_xxiv"
+      ]
+    },
+    "0029": {
+      "kind": "body",
+      "page": "13",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/09_circumcircle_angle_bisectors_xxi_xxiv",
+      "title": "Page 13 (fol. 0029)"
+    },
+    "0030": {
+      "kind": "body",
+      "page": "14",
+      "section": "part_02_fundamental_constructions",
+      "unit": "geometrographie/part_02_fundamental_constructions/09_circumcircle_angle_bisectors_xxi_xxiv",
+      "title": "Page 14 (fol. 0030)",
+      "units": [
+        "geometrographie/part_02_fundamental_constructions/09_circumcircle_angle_bisectors_xxi_xxiv",
+        "geometrographie/part_02_fundamental_constructions/10_tangents_xxv_xxvi"
+      ]
+    },
+    "0031": {
+      "kind": "body",
+      "page": "15",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii",
+      "title": "Page 15 (fol. 0031)"
+    },
+    "0032": {
+      "kind": "body",
+      "page": "16",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii",
+      "title": "Page 16 (fol. 0032)",
+      "units": [
+        "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii",
+        "geometrographie/part_03_circles_and_tangency/12_capable_segment_xxviii",
+        "geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix"
+      ]
+    },
+    "0033": {
+      "kind": "body",
+      "page": "17",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix",
+      "title": "Page 17 (fol. 0033)"
+    },
+    "0034": {
+      "kind": "body",
+      "page": "18",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix",
+      "title": "Page 18 (fol. 0034)"
+    },
+    "0035": {
+      "kind": "body",
+      "page": "19",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix",
+      "title": "Page 19 (fol. 0035)",
+      "units": [
+        "geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix",
+        "geometrographie/part_03_circles_and_tangency/14_multiples_and_division_xxx_xxxii"
+      ]
+    },
+    "0036": {
+      "kind": "body",
+      "page": "20",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/14_multiples_and_division_xxx_xxxii",
+      "title": "Page 20 (fol. 0036)"
+    },
+    "0037": {
+      "kind": "body",
+      "page": "21",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv",
+      "title": "Page 21 (fol. 0037)"
+    },
+    "0038": {
+      "kind": "body",
+      "page": "22",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv",
+      "title": "Page 22 (fol. 0038)"
+    },
+    "0039": {
+      "kind": "body",
+      "page": "23",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv",
+      "title": "Page 23 (fol. 0039)"
+    },
+    "0040": {
+      "kind": "body",
+      "page": "24",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv",
+      "title": "Page 24 (fol. 0040)",
+      "units": [
+        "geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv",
+        "geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv"
+      ]
+    },
+    "0041": {
+      "kind": "body",
+      "page": "25",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv",
+      "title": "Page 25 (fol. 0041)"
+    },
+    "0042": {
+      "kind": "body",
+      "page": "26",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv",
+      "title": "Page 26 (fol. 0042)"
+    },
+    "0043": {
+      "kind": "body",
+      "page": "27",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv",
+      "title": "Page 27 (fol. 0043)",
+      "units": [
+        "geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv",
+        "geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii"
+      ]
+    },
+    "0044": {
+      "kind": "body",
+      "page": "28",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii",
+      "title": "Page 28 (fol. 0044)"
+    },
+    "0045": {
+      "kind": "body",
+      "page": "29",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi",
+      "title": "Page 29 (fol. 0045)"
+    },
+    "0046": {
+      "kind": "body",
+      "page": "30",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi",
+      "title": "Page 30 (fol. 0046)"
+    },
+    "0047": {
+      "kind": "body",
+      "page": "31",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi",
+      "title": "Page 31 (fol. 0047)"
+    },
+    "0048": {
+      "kind": "body",
+      "page": "32",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi",
+      "title": "Page 32 (fol. 0048)"
+    },
+    "0049": {
+      "kind": "body",
+      "page": "33",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi",
+      "title": "Page 33 (fol. 0049)"
+    },
+    "0050": {
+      "kind": "body",
+      "page": "34",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii",
+      "title": "Page 34 (fol. 0050)"
+    },
+    "0051": {
+      "kind": "body",
+      "page": "35",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii",
+      "title": "Page 35 (fol. 0051)"
+    },
+    "0052": {
+      "kind": "body",
+      "page": "36",
+      "section": "part_03_circles_and_tangency",
+      "unit": "geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii",
+      "title": "Page 36 (fol. 0052)",
+      "units": [
+        "geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii",
+        "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division"
+      ]
+    },
+    "0053": {
+      "kind": "body",
+      "page": "37",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division",
+      "title": "Page 37 (fol. 0053)"
+    },
+    "0054": {
+      "kind": "body",
+      "page": "38",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division",
+      "title": "Page 38 (fol. 0054)"
+    },
+    "0055": {
+      "kind": "body",
+      "page": "39",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division",
+      "title": "Page 39 (fol. 0055)"
+    },
+    "0056": {
+      "kind": "body",
+      "page": "40",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix",
+      "title": "Page 40 (fol. 0056)"
+    },
+    "0057": {
+      "kind": "body",
+      "page": "41",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix",
+      "title": "Page 41 (fol. 0057)"
+    },
+    "0058": {
+      "kind": "body",
+      "page": "42",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix",
+      "title": "Page 42 (fol. 0058)",
+      "units": [
+        "geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix",
+        "geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii"
+      ]
+    },
+    "0059": {
+      "kind": "body",
+      "page": "43",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii",
+      "title": "Page 43 (fol. 0059)"
+    },
+    "0060": {
+      "kind": "body",
+      "page": "44",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii",
+      "title": "Page 44 (fol. 0060)"
+    },
+    "0061": {
+      "kind": "body",
+      "page": "45",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii",
+      "title": "Page 45 (fol. 0061)",
+      "units": [
+        "geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii",
+        "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii"
+      ]
+    },
+    "0062": {
+      "kind": "body",
+      "page": "46",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 46 (fol. 0062)"
+    },
+    "0063": {
+      "kind": "body",
+      "page": "47",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 47 (fol. 0063)"
+    },
+    "0064": {
+      "kind": "body",
+      "page": "48",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 48 (fol. 0064)"
+    },
+    "0065": {
+      "kind": "body",
+      "page": "49",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 49 (fol. 0065)"
+    },
+    "0066": {
+      "kind": "body",
+      "page": "50",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 50 (fol. 0066)"
+    },
+    "0067": {
+      "kind": "body",
+      "page": "51",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 51 (fol. 0067)"
+    },
+    "0068": {
+      "kind": "body",
+      "page": "52",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+      "title": "Page 52 (fol. 0068)",
+      "units": [
+        "geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii",
+        "geometrographie/part_04_triangle_and_reflections/24_observations_diverses"
+      ]
+    },
+    "0069": {
+      "kind": "body",
+      "page": "53",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 53 (fol. 0069)"
+    },
+    "0070": {
+      "kind": "body",
+      "page": "54",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 54 (fol. 0070)"
+    },
+    "0071": {
+      "kind": "body",
+      "page": "55",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 55 (fol. 0071)"
+    },
+    "0072": {
+      "kind": "body",
+      "page": "56",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 56 (fol. 0072)"
+    },
+    "0073": {
+      "kind": "body",
+      "page": "57",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 57 (fol. 0073)"
+    },
+    "0074": {
+      "kind": "body",
+      "page": "58",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 58 (fol. 0074)"
+    },
+    "0075": {
+      "kind": "body",
+      "page": "59",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 59 (fol. 0075)"
+    },
+    "0076": {
+      "kind": "body",
+      "page": "60",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+      "title": "Page 60 (fol. 0076)",
+      "units": [
+        "geometrographie/part_04_triangle_and_reflections/24_observations_diverses",
+        "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume"
+      ]
+    },
+    "0077": {
+      "kind": "body",
+      "page": "61",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume",
+      "title": "Page 61 (fol. 0077)"
+    },
+    "0078": {
+      "kind": "body",
+      "page": "62",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume",
+      "title": "Page 62 (fol. 0078)"
+    },
+    "0079": {
+      "kind": "body",
+      "page": "63",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume",
+      "title": "Page 63 (fol. 0079)"
+    },
+    "0080": {
+      "kind": "body",
+      "page": "64",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume",
+      "title": "Page 64 (fol. 0080)"
+    },
+    "0081": {
+      "kind": "body",
+      "page": "65",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume",
+      "title": "Page 65 (fol. 0081)"
+    },
+    "0082": {
+      "kind": "body",
+      "page": "66",
+      "section": "part_04_triangle_and_reflections",
+      "unit": "geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume",
+      "title": "Page 66 (fol. 0082)"
+    },
+    "0083": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0084": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0085": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0086": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0087": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0088": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0089": {
+      "kind": "blank",
+      "note": "Blank rear flyleaf"
+    },
+    "0090": {
+      "kind": "blank",
+      "note": "Rear binding cover scan"
+    }
+  }
+}

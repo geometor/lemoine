@@ -1,0 +1,61 @@
+:folio: 0037
+:page: 21
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv
+:title: Problème XXXIII — Quatrième proportionnelle (a, b, c) et Figure 4
+:language: fr
+:kind: body
+:status: ok
+
+**XXXIII.** — *Construire la quatrième proportionnelle* :g:`X` *à trois droites données* :math:`M, N, P` ;
+:math:`X = \frac{N \cdot P}{M}`, ou : *Diviser une longueur* :g:`P` *proportionnellement à deux longueurs données* :g:`M` *et* :g:`N`.
+
+Voici la construction classique :
+
+*a)* Je trace deux droites qui se coupent en :g:`A` . . . :math:`\mathrm{op.} : (2R_2)`.
+
+Sur un des côtés et dans le même sens, je prends :math:`AB = M` ; :math:`AD = N` ;
+puis sur l'autre côté :math:`AC = P` . . . :math:`\mathrm{op.} : (9C_1 + 3C_3)`.
+
+Puis, par :g:`D` une parallèle à :g:`BC`,
+je mène cette parallèle (*sans tracer* :g:`BC`)
+par l'opération . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`.
+
+J'ai ainsi :
+
+:math:`\mathrm{Op.} : (2R_1 + 3R_2 + 15C_1 + 5C_3)` ; simplicité 25 ; exactitude 17 ; 3 droites, 5 cercles.
+
+Remarquons même que si j'avais tiré :g:`BC`,
+comme l'indiquent toutes les constructions classiques, j'aurais eu le symbole un peu plus compliqué
+(quoique en employant la méthode simplifiée, voir XVII, pour mener par un point :g:`D` une parallèle à une droite :g:`BC`) suivant :
+
+:math:`\mathrm{Op.} : (4R_1 + 4R_2 + 13C_1 + 5C_3)` ; simplicité 26 ; exactitude 17 ; 4 droites, 5 cercles.
+
+*Mais il y a d'autres constructions qu'il faut employer de préférence parce qu'elles sont plus simples.*
+
+*b)* Je trace (*fig. 4*) une droite quelconque . . . :math:`\mathrm{op.} : (R_2)`.
+
+Je prends sur cette droite :math:`RA = N` ; :math:`RB = P` . . . :math:`\mathrm{op.} : (5C_1 + C_2 + 2C_3)`.
+
+Je construis un cercle passant par les points :g:`A` et :g:`B` ;
+je construis :g:`R(M)` qui coupe en :g:`C` le cercle passant par :g:`A` et :g:`B` . . . :math:`\mathrm{op.} : (6C_1 + 4C_3)`.
+
+Je trace la droite :g:`RCD` (:g:`D` sur le cercle passant par :g:`A` et :g:`B`) . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+:math:`\mathrm{Op.} : (2R_1 + 2R_2 + 11C_1 + C_2 + 6C_3)` ; simplicité 22 ; exactitude 14 ; 2 droites, 6 cercles.
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0037.g1.png
+      :alt: Gravure originale FIG. 4 (1893, fol. 0037) du Problème XXXIII(b) : quatrième proportionnelle par sécantes
+      :caption: FIG. 4 — Fac-similé d'archives (Paris 1893, fol. 0037, p. 21) : puissance du point R (externe et interne).
+
+   .. picture:: 0037.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 4 (Problème XXXIII(b))
+      :caption: FIG. 4 — Vectorisation calibrée : cercles passant par A, B, C donnant directement RD = NP/M.
+
+*c)* Je trace (*fig. 5*) une circonférence d'un rayon plus grand que la moitié
+de la plus grande des trois lignes :g:`M`, :g:`N`, :g:`P` . . . :math:`\mathrm{op.} : (C_3)`.
+
+Je prends à partir d'un point quelconque :g:`R` de cette circonférence des

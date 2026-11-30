@@ -1,0 +1,10 @@
+Folio 0059 — Page 43 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        43``.
+- **Discrepancies & printer's slips inspected against 1893 scan**:
+  - In Problem L (*a*), the scan prints ``(8R, + 4R_2 + 3C_1 + 3C_3)`` with a damaged/misprinted comma in place of subscript ``1``; restored to ``8R_1`` (matching exactitude ``11`` and simplicity ``18``).
+  - In Problem L (*b*), the scan prints ``CABA''`` (for ``CABA'`` or ``CABA''``) and drops the closing parentheses on ``A(CB`` and ``B(CA``; ``CABA''`` is preserved verbatim and the missing closing parentheses on ``:g:`A(CB)``` and ``:g:`B(CA)``` are restored for valid ``:g:`` notation.
+  - In Problem LI, ``En tout : op. : (4R_1 + 2R_2 + 13C_1 + 8C_3)`` is printed inline in the scan; ``7R_3`` in the two-compass formula ``(4R_1 + 2R_2 + 9C_1 + 7R_3)`` is preserved verbatim as printed (a known 1893 printer's slip for ``7C_3``, since ``7 cercles`` follows).
+  - Modern generated diagram ``/_static/figures/fig_lemoine_symmedian_x6.svg`` from ``fr.rst`` is excluded from this primary folio transcription.
+- **Continuity**: Begins cleanly at ``a)`` of Problem L; ends cleanly after the symmedian ``Op.`` block before Problem LII on folio ``0060``.

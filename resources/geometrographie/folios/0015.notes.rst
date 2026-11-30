@@ -1,0 +1,7 @@
+Folio 0015 — Notes
+===================
+
+* **Printed page**: ``[v]`` (unnumbered 1893 title page recto; verso ``0016`` is blank).
+* **Typography & punctuation**: Note trailing comma after ``GÉOMÉTRIQUES,`` (unlike the period on the half-titles ``0011`` and ``0013``); decorative lozenge-and-bead rule separates the author attribution from the Paris publisher imprint (``GAUTHIER-VILLARS ET FILS, IMPRIMEURS-LIBRAIRES / DU BUREAU DES LONGITUDES, DE L'ÉCOLE POLYTECHNIQUE, / Quai des Grands-Augustins, 55.``), followed by a short dash, ``1893``, and ``(Tous droits réservés.)``.
+* **Scan condition**: Faint faded ink traces/stamps visible below ``GÉOMÉTROGRAPHIE`` and above ``ÉMILE LEMOINE`` (likely library/ownership pencil or stamp erased in thresholded scan).
+* **Apparatus**: ``:person:`ÉMILE LEMOINE <lemoine>``` linked to ``persons.json``.

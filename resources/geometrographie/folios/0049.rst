@@ -1,0 +1,51 @@
+:folio: 0049
+:page: 33
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi
+:title: Problèmes XLIV (fin), XLV et XLVI — Axes de similitude et conjugué harmonique
+:language: fr
+:kind: body
+:status: ok
+
+:math:`\mathrm{Op.} : (6R_1 + 3R_2 + 4C_1 + 2C_3)` ; simplicité 15 ; exactitude 10 ; 3 droites, 2 cercles.
+
+Un seul des deux centres se déterminerait par :
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 4C_1 + 2C_3)`.
+
+**XLV.** — *Tracer les quatre axes de similitude de trois circonférences données* :math:`O(R), O'(R'), O''(R'')`.
+
+*a)* En déterminant les centres de similitude par la construction précédente, remarquant qu'il n'y a besoin que de placer
+les quatre centres de similitude de :math:`O(R)` et :math:`O''(R'')`, de :math:`O'(R')` et de :math:`O''(R'')`,
+que :math:`O'O` n'est pas utile à tracer, on a le symbole :
+
+:math:`\mathrm{Op.} : (20R_1 + 10R_2 + 10C_1 + 6C_3)` ; simplicité 46 ; exactitude 30 ; 10 droites, 6 cercles.
+
+*b)* On peut opérer un peu plus simplement.
+
+Je trace :math:`OO'`, :math:`O'O''`, :math:`OO''` . . . :math:`\mathrm{op.} : (6R_1 + 3R_2)`.
+
+Par :math:`O''` je mène une parallèle à :math:`OO'` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 2C_3)` ; dans :math:`O'` et :math:`O''` et dans :math:`O` et :math:`O''` j'ai des diamètres parallèles.
+
+J'ai donc les quatre centres de similitude par . . . :math:`\mathrm{op.} : (8R_1 + 4R_2)`, et les quatre axes alors par . . . :math:`\mathrm{op.} : (8R_1 + 4R_2)`,
+
+En tout : :math:`\mathrm{op.} : (24R_1 + 12R_2 + 4C_1 + 2C_3)` ; simplicité 42 ; exactitude 28 ; 12 droites, 4 cercles.
+
+**XLVI.** — *Deux points* :math:`A` *et* :math:`B` *étant placés sur une droite,*
+*placer le conjugué harmonique* :math:`C'` *d'un point donné* :math:`C`, *par rapport à* :math:`A` *et à* :math:`B`.
+
+Je trace une droite quelconque :math:`CDE` passant par :math:`C`, puis deux droites quelconques passant par :math:`A` :
+l'une qui coupe :math:`CD` en :math:`D`, l'autre qui coupe la même droite en :math:`E` . . . :math:`\mathrm{op.} : (3R_1 + 3R_2)`.
+
+Je trace :math:`DB`, :math:`EB` . . . :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+:math:`DB` coupe :math:`AE` en :math:`F`, :math:`EB` coupe :math:`AD` en :math:`G`, je trace :math:`FG` qui coupe :math:`AB` en :math:`C` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+En tout : :math:`\mathrm{op.} : (9R_1 + 6R_2)` ; simplicité 15 ; exactitude 9 ; 6 droites.
+
+Nous venons de donner, dans ce qui précède, les principales constructions, c'est-à-dire celles que l'on rencontre
+le plus souvent pour exécuter une solution ; aussi, avec leurs symboles, tout calculés ici,
+il sera facile et court de trouver le symbole total d'une construction quelconque ; notons que ces symboles fondamentaux
+ne devront jamais être employés sans examen ; ils pourront, *le plus souvent*, être simplifiés par les circonstances
+particulières de l'épure que l'on exécute, à cause des lignes déjà tracées, etc.

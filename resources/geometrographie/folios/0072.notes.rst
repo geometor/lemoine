@@ -1,0 +1,6 @@
+Folio 0072 (p. 56) — Notes
+==========================
+
+* **Running header**: ``56`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Continuity**: Completes the list of Oran-style symbols from fol. ``0071`` (p. 55); ends mid-sentence inside an italicized quotation (``... et l'on*``), continuing directly onto fol. ``0073`` (p. 57, ``*s'en préoccupe toujours.*``).
+* **Typography & formulas**: Preserves the six ``Parce que...`` paragraphs and the display formula ``A(\rho_1) + ... + H(\gamma'_2).`` verified against the 1893 scan.

@@ -1,0 +1,7 @@
+Folio 0074 (p. 58) — Notes
+==========================
+
+* **Running header**: ``58`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Printed anomaly preserved**: Under construction XLI, the 1893 scan prints ``Op. : (10R_1 + 5R_2 + 2C_3) ; simplicité 17 ... exactitude 10 ; 5 droites, 3 cercles.`` (``2C_3`` in the symbol vs. ``3 cercles`` in the tally); also ``quel est, à votre avis, la construction...`` (masculine ``quel``). Both preserved verbatim from the 1893 scan.
+* **Apparatus**: ``:person:`Mannheim <mannheim>```, ``:term:`points de Brocard <points-de-brocard>```, and ``:person:`Brocard <brocard>``` preserved from ``24_observations_diverses/fr.rst``.
+* **Continuity**: Continues from fol. ``0073`` (p. 57) with ``3°`` and ``4°``, and ends after step ``1°`` of the analysis of Brocard's construction, continuing onto fol. ``0075`` (p. 59, ``2° Je trace les trois tangentes...``).

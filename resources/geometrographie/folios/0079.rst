@@ -1,0 +1,23 @@
+:folio: 0079
+:page: 63
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume
+:title: Page 63 (fol. 0079)
+:language: fr
+:kind: body
+:status: ok
+
+a communiquées à l'Institut et qui sont maintenant des théorèmes courants :
+
+**a)** *Toute courbe* :math:`C` *est l'ombre d'une surface de révolution* :math:`S` *(éclairée par des rayons parallèles) sur un plan perpendiculaire à l'axe de* :math:`S` ; *la développée de* :math:`C` *est l'ombre d'un conoïde ayant pour axe l'axe de* :math:`S`, *pour plan directeur le plan perpendiculaire à cet axe et pour directrice l'ombre propre de* :math:`S`.
+
+**b)** *Si l'on fait tourner une conique autour d'un axe parallèle à un axe de figure, elle engendre une surface de révolution dont l'ombre propre projetée sur un plan perpendiculaire à l'axe est une conchoïde de conique.*
+
+**c)** *Si l'on fait tourner une sinusoïde autour de la ligne des centres, elle engendre une surface de révolution* :math:`S` ; *si l'on éclaire cette surface par des rayons à* :math:`45^\circ`, *l'ombre propre de* :math:`S` *projetée sur un plan perpendiculaire à l'axe se compose de deux cercles ; l'ombre portée sur le plan perpendiculaire à l'axe est une cycloïde.*
+
+M. *Dunesme* faisait avec un soin méticuleux des épures admirables, déterminant les :math:`R_1` et les :math:`C_1` à la loupe, etc. ; je tiens ces détails de mon camarade *H. Laurent*, examinateur d'entrée à l'École polytechnique ; M. *Dunesme* était un proche parent de sa mère.
+
+4° M. :person:`d'Ocagne <docagne>` lui-même a — très légèrement — ressenti l'influence de la *Géométrographie*. Vers la fin de 1891, à une séance de la Société mathématique, il nous parla d'un problème de construction géométrique inspiré par les études de son service actuel (le Nivellement général de la France), et en indiqua une solution ; le même jour, j'exposai à ce propos un résumé succinct des études que je faisais pour évaluer la simplicité et l'exactitude des constructions géométriques. A une séance suivante M. :person:`Laisant <laisant>` apporta, du même problème, une solution plus simple, et M. :person:`d'Ocagne <docagne>` une modification de la première qui semblait, cependant, évidemment moins simple à construire que celle de M. :person:`Laisant <laisant>` et l'était effectivement, comme le démontrait ma méthode de comparaison. M. :person:`d'Ocagne <docagne>` revint ensuite sur la même question, car il fit présenter à l'Académie des Sciences, par M. *Bouquet de la Grye*, une nouvelle solution qu'il croyait, *à tort*, plus simple, sans doute parce qu'elle s'énonçait plus brièvement et qu'il n'avait point d'autre critérium.
+
+Ayant l'intention de rédiger, comme application de ma méthode, une note que je présenterai prochainement à la Société mathématique et dans laquelle je comparerai toutes ces solutions du même problème au point de vue de la simplicité et de l'exactitude de la construction, j'ai demandé à M. :person:`d'Ocagne <docagne>` quelques détails et, dans sa réponse, il m'a envoyé une dernière solution que je viens d'examiner et qui, celle-là, est la plus simple de toutes. Je crois bien que, sans l'idée de *Géométrographie*, ce problème n'eût point été traité aussi à fond, car tout géomètre qui n'aurait point eu

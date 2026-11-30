@@ -9,8 +9,6 @@
 Problèmes XXX–XXXII : Division d'une droite en parties égales ou proportionnelles
 =================================================================================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (Texte français de référence, pp. 19–20, fols. ``0035–0036``)
-
 .. folio:: 0035
    :page: p. 19
 
@@ -38,8 +36,7 @@ et j'en marque les deux dernières divisions :g:`K` et :g:`L` . . . :math:`\math
    :page: p. 20
 
 Par :g:`K` je mène une parallèle à :g:`LH` (sans tracer :g:`LH`) . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`
-qui coupe :g:`OH` en :g:`G` ;
-:g:`GH` est la longueur cherchée.
+qui coupe :g:`OH` en :g:`G` ; :g:`GH` est la longueur cherchée.
 
 :math:`\mathrm{Op.} : [2R_1 + 3R_2 + 11C_1 + (n + 3)C_3]`.
 
@@ -60,7 +57,6 @@ En chacun des points :math:`N_{p-1}, N_{p-2}, \dots N_1`, je fais avec :math:`N_
 des angles égaux à :math:`BN_p A`, :math:`\mathrm{op.} : [2(p - 1)R_1 + (p - 1)R_2 + (2p + 1)C_1 + (2p - 1)C_3]`.
 
 :math:`\mathrm{Op.} : [(2p + 1)R_1 + (p + 1)R_2 + (5p + 1)C_1 + (3p - 1)C_3]` ;
-
 simplicité :math:`11p + 2` ; exactitude :math:`7p + 2` ; :math:`(p + 1)` droites, :math:`(3p - 1)` cercles.
 
 REMARQUE. — Si les parties :math:`n_1, n_2, \dots n_p` étaient trop petites
@@ -68,9 +64,11 @@ ou trop grandes pour être employées directement, on les rendrait toutes :math:
 ce que nous savons faire par les opérations XXX ou XXXI, et l'on calculerait facilement le symbole, lequel serait alors plus compliqué.
 
 Si plusieurs parties :math:`n_1, n_2, \dots n_p` sont égales sans qu'elles le soient toutes,
-et que l'on ait plusieurs compas [*]_ , le symbole général se simplifie.
+et que l'on ait plusieurs compas [#f_0036_1]_, le symbole général se simplifie.
 
-.. [*] Nous supposons toujours, si l'on ne prévient du contraire,
+----
+
+.. [#f_0036_1] Nous supposons toujours, si l'on ne prévient du contraire,
    que l'on ne se sert que d'un seul compas ; mais il y a des opérations
    où il est avantageux d'en avoir plusieurs ; cela arrive si, ayant pris avec le compas
    une certaine longueur, on a encore besoin de cette même longueur dans la suite de la construction

@@ -1,0 +1,9 @@
+Folio 0054 — Page 38 (1893)
+==============================
+
+- **Running header**: ``38        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Plate**: ``0054.g1`` (FIG. 10) placed alongside the ``AUTRE MÉTHODE`` construction; both ``0054.g1.png`` and ``0054.g1.svg`` are paired via ``.. container:: lemoine-plate-pair``.
+- **Printer's slips preserved from 1893 witness**:
+  - Line 1 prints ``\frac{N'C_1}{B_1 N} = \frac{1}{2}`` (missing the prime on ``N'`` in the denominator).
+  - Under ``AUTRE MÉTHODE``, prints ``HD coupant B' en G`` (missing ``A`` in ``AB'``). Both slips are preserved verbatim as in the codex track.
+- **Continuity**: Continues mid-sentence from folio ``0053`` (``de façon que ...``); ends with the first two rows of the aligned division formulas, which continue directly on folio ``0055``.

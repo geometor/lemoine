@@ -1,0 +1,45 @@
+:folio: 0075
+:page: 59
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/24_observations_diverses
+:title: Page 59 (fol. 0075)
+:language: fr
+:kind: body
+:status: ok
+
+2° Je trace les trois tangentes en :math:`A`, en :math:`B` et en :math:`C` (voir construction XXV) : :math:`\mathrm{op.} : (6R_1 + 3R_2 + 12C_1 + 9C_3)`.
+
+3° Je joins :math:`BB', CC'` : :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+4° Je trace le cercle :math:`OK` (construction XIX) : :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`.
+
+5° Je mène par :math:`A` une parallèle à :math:`BC` (construction XVII) en me servant de la construction 1° et en remarquant que le cercle circonscrit déjà tracé me permet une économie de :math:`\mathrm{op.} : (C_1 + C_3)`. :math:`\mathrm{op.} : 2R_1 + 2R_2 + 3C_1 + C_3)`.
+
+6° Je joins :math:`DB, EC` : :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+En tout : :math:`\mathrm{op.} : (22R_1 + 11R_2 + 24C_1 + 17C_3)` ; simplicité 74 ; exactitude 46 ; 11 droites, 17 cercles.
+
+Notre construction LV donne : simplicité 38 ; exactitude 24 ; 6 droites, 8 cercles.
+
+Et cependant, si M. :person:`Brocard <brocard>` avait eu l'attention attirée sur le point de la *construction effectuée*, il n'aurait pu songer qu'à la solution que nous avons développée, car elle est, en principe, de lui. (*A. F.*, 1881, Congrès d'Alger, 10, p. 146.)
+
+Je dois ajouter qu'en appliquant *complètement* notre méthode l'on peut réduire de quelques unités le symbole de la construction qu'il nous a envoyée ; en effet, pour tracer les trois tangentes en :math:`A`, en :math:`B` et en :math:`C`, l'on peut faire en :math:`A` l'angle :math:`B'AC = B` en utilisant les cercles de même rayon décrits de :math:`A, B, C` dans le tracé du cercle circonscrit.
+
+On les a ainsi par : :math:`\mathrm{op.} : (6R_1 + 3R_2 + 9C_1 + 3C_3)`.
+
+Pour mener la parallèle en :math:`A` à :math:`BC`, on peut se servir des mêmes cercles et gagner encore deux opérations élémentaires en faisant angle :math:`EAB = C`, pendant que l'on a la longueur de la corde de l'arc correspondant à :math:`C` dans le compas, pour tracer l'angle :math:`B'AC`.
+
+On a alors cette parallèle par : :math:`\mathrm{op.} : (2R_1 + R_2 + C_1 + C_3)`.
+
+Les points :math:`\omega` et :math:`\omega'` eussent ainsi été donnés par :
+
+:math:`\mathrm{Op.} : (18R_1 + 9R_2 + 19C_1 + 11C_3)` ; simplicité 57 ; exactitude 37 ; 9 droites, 11 cercles.
+
+Je n'ai pas fait ces simplifications parce qu'elles dérivent trop de l'esprit de la méthode que nous venons d'exposer pour croire qu'un géomètre, quelque habile qu'il soit, construisant une figure *comme tout le monde le fait jusqu'ici*, eût eu la pensée de les introduire ; mais, même ainsi simplifiée, la construction reste beaucoup trop compliquée.
+
+J'ai cité deux exemples qui me paraissent caractéristiques.
+
+*A duobus discete omnes.*
+
+Je crois que tout ce que nous venons d'exposer présente la Géométrographie comme un corps de doctrine à peu près complet en ce qui concerne la géométrie de la droite et du cercle telle que l'entendaient les Grecs, mais il reste deux applications à faire en détail au point de vue moderne :

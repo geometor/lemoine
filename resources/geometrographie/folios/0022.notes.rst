@@ -1,0 +1,9 @@
+Folio 0022 — Notes
+===================
+
+* **Printed page & running head**: ``6        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Marginalia**: Handwritten English pencil gloss ``length`` written directly above ``longueur`` in line 1 of Application VIII.
+* **Scan fidelity & typographical note**:
+  * In Remark 2°, the second bracketed formula is literally printed ``Op. : [[n + 2]C₁ + nC₃].`` with inner square brackets around ``n + 2`` (transcribed faithfully as printed; ``04_applications_viii_x/fr.rst`` silently normalized this to ``[(n + 2)C₁ + nC₃]``).
+  * In Application X, ``Op. : (2C₁ + 2C₃).`` is set on its own centered display line below the enunciation.
+* **Continuity**: Closes Part I (Applications VIII–X) cleanly at the bottom of p. 6.

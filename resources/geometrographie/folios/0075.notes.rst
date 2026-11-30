@@ -1,0 +1,9 @@
+Folio 0075 (p. 59) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``59`` (outer right).
+* **Printed anomalies preserved**:
+  - Under step ``5°``, the 1893 scan prints ``op. : 2R_1 + 2R_2 + 3C_1 + C_3).`` — missing the opening parenthesis ``(`` and printing ``2R_2`` instead of ``R_2`` (the grand total ``11R_2`` confirms ``R_2`` was intended); preserved verbatim from the 1893 scan.
+  - Latin adage printed ``*A duobus discete omnes.*`` (``discete`` for classical ``discite``), preserved verbatim.
+* **Apparatus**: ``:person:`Brocard <brocard>``` preserved from ``24_observations_diverses/fr.rst``.
+* **Continuity**: Continues Brocard's construction analysis from fol. ``0074`` (p. 58, step ``1°`` → ``2°``) and ends with ``au point de vue moderne :``, continuing directly onto fol. ``0076`` (p. 60, ``1° L'application à la géométrie descriptive...``).

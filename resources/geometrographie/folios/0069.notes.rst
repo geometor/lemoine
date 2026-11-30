@@ -1,0 +1,6 @@
+Folio 0069 (p. 53) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``53`` (outer right).
+* **Continuity**: Continues mid-sentence from fol. ``0068`` (p. 52, ``ainsi`` → ``sur certains détails...``) and ends mid-sentence with ``Dans une pareille``, continuing directly onto fol. ``0070`` (p. 54, ``théorie, l'on se trouvera...``).
+* **Layout & typography**: The two hypotheses (``Tous les cercles sont également faciles à tracer.`` / ``Toutes les droites sont également faciles à tracer.``) are printed as separate indented paragraphs without bullet markers in the 1893 scan (``24_observations_diverses/fr.rst`` added bullet dashes ``-``). Preserves ``œ`` ligature in ``*manœuvre*`` and italics in ``*si parva licet componere magnis*`` and ``*dans les deux cas*``.

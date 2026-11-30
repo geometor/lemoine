@@ -1,0 +1,6 @@
+Folio 0067 (p. 51) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``51`` (outer right).
+* **Continuity**: Continues *Problème LXIII (a)* directly from fol. ``0066`` (p. 50, ending ``qu'une fois la corde,``) through the end of construction *a)* of point :g:`W`.
+* **Typography & formulas**: Leader dots before ``op. : (...)`` are omitted in the RST transcription in keeping with ``23_brocard_steiner_nagel_liv_lxiii/fr.rst``; all inline variables (:math:`l_1, \dots, l_5`, :math:`\lambda_1, \lambda_2, \lambda_3`, :math:`\mu_1, \mu_2, \mu_3`), ``3°``, and total symbol ``Op. : (32R_1 + 16R_2 + 68C_1 + 32C_3)`` verified directly against the 1893 scan.

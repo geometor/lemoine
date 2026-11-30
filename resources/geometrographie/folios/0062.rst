@@ -1,0 +1,63 @@
+:folio: 0062
+:page: 46
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 46 (fol. 0062) — Problèmes LV (ω, ω'), LVI (Steiner) et LVII (Tarry)
+:language: fr
+:kind: body
+:status: ok
+
+**LV.** — *Placer les deux points de* BROCARD :math:`\omega` *et* :math:`\omega'`.
+
+Ayant fait les mêmes constructions que précédemment, je trace deux des
+droites :math:`A\omega'`, :math:`B\omega'`,
+:math:`C\omega'`, au moyen de deux des circonférences :g:`A(R)`, :g:`B(R)`, :g:`C(R)` et de la corde de l'arc (que j'ai dans le compas)
+intercepté sur l'une d'elles par l'angle de *Brocard* :math:`\mathrm{op.} : (4R_1 + 2R_2 + 2C_1 + 2C_3)`.
+
+J'ai donc placé les deux points de *Brocard*
+par une construction dont le symbole est :
+
+.. math::
+
+   \mathrm{Op.} : \left(12R_1 + 6R_2 + 12C_1 + 8C_3\right) ; \quad \text{simplicité } 38 ; \quad \text{exactitude } 24 ; \quad 6\text{ droites}, 8\text{ cercles}.
+
+Ce sont les constructions les plus simples pour obtenir les points de
+*Brocard*, ... jusqu'à ce qu'on en ait indiqué de plus simples, s'il y en a.
+
+**LVI.** — *Placer le point de* :person:`STEINER <steiner>`.
+
+Je me sers de la proposition suivante (*Mathesis*, 1889, p. 69, dans l'article
+qui est la reproduction traduite du chapitre
+de : *A Sequel to the first six books of the Euclide*, par M. J. :person:`CASEY <casey>`, 5e édition).
+
+*Des sommets* :g:`A, B, C`
+*du triangle comme centres avec des rayons respectifs* :math:`a, b, c`, *je décris des cercles qui se coupent deux à deux sur*
+*le cercle circonscrit en* :math:`A_1, B_1, C_1` ; :g:`BC` *et* :math:`B_1 C_1` *se coupent en* :math:`A_2` ; :math:`AA_2` *coupe le cercle circonscrit au point de* STEINER.
+
+Je trace :g:`A(BC)`, :g:`B(CA)`, :g:`C(AB)` qui se coupent deux à deux en :math:`A_1, B_1, C_1` :math:`\mathrm{op.} : (9C_1 + 3C_3)`.
+
+Je trace :math:`B_1 C_1` qui coupe :g:`BC` en :math:`A_2`, puis je trouve :math:`AA_2`, :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+Je trace :math:`C_1 A_1` qui coupe :g:`AC` en :math:`B_2`, puis je trace :math:`BB_2`, :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+:math:`AA_2` et :math:`EB_2` se coupent au point de *Steiner* qui est ainsi
+donné par le symbole :
+
+.. math::
+
+   \mathrm{Op.} : \left(8R_1 + 4R_2 + 9C_1 + 3C_3\right) ; \quad \text{simplicité } 24 ; \quad \text{exactitude } 17 ; \quad 4\text{ droites}, 3\text{ cercles}.
+
+**LVII.** — *Placer le point de* :person:`TARRY <tarry>`.
+
+Je trace le cercle circonscrit :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)`.
+Je trace le cercle :g:`A(BC)` qui coupe le cercle circonscrit en :math:`B_1` et :math:`C_1` :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je trace :math:`B_1 C_1` qui coupe :g:`BC` en :math:`A_2`, je trace :math:`AA_2`
+qui coupe le cercle circonscrit au point :g:`R` de *Steiner* :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+Je trace le diamètre :g:`RO` du cercle circonscrit :math:`\mathrm{op.} : (2R_1 + R_2)` ; l'extrémité opposée
+à :g:`R` est le point de *Tarry*.
+
+.. math::
+
+   \mathrm{Op.} : \left(10R_1 + 5R_2 + 8C_1 + 5C_3\right) ; \quad \text{simplicité } 28 ; \quad \text{exactitude } 18 ; \quad 5\text{ droites}, 5\text{ cercles}.

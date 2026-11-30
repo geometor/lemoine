@@ -21,3 +21,7 @@ The Five Elementary Operations & Coefficients S and E — Summary
   * Exactitude :math:`E = l_1 + m_1 + m_2` (lower :math:`E` = higher graphical precision)
   * Lines traced :math:`N_{\text{lines}} = l_2`, Circles traced :math:`N_{\text{circles}} = m_3`
 * **Circle Shorthand**: :math:`O(AB)` denotes the circle centered at :math:`O` with radius :math:`AB`; :math:`O(R)` denotes center :math:`O`, radius :math:`R`.
+
+.. picture:: /_static/figures/fig_elementary_operations.svg
+   :alt: Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3
+   :caption: Lemoine's five elementary operations: straightedge alignment and trace (2R₁ + R₂, S = 3) alongside circle notation O(AB) and locus-constrained transfer (2C₁ + C₂ + C₃, S = 4).

@@ -1,0 +1,56 @@
+:folio: 0045
+:page: 29
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/18_inversion_polarity_harmonic_xxxviii_xlvi
+:title: Problèmes XXXVIII et XXXIX (a) — Inversion et polaire
+:language: fr
+:kind: body
+:status: ok
+
+**XXXVIII.** — *Placer le point* :math:`A'` *réciproque du point donné* :math:`A` *par rapport à un cercle donné de rayon* :math:`R` *et de centre* :math:`O`.
+
+Deux cas à examiner :
+
+1° :math:`OA > \frac{R}{2}`.
+
+Je trace :math:`A(AO)` qui coupe :math:`O(R)` en :math:`B` et en :math:`C`.
+
+Je trace :math:`B(R)`, :math:`C(R)` qui se coupent en :math:`O` et en :math:`A`.
+
+:math:`A'` est le point cherché.
+
+:math:`\mathrm{Op.} : (5C_1 + 3C_3)` ; simplicité 8 ; exactitude 5 ; 3 cercles.
+
+2° :math:`OA < \frac{R}{2}`.
+
+Je trace :math:`OA` ; je trace :math:`A(R)` qui coupe :math:`O(R)` en :math:`B` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + C_3)`.
+
+Je trace :math:`B(R)` qui coupe :math:`O(R)` en :math:`D` et :math:`D'` ; je trace :math:`DD'` qui coupe :math:`OA` en :math:`A'` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + C_1 + C_3)`.
+
+En tout : :math:`\mathrm{op.} : (4R_1 + 2R_2 + 4C_1 + 2C_3)` ; simplicité 12 ; exactitude 8 ; 2 cercles, 2 droites.
+
+Ainsi, dans la recherche du symbole général d'une construction, c'est ce dernier symbole qu'il faudra adopter pour compter
+la recherche du réciproque d'un point :math:`A` par rapport à un cercle de rayon :math:`R`, s'il ne résulte pas des données générales que :math:`OA > \frac{R}{2}`.
+
+Voici une construction qui s'applique aussi quel que soit :math:`A`, mais elle est *un peu* plus compliquée.
+
+Je trace un cercle de centre :math:`A` coupant le cercle donné en :math:`B` et en :math:`C`.
+
+Je trace :math:`AB`, :math:`AC` qui coupent le cercle donné en :math:`B'` et en :math:`C'` . . . :math:`\mathrm{op.} : (4R_1 + 2R_2 + C_1 + C_3)`.
+
+Je trace :math:`B'C`, :math:`C'B` qui se coupent en :math:`A'` . . . :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+:math:`\mathrm{Op.} : (8R_1 + 4R_2 + C_1 + C_3)` ; simplicité 14 ; exactitude 9 ; 4 droites, 1 cercle.
+
+**XXXIX.** — *Tracer la polaire d'un point* :math:`A` *par rapport à une circonférence*
+*de centre* :math:`O` *et de rayon* :math:`R`.
+
+*a)* Par :math:`A` je mène deux droites quelconques : la première coupant la circonférence en :math:`B` et :math:`B'`,
+la seconde en :math:`C` et :math:`C'` . . . :math:`\mathrm{op.} : (2R_1 + 2R_2)`.
+
+Je trace :math:`B'C'` et :math:`BC` se coupant en :math:`D`, et :math:`BC'`, :math:`CB'` se coupant en :math:`E`.
+
+Je trace :math:`ED`, c'est la polaire cherchée.
+
+:math:`\mathrm{Op.} : (12R_1 + 7R_2)` ; simplicité 19 ; exactitude 12 ; 7 droites.

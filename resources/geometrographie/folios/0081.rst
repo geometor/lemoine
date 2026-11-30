@@ -1,0 +1,52 @@
+:folio: 0081
+:page: 65
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume
+:title: Page 65 (fol. 0081)
+:language: fr
+:kind: body
+:status: ok
+
+seconde que dans la première ; ce cas se présente, par exemple, dans le problème de M. :person:`d'Ocagne <docagne>`, problème dont nous venons de parler ; enfin notre méthode donne, en tous cas, un *critérium* spéculatif plus ou moins parfait dont nous avons déjà montré dans ce mémoire des résultats pratiques incontestables ; avant elle, il n'existait aucun critérium.
+
+RÉSUMÉ ANALYTIQUE PAR ORDRE DE MATIÈRES
+---------------------------------------
+
+- INTRODUCTION.
+- Exposition de la théorie de la *Simplicité* et de l'*Exactitude*.
+- Applications :
+- **I.** — Tracer une droite quelconque.
+- **II.** — Tracer une droite par un point donné.
+- **III.** — Tracer une droite par deux points donnés.
+- **IV.** — Tracer un cercle quelconque.
+- **V.** — Tracer un cercle quelconque dont le centre est donné.
+- **VI.** — Prendre avec le compas une longueur donnée.
+- **VII.** — Porter sur une ligne une longueur prise.
+- **VIII.** — Porter sur une ligne une longueur donnée.
+- **IX.** — Tracer un cercle passant par deux points :math:`A` et :math:`B`.
+- **X.** — Placer un point à égale distance de deux points donnés.
+- **XI.** — Par un point donné sur une droite, tracer une seconde droite qui fasse avec la première un angle égal à un angle donné.
+- **XII.** — Connaissant deux angles d'un triangle, construire le troisième.
+- **XIII.** — Construire un triangle, connaissant un côté et les deux angles adjacents.
+- **XIV.** — Construire un triangle, connaissant deux côtés et l'angle compris.
+- **XV.** — Construire un triangle, connaissant deux côtés et l'angle opposé à l'un d'eux.
+- **XVI.** — Construire un triangle, connaissant les trois côtés.
+- **XVII.** — Par un point pris hors d'une droite, mener une parallèle à cette droite.
+- **XVIII.** — Tracer une perpendiculaire en son milieu, à une droite limitée par deux points, et placer le milieu d'une longueur tracée.
+- **XVIII** *bis.* — Placer le point symétrique :math:`A'` d'un point :math:`A` par rapport à une droite donnée :math:`BC`.
+- **XIX.** — Décrire un cercle sur une droite donnée comme diamètre.
+- **XX.** — Tracer par un point :math:`C` une perpendiculaire à une droite :math:`AB`.
+- **XXI.** — Décrire une circonférence passant par trois points donnés.
+- **XXII.** — Diviser un angle donné en deux parties égales.
+- **XXIII.** — Diviser un arc donné en deux parties égales.
+- **XXIV.** — Tracer la bissectrice de l'angle formé par deux droites qu'on ne peut prolonger jusqu'à leur intersection.
+- **XXV.** — Tracer par un point :math:`A` d'une circonférence une tangente à cette circonférence.
+- **XXVI.** — Tracer d'un point extérieur les deux tangentes à une circonférence de centre :math:`O`.
+- **XXVII.** — Inscrire un cercle dans un triangle donné.
+- **XXVIII.** — Construire sur une droite donnée un segment capable d'un angle donné.
+- **XXIX.** — Construire les tangentes communes à deux cercles donnés.
+- **XXX.** — Construire une droite qui soit :math:`n` fois une longueur donnée.
+- **XXXI.** — Construire une droite qui soit la :math:`n^{\text{ième}}` partie d'une longueur donnée.
+- **XXXII.** — Diviser une droite en :math:`p` parties proportionnelles à des droites données.
+- **XXXIII.** — Construire la quatrième proportionnelle à trois droites données.

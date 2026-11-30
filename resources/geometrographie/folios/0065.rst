@@ -1,0 +1,59 @@
+:folio: 0065
+:page: 49
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 49 (fol. 0065) — Problèmes LXI (point de Nagel) et LXII (point Φ)
+:language: fr
+:kind: body
+:status: ok
+
+**LXI.** — *Placer le point de* :person:`NAGEL <nagel>` : :math:`\frac{p - a}{a}`, *etc.*
+
+Soit :math:`a > b > c`.
+
+Je trace :g:`A(a)` qui coupe :g:`AC` en :math:`\beta` dans le sens :g:`AC` et :g:`AB` en :math:`\gamma`
+dans le sens :g:`AB` :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je trace :math:`C(C\beta)` qui coupe :g:`CB` en :math:`\beta_1` dans le sens :g:`CB` et :math:`B(B\gamma)` qui coupe :g:`BC`
+en :math:`\gamma_1` dans le sens :g:`BC` :math:`\mathrm{op.} : (4C_1 + 2C_3)`.
+
+Je trace :math:`\beta\beta_1` et :math:`\gamma\gamma_1` qui se coupent en point de *Nagel*, :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+.. math::
+
+   \mathrm{Op.} : \left(4R_1 + 2R_2 + 7C_1 + 3C_3\right) ; \quad \text{simplicité } 16 ; \quad \text{exactitude } 11 ; \quad 2\text{ droites}, 3\text{ cercles}.
+
+On vérifie facilement cette construction du point de *Nagel*, parce que les équations de :math:`\beta\beta_1` et de :math:`\gamma\gamma_1` sont respectivement :
+
+.. math::
+
+   \begin{aligned}
+   a^2 x - b^2 y + cz(a - b) &= 0, \\
+   -a^2 x + by(c - a) + c^2 z &= 0,
+   \end{aligned}
+
+droites qui se coupent au point de *Nagel*.
+
+On placerait par une construction analogue déduite de la précédente par
+*transformation continue* en :g:`A`, en :g:`B` et en :g:`C`, les transformés continus : :math:`-\frac{p}{a}`, :math:`\frac{p - c}{b}`, :math:`\frac{p - b}{c}` ; etc., du point de *Nagel*.
+
+**LXII.** — *Placer le point* :math:`\Phi` : :math:`\frac{a^2 b^2 + a^2 c^2 - b^2 c^2}{a}`, *etc.*
+
+Nous avons fréquemment rencontré ce point (voir *J. E.*, 1883, problème VII, p. 243 ;
+*A. F.*, Congrès de Grenoble, 1885, § 2, p. 28 ; *A. F.*, Congrès de Toulouse, § 2, 3, 4°, p. 23, etc.) ;
+c'est aussi, comme nous l'avons montré, le centre radical des trois cercles de :person:`Neuberg <neuberg>`. :math:`\Phi` est le point où
+se coupent les deux brocardiennes de la droite de *Lemoine* par rapport à la droite de l'infini.
+
+Nous le construirons en partant de la propriété suivante :
+
+*Si* :g:`A'` *est la symétrique de* :g:`A` *par rapport au milieu*
+*de* :g:`BC`, :math:`A_1` *le pied de la symédiane partant de* :g:`A`, :math:`A' A_1` *passe en* :math:`\Phi`.
+
+Je place :g:`A'` et :g:`C'` comme il suit :
+Je prends :g:`AC` ; je trace la parallèle à :g:`AC` menée par :g:`B` en traçant un losange dont le côté ait pour
+longueur :g:`AC`, qui s'appuie sur la droite :g:`AC`, en ayant un sommet en :g:`B`, les points :g:`A'` et :g:`C'` sont ainsi
+placés par les intersections de cette parallèle et du cercle :g:`B(AC)` qui a servi à la tracer :math:`\mathrm{op.} : (2R_1 + R_2 + 5C_1 + 3C_3)`.
+
+Ceci exige que j'aie choisi pour :g:`B` un sommet tel que :g:`AC` soit plus grand que la hauteur partant de :g:`B`.
+Au moyen des cercles :g:`C(CC')`, :g:`A(AA')`, je

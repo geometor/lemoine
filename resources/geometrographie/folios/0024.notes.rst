@@ -1,0 +1,9 @@
+Folio 0024 — Notes
+===================
+
+* **Printed page & running head**: ``8        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Scan fidelity**:
+  * In Problem XIII, line 4 prints ``Je trace o(BC) o'(BC) C(BC)`` without commas between the three circle notations (``05_angles_and_triangles/fr.rst`` added commas).
+  * In Problem XIV, line 3 prints unaccented capital ``A partir d'un point A quelconque...``.
+* **Cross-folio footnote continuation**: The bottom half of p. 8 carries the continuation of footnote ``(***)`` from folio ``0023`` (p. 7), beginning mid-phrase ``simplifiant s'il y a lieu...`` and ending ``...construire les pôles, etc.`` (placed here beneath a horizontal rule and rubric rather than an unreferenced ``.. [#...]`` directive so standalone folio RST compiles cleanly without Docutils warnings).
+* **Continuity**: Problem XIV continues onto folio ``0025`` (p. 9, ``Je trace o(AC)...``).

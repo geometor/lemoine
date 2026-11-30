@@ -1,0 +1,8 @@
+Folio 0057 — Page 41 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        41``.
+- **Verification against scan**:
+  - Paragraph indentation verified: ``Je trace A_1 \alpha_1...`` begins a new paragraph while ``Les trois lignes...`` follows inline in the same paragraph.
+  - Both ``Symbole de l'opération totale : op. : (...)`` and ``Nous trouvions pour symbole : op. : (...)`` are inline paragraphs with lowercase ``op.`` as printed in 1893.
+- **Continuity**: Continues the broken sentence from folio ``0056`` (``décrivant des sommets...``); ends mid-sentence (``en C à CA et``), continuing directly onto folio ``0058`` (p. 42, ``à CB ...``).

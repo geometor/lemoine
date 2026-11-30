@@ -1,0 +1,7 @@
+Folio 0050 — Page 34 (1893)
+==============================
+
+- **Running header**: ``34        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+- **Plate**: ``0050.g1`` (FIG. 9) placed alongside the Catalan square construction (Problem XLVII); both archival bitmap ``0050.g1.png`` and calibrated SVG ``0050.g1.svg`` are paired via ``.. container:: lemoine-plate-pair``.
+- **Typography & orthography**: Preserves 1893 orthography (*critérium*, *On les a cru simples*) and inline boldface simplicity/exactitude numerals as plain numerals matching the codex track.
+- **Continuity**: Begins a new paragraph continuing the transition from Part III; ends mid-sentence (``en grandeur et en``), continuing directly onto folio ``0051`` (p. 35, ``position ; ...``).

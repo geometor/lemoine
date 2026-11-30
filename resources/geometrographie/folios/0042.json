@@ -1,0 +1,17 @@
+{
+  "folio": "0042",
+  "page": "26",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0042.g1.png",
+      "svg_file": "0042.g1.svg",
+      "type": "diagram",
+      "size": [
+        658,
+        658
+      ],
+      "caption": "FIG. 6 — Fac-similé d'archives (Paris 1893, fol. 0042, p. 26) : moyenne proportionnelle par corde CB et droite KA."
+    }
+  ]
+}

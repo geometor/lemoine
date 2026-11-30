@@ -1,0 +1,59 @@
+:folio: 0042
+:page: 26
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv
+:title: Problème XXXV (suite) — Constructions d, d₁ et Figure 6
+:language: fr
+:kind: body
+:status: ok
+
+M. *Gouzy* l'indique, est : :math:`\mathrm{op.} : (R_2 + 8C_1 + C_2 + 5C_3)`,
+ce qui est la moitié de ce que serait l'opération classique exécutée, comme on le fait ordinairement, sans les simplifications
+que nous avons faites, suggérées par l'idée systématique de simplification. On n'avait du reste aucun critérium positif de
+la simplicité ; depuis quelques années on a signalé cette construction dans les journaux de l'enseignement et quelques professeurs
+l'ont indiquée dans leurs cours, toutefois sans dire qu'elle devait *remplacer* les constructions :math:`a` et :math:`b`.
+
+Je ne suis pas familiarisé avec les méthodes de la statique graphique, mais je crois que la théorie
+de la Simplicité et de l'Exactitude des constructions y trouvera une large application. (C'est aussi la construction de M. *Gouzy*
+qui se trouve indiquée dans les *Leçons de Statique graphique* de M. A. *Favaro*, traduction *Terrier*, deuxième partie, p. 68, 1885.)
+
+Voici deux autres solutions simples — moins simples cependant que :math:`c` ou :math:`c_1` — du même problème :
+
+*d)* Je trace (*fig. 6*) un cercle quelconque d'un rayon :g:`OB` tel que :math:`OB > \frac{M}{2}`
+et j'y trace la corde :g:`BC` égale à :math:`M` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + C_2 + 2C_3)`.
+
+Sur :g:`BC` je prends :math:`BK = N` ; :g:`K` étant entre :g:`B` et :g:`C` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+De :g:`K` j'abaisse une perpendiculaire sur :g:`OB`, sans que :g:`OB` soit tracé, en me servant du cercle :g:`B(N)`
+déjà tracé pour avoir :g:`K` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + C_3)`.
+
+Cette perpendiculaire coupe en :g:`A` le cercle :g:`O(OB)`.
+
+:g:`AB` est la moyenne proportionnelle cherchée.
+
+:math:`\mathrm{Op.} : (4R_1 + 2R_2 + 7C_1 + C_2 + 4C_3)` ; simplicité 18 ; exactitude 12 ; 2 droites, 4 cercles.
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0042.g1.png
+      :alt: Gravure originale FIG. 6 (1893, fol. 0042) du Problème XXXV(d) : moyenne proportionnelle AB = sqrt(MN)
+      :caption: FIG. 6 — Fac-similé d'archives (Paris 1893, fol. 0042, p. 26) : moyenne proportionnelle par corde CB et droite KA.
+
+   .. picture:: 0042.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 6 (Problème XXXV(d))
+      :caption: FIG. 6 — Vectorisation calibrée : cercle O(OB), arcs B(N) et O(OK), droite KA ⊥ OB et corde AB = √(MN).
+
+*d*\ :sub:`1`) On peut aussi tracer :math:`BK = N` comme corde d'un cercle de rayon suffisant et de centre :math:`O` quelconque . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 2C_3)`.
+
+Puis prendre :math:`BC = M` ; :math:`C` étant sur :math:`BK` dans le sens :math:`BK` . . . :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Puis de :math:`C` abaisser, sans tracer :math:`OB`,
+une perpendiculaire sur :math:`OB` qui coupe le cercle :math:`O(OB)` en :math:`A` . . . :math:`\mathrm{op.} : 2R_1 + R_2 + 2C_1 + C_3`.
+
+:math:`AB` est la droite cherchée
+parce que les deux triangles :math:`BCA`, :math:`BKA` sont semblables et ont le côté :math:`BA` commun.
+
+*d*) et *d*\ :sub:`1`) ont le même symbole.
+
+*e)* Je signalerai encore la construction élégante que vient d'indiquer M. *Léon Colette* (*Mathesis*, p. 192, 1892).

@@ -1,0 +1,17 @@
+{
+  "folio": "0032",
+  "page": "16",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0032.g1.png",
+      "svg_file": "0032.g1.svg",
+      "type": "diagram",
+      "size": [
+        853,
+        698
+      ],
+      "caption": "FIG. 2 — Fac-similé d'archives (Paris 1893, fol. 0032, p. 16) : segment capable sur la corde AB."
+    }
+  ]
+}

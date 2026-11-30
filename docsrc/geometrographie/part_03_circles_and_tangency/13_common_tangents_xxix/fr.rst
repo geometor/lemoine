@@ -9,8 +9,6 @@
 Problème XXIX : Tangentes communes à deux cercles
 =================================================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (Texte français de référence, pp. 16–19, fols. ``0032–0035``)
-
 .. folio:: 0032
    :page: p. 16
 
@@ -19,12 +17,7 @@ Problème XXIX : Tangentes communes à deux cercles
 PREMIÈRE MÉTHODE
 ----------------
 
-*Premier cas.* — *Les deux circonférences sont extérieures* [*]_ , il y a quatre tangentes communes ;
-soit :g:`O` la plus grande des deux circonférences.
-
-.. [*] Pour éviter les erreurs et faciliter la formation du symbole
-   d'une opération, j'écris ordinairement, de la façon dont je le fais dans cette première méthode,
-   les symboles des opérations composantes.
+*Premier cas.* — *Les deux circonférences sont extérieures* [#f_0032_1]_, il y a quatre tangentes communes ; soit :g:`O` la plus grande des deux circonférences.
 
 .. folio:: 0033
    :page: p. 17
@@ -104,8 +97,7 @@ soit :g:`O` la plus grande des deux circonférences.
 
 :math:`\mathrm{Op.} : (24R_1 + 12R_2 + 13C_1 + 8C_3)` ; simplicité 57 ; exactitude 37 ; 12 droites, 8 cercles.
 
-Si l'on n'a à tracer que les deux tangentes communes
-extérieures ou les deux intérieures, on aura seulement :
+Si l'on n'a à tracer que les deux tangentes communes extérieures ou les deux intérieures, on aura seulement :
 
 :math:`\mathrm{Op.} : (12R_1 + 6R_2 + 10C_1 + 6C_3)` ; simplicité 34 ; exactitude 22 ; 6 droites, 6 cercles.
 
@@ -121,9 +113,7 @@ On trouve :
 
 :math:`\mathrm{Op.} : (16R_1 + 8R_2 + 12C_1 + 8C_3)` ; simplicité 44 ; exactitude 28 ; 8 droites, 8 cercles.
 
-Remarquons qu'il faut placer :g:`B''` en même temps que
-l'on place :g:`B'` parce que :g:`B'` et :g:`B''` serviront alors pour mener la perpendiculaire en :g:`A`
-et :g:`OA` qui est une des tangentes.
+Remarquons qu'il faut placer :g:`B''` en même temps que l'on place :g:`B'` parce que :g:`B'` et :g:`B''` serviront alors pour mener la perpendiculaire en :g:`A` et :g:`OA` qui est une des tangentes.
 
 *Quatrième cas.* — *Les circonférences se touchent intérieurement.*
 
@@ -202,3 +192,7 @@ En employant la deuxième construction :
 :math:`\mathrm{Op.} : (14R_1 + 7R_2 + 12C_1 + 8C_3)` ; simplicité 41 ; exactitude 26 ; 7 droites, 8 cercles.
 
 *Quatrième cas.* — *Les deux circonférences se touchent intérieurement* ; comme dans la première méthode.
+
+----
+
+.. [#f_0032_1] Pour éviter les erreurs et faciliter la formation du symbole d'une opération, j'écris ordinairement, de la façon dont je le fais dans cette première méthode, les symboles des opérations composantes.

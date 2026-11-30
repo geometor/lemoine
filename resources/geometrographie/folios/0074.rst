@@ -1,0 +1,37 @@
+:folio: 0074
+:page: 58
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/24_observations_diverses
+:title: Page 58 (fol. 0074)
+:language: fr
+:kind: body
+:status: ok
+
+3° Prendre les deux milieux de la distance qui sépare les points de contact ;
+
+4° Enfin, joindre ces deux milieux.
+
+Ce qui, en prenant la construction XIX, première méthode (la plus simple dans ce cas), et en conduisant toute la construction économiquement, suivant nos principes, donne :
+
+:math:`\mathrm{Op.} : (18R_1 + 9R_2 + 19C_1 + 12C_3)` ; simplicité 58 (soit 58 opérations élémentaires) ; exactitude 37 ; 9 droites, 12 cercles.
+
+Et la méthode que nous avons employée (construction XLI), pour tracer l'axe radical n'exige que :
+
+:math:`\mathrm{Op.} : (10R_1 + 5R_2 + 2C_3)` ; simplicité 17 (soit 17 opérations élémentaires) ; exactitude 10 ; 5 droites, 3 cercles.
+
+Elle est plus de trois fois plus simple à tracer.
+
+Il est évident que ces considérations ne seront qu'un jeu pour les géomètres, dès que leur attention sera portée sur ce point ; ainsi, ayant fait voir à M. :person:`Mannheim <mannheim>`, dans la suite de notre causerie, que la construction qu'il avait citée, *à première vue*, comme simple était fort compliquée, je fus amené à dire : « Eh bien ! quel est, à votre avis, la construction la plus simple du point de *Lemoine* ? » Il ne répondit plus sur-le-champ comme la première fois, mais il m'envoya, dès le lendemain matin, une construction du point de *Lemoine* qui était la même que celle que je regardais comme la plus simple et que je donne ici (construction LII).
+
+Voici le second fait que je veux citer.
+
+En rédigeant le texte relatif à la construction LV de ce mémoire, pour placer les :term:`points de Brocard <points-de-brocard>`, j'eus l'idée d'écrire à mon ami M. :person:`Brocard <brocard>` en lui demandant de m'envoyer celle des constructions de ces points qu'il croyait la plus simple, afin de la comparer avec celle que ma méthode m'avait fait choisir.
+
+Je copie le passage y relatif de sa réponse.
+
+« Pour la détermination des points :math:`\omega, \omega'`, il me semble que la construction la plus rapide est la suivante, réduite au minimum de lignes. Soit :math:`ABC` le triangle ; tracer le cercle circonscrit ; tracer les trois tangentes :math:`BC'`, :math:`CB'`, :math:`C'AB'` ; joindre :math:`BB'`, :math:`CC'` qui se coupent au point :math:`K` de *Lemoine*. Décrire le cercle :math:`Z` qui a pour diamètre la droite :math:`OK` (:math:`O` centre du cercle circonscrit) ; mener par :math:`A` la droite :math:`EAD` parallèle à :math:`BC` ; elle coupe :math:`BC'` en :math:`E`, :math:`CB'` en :math:`D` ; joindre :math:`DB`, :math:`EC` qui se coupent en :math:`A_1` sur le cercle :math:`Z` ; les secondes intersections de ces droites :math:`DB`, :math:`EC` avec :math:`Z` sont les points :math:`\omega` et :math:`\omega'`. »
+
+Analysons cette construction en l'exécutant à la lettre, mais en prenant cependant les constructions *réduites* de ce mémoire.
+
+1° Je trace le cercle circonscrit (voir construction XXI) : :math:`\mathrm{op.} : (4R_1 + 2R_2 + 5C_1 + 4C_3)`.

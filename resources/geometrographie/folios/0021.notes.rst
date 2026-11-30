@@ -1,0 +1,8 @@
+Folio 0021 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        5``.
+* **Multi-unit split**: ``.. unit-break:: geometrographie/part_01_operations/03_applications_i_vii`` placed immediately before the ``APPLICATIONS`` heading, dividing ``02_five_operations`` (top two paragraphs) from ``03_applications_i_vii`` (Applications I–VII).
+* **Printed footnote**: ``[#f_0021_1]`` (printed ``(*)``) spans three paragraphs at the foot of p. 5, anchored after ``l'autre en B`` in Application VI (period follows ``(*)``).
+* **Typography**: Confirmed italicization of ``*un point une*`` in paragraph 1 of the footnote (in ``03_applications_i_vii/fr.rst`` each word was italicized separately; in the 1893 scan ``un point une`` is a single continuous italic span), and centered display line for ``Op. : (C₂ + C₃) ou op. : (C₁ + C₃).`` under Application VII.
+* **Continuity**: Both the main text (Application VII) and the footnote complete cleanly at the bottom of p. 5.

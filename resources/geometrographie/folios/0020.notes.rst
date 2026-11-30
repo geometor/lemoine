@@ -1,0 +1,6 @@
+Folio 0020 — Notes
+===================
+
+* **Printed page & running head**: ``4        ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES``.
+* **Continuity**: Continues mid-sentence from folio ``0019`` (``cette`` → ``division ;...``) and ends at a complete sentence (``...de comparaison.``) before folio ``0021``.
+* **Discrepancy fixed against scan**: In the final sentence, ``Si j'emploie l'expression mesure,`` prints ``mesure`` in upright roman, not italic (whereas ``02_five_operations/fr.rst`` italicized ``*mesure*``).

@@ -1,0 +1,50 @@
+:folio: 0034
+:page: 18
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix
+:title: Problème XXIX — Deuxième méthode et Figure 3
+:language: fr
+:kind: body
+:status: ok
+
+:math:`\mathrm{Op.} : (6R_1 + 3R_2 + C_1 + C_2)` ; simplicité 11 ; exactitude 7 ; 3 droites, 1 cercle.
+
+DEUXIÈME MÉTHODE
+----------------
+
+*Premier cas.* — *Les deux circonférences sont extérieures l'une à l'autre (fig. 3).*
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0034.g1.png
+      :alt: Gravure originale FIG. 3 (1893, fol. 0034) du Problème XXIX : centres de similitude V et V1
+      :caption: FIG. 3 — Fac-similé d'archives (Paris 1893, fol. 0034, p. 18) : centres de similitude V et V₁ de deux cercles.
+
+   .. picture:: 0034.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 3 (Problème XXIX, centres de similitude V et V1)
+      :caption: FIG. 3 — Vectorisation calibrée : arcs de 60° déterminant les rayons parallèles et les centres d'homothétie V, V₁.
+
+Je trace :g:`OO'` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Aux notations de la première méthode, j'ajoute celles-ci :
+
+J'appelle :g:`A₁` et :g:`A'₁` les seconds points d'intersection de :g:`OO'` avec les deux circonférences :g:`O` et :g:`O'`.
+
+Je prends sur le cercle :g:`O` les points :g:`α` et :g:`α₁` tels que :math:`AO = A\alpha = A_1\alpha_1` . . . :math:`\mathrm{op.} : (2C_1 + C_3)`.
+
+:g:`α` et :g:`α₁` sont placés de part et d'autre de :g:`OO'` ; je prends sur le cercle :g:`O'` un point :g:`α'`
+du même côté de :g:`OO'` que :g:`α` et tel que :math:`A'_1 O' = A'_1 \alpha'` ; je trace :g:`αα'` qui coupe :g:`OO'` en :g:`V`
+et :g:`α₁α'` qui coupe :g:`OO'` en :g:`V₁` . . . :math:`\mathrm{op.}' : (4R_1 + 2R_2 + 2C_1 + C_3)`.
+
+Il me suffit maintenant de mener de :g:`V` et de :g:`V₁`
+les tangentes soit à :g:`O`, soit à :g:`O'` au moyen de l'une des deux solutions indiquées par la construction XXVI,
+et de remarquer qu'il faut en diminuer les symboles de :math:`\mathrm{op.} : (R_1 + R_2)`, puisque nous pouvons nous servir
+dans la première, comme diamètre quelconque du diamètre :g:`OO'` déjà tracé, et dans la seconde également
+de :g:`OO'` comme de la sécante quelconque qu'il faut mener ; en adoptant la première construction, on a :
+
+:math:`\mathrm{Op.} : (14R_1 + 7R_2 + 18C_1 + 8C_3)` ; simplicité 48 ; exactitude 32 ; 7 droites, 8 cercles.
+
+En adoptant la seconde :
+
+:math:`\mathrm{Op.} : (14R_1 + 7R_2 + 16C_1 + 10C_3)` ; simplicité 48 ; exactitude 30 ; 7 droites, 10 cercles.

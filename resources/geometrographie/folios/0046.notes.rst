@@ -1,0 +1,6 @@
+Folio 0046 (p. 30) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``30`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Continues **XXXIX** from fol. ``0045`` (p. 29) with *b)* and *c)*, introduces **XL**, and closes at the heading/condition of **XL(2°)** before continuing onto fol. ``0047`` (p. 31).
+- **Scan details**: All formulas, italics (*générale*, *Mathesis*, *particulières*, *non générale*), and leader-dot alignments match the 1893 print cleanly.

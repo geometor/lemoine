@@ -1,0 +1,9 @@
+Folio 0048 (p. 32) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``32`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Completes **XLII(c–e)** from fol. ``0047`` (p. 31), presents **XLIII** in full, and opens **XLIV** before breaking onto fol. ``0049`` (p. 33).
+- **Printed footnote**: ``(*)`` at the bottom of p. 32 (``.. [#f_0048_1]``), acknowledging prior treatment at the 1888 Oran Congress (p. 92, XXXI) and *Bull. Soc. math. de France*, t. XVI (1887–88, p. 163), and thanking M. :person:`G. Tarry <tarry>` for many simplifications.
+- **Scan printer errors emended/noted**:
+  - In **XLIII**, line 2 (``Je prends OB = y``) has a clipped closing parenthesis in the scan; line 3 (``Je décris A(y)``) prints a foul-case ``(C_3 + C_3),`` instead of ``(C_1 + C_3).`` — emended to ``(C_1 + C_3).`` in accordance with the total ``(10C_1 + 4C_3)`` and ``fr.rst``.
+  - Preserves ``:person:`G. Tarry <tarry>``` apparatus role from ``fr.rst``.

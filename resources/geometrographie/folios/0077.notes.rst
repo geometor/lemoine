@@ -1,0 +1,7 @@
+Folio 0077 (p. 61) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``61`` (outer right).
+* **Printed footnote**: ``(*)`` on ``puisqu'ils ne faisaient pas d'épures`` citing M. *Choisy* on Greek architectural practice (``spécialement occupé`` without ``-s`` preserved verbatim).
+* **Apparatus**: ``:person:`d'Ocagne <docagne>``` preserved from ``25_note_complementaire_and_resume/fr.rst``.
+* **Continuity**: Continues italicized phrase from fol. ``0076`` (p. 60, ``*à côté de la solution*`` → ``*spéculative* d'une question...``) and ends mid-word inside italics (``*Géomé-*``), continuing directly onto fol. ``0078`` (p. 62, ``*trographie* n'est pas née...``) for clean hyphen healing by ``folio_assemble``.

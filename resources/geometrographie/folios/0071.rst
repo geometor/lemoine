@@ -1,0 +1,35 @@
+:folio: 0071
+:page: 55
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/24_observations_diverses
+:title: Page 55 (fol. 0071)
+:language: fr
+:kind: body
+:status: ok
+
+:math:`R_2`, etc. comme inconnues, des équations qui permettraient de déterminer leurs rapports de durée ; mais en y réfléchissant un peu, l'on voit que l'on n'aurait ainsi que des valeurs s'appliquant aux circonstances particulières des épures adoptées pour faire cette expérience, et nullement à la pratique générale ; la chose peut avoir cependant un intérêt de curiosité, quoique nous ne fassions pas intervenir directement le temps dans *l'art de la construction géométrique*, et nous avons le projet de la mettre à exécution, si nous trouvons des circonstances favorables pour cela.
+
+J'ai déjà dit que les géomètres n'avaient jusqu'ici cherché que la simplicité spéculative du raisonnement et de l'expression, qu'ils n'ont pas paru soupçonner que la simplicité de la construction réelle était tout autre.
+
+Cela vient évidemment de ce que les géomètres construisent peu en général, et *l'art de la construction* n'a pas eu jusqu'ici de place dans la géométrie : 1° parce que les géomètres spéculatifs ne s'en sont jamais occupé ; 2° parce que les dessinateurs de profession n'ont en général que très peu besoin de ces subtilités dans les constructions usuelles de leur métier ; qu'ils doivent avoir l'esprit plus appliqué à la pratique proprement dite qu'à des recherches théoriques (cependant utilisables par eux et qu'ils ont adopté, sans examen et tout naturellement, les constructions indiquées de tout temps par les géomètres dans les livres didactiques qu'ils ont entre les mains.
+
+Il n'est point surprenant que la simplicité du raisonnement spéculatif ne corresponde pas *très fréquemment* à la simplicité de la construction :
+
+1° Parce que le lexique géométrique permet de condenser souvent en un mot des opérations très complexes ;
+
+2° Parce que le raisonnement est libre de toute entrave, tandis que la construction est assujettie à se servir de certains instruments déterminés, la règle et le compas [#f_0071_1]_, au moyen desquels il faut que tout s'exécute.
+
+Lorsque l'idée nous est venue de nous occuper de ces questions, nous avions songé d'abord à une autre représentation des constructions, dont nous allons dire quelques mots.
+
+Avec une règle on ne peut faire autre chose, pour une construction, que :
+
+- Tracer une droite quelconque : :math:`\mathrm{op.} : (\rho_1)` ;
+- Tracer une droite passant par un point donné : :math:`\mathrm{op.} : (\rho_2)` ;
+- Tracer une droite passant par deux points donnés : :math:`\mathrm{op.} : (\rho_3)` ,
+
+Et, avec un compas, que : prendre entre les branches du compas la distance de deux points : :math:`\mathrm{op.} : (\gamma_1)`.
+
+Reporter cette distance sur une ligne donnée :
+
+.. [#f_0071_1] Nous n'avons pas considéré ici l':term:`équerre <equerre>` parce qu'on ne l'emploie pas dans les constructions qui doivent être très exactes ; mais, ainsi que nous l'avons montré (*A. F.*, 1888, Congrès d'Oran, p. 9 et ailleurs), il est facile d'évaluer le symbole des opérations où l'on emploierait cet instrument.

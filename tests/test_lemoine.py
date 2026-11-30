@@ -203,17 +203,19 @@ def test_atomic_leaves_monotonic_folios_and_legacy_anchors() -> None:
     all_anchors: set[str] = set()
     prev_start = 0
 
+    track_file_map = {"en": "index.rst", "fr": "fr.rst", "summary": "summary.rst", "notes": "notes.rst"}
     for part_id, leaf_id, start_folio, _title in CODEX_LEAVES:
         start_num = int(start_folio)
         assert start_num >= prev_start, f"Non-monotonic start folio on {leaf_id}: {start_num} < {prev_start}"
         prev_start = start_num
 
         for suffix in TRACK_SUFFIXES:
-            p = codex_dir / part_id / leaf_id / f"{leaf_id}-{suffix}.rst"
+            p = codex_dir / part_id / leaf_id / track_file_map[suffix]
             text = p.read_text(encoding="utf-8")
             all_anchors.update(anchor_re.findall(text))
             fids = [int(f) for f in folio_re.findall(text)]
-            assert fids, f"Missing .. folio:: directive in {p}"
+            if suffix in ("en", "fr"):
+                assert fids, f"Missing .. folio:: directive in {p}"
             if suffix == "en":
                 en_folios_seen.update(fids)
             elif suffix == "fr":

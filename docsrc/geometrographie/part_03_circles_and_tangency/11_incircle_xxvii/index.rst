@@ -60,7 +60,3 @@ If one wishes to draw all four tangent circles, it is better to begin with the t
 One has:
 
 :math:`\mathrm{Op.} : (18R_1 + 9R_2 + 26C_1 + 13C_3)` ; simplicity 66 ; exactitude 44 ; 9 straight lines, 13 circles.
-
-.. picture:: /_static/figures/fig_incircle_lemoine.svg
-   :alt: Explanatory diagram comparing the S = 23 incircle synthesis with the classical S = 30 construction
-   :caption: Companion explanatory diagram: Incenter X(1) and incircle contact radius ID compared against the classical 10-circle textbook method (S = 30 vs. S = 23).

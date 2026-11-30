@@ -1,0 +1,9 @@
+Folio 0036 (p. 20) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``20`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Completes **XXXI** from fol. ``0035`` (p. 19) and presents **XXXII** in full, ending cleanly at the bottom of p. 20 before **XXXIII** on fol. ``0037`` (p. 21).
+- **Printed footnote**: ``(*)`` at the bottom of p. 20 (transcribed as ``.. [#f_0036_1]``), discussing single- vs. multi-compass economy (``2C₁`` per avoided radius reset), execution order vs. deductive proof order, and the distinction between conceptual simplicity and *l'art de la construction géométrique* (Géométrographie).
+- **Scan details**:
+  - ``REMARQUE.`` is printed in small caps in both occurrences.
+  - In **XXXI**, Lemoine prints ``exactitude n + 10`` alongside ``11C_1`` and ``2R_1`` (noting parenthetically the exclusion of the penultimate ``C_3`` on ``OL``).

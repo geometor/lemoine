@@ -1,0 +1,47 @@
+:folio: 0027
+:page: 11
+:book: La Géométrographie (1893)
+:section: part_02_fundamental_constructions
+:unit: geometrographie/part_02_fundamental_constructions/08_diameter_perpendiculars_xix_xx
+:title: Page 11 (fol. 0027)
+:language: fr
+:kind: body
+:status: ok
+
+*Autre méthode.*
+
+*b*) :g:`B` étant un point quelconque de :g:`AB` je décris :g:`B(BC)` qui coupe :g:`AB` en :g:`A` . . . :math:`\mathrm{op.} : (C_2 + C_1 + C_3)`.
+
+Je prends :g:`AC` et je décris :g:`A(AC)` qui coupe :g:`B(BC)` en :g:`C'`, je trace :g:`CC'` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + C_3)`.
+
+Symbole total : :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + C_2 + 2C_3)` ; simplicité 9 ; exactitude 6 ; 1 droite, 2 cercles.
+
+2° Le point :g:`C` est sur :g:`AB`.
+
+*Méthode classique.*
+
+*a*) Même symbole et mêmes opérations élémentaires que si :g:`C` est hors de la droite ; la méthode suivante est un peu plus simple.
+
+*b*) Je place une pointe en un point arbitraire quelconque :g:`O` hors de :g:`AB` ; je place l'autre pointe en :g:`C` et je décris la circonférence :g:`O(OC)` qui coupe aussi :g:`AB` en :g:`A` ; je trace :g:`AO` qui coupe :g:`O(OC)` en :g:`C'` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + C_1 + C_3)`.
+
+Je trace :g:`C'C` . . . :math:`\mathrm{op.} : (2R_1 + R_2)`.
+
+Symbole : :math:`\mathrm{op.} : (4R_1 + 2R_2 + C_1 + C_3)` ; simplicité 8 ; exactitude 5 ; 2 droites, 1 cercle.
+
+REMARQUE. — Cette méthode *b* que l'on donne classiquement pour le cas où la droite :g:`AB` ne peut être prolongée au delà de :g:`A` est plus simple que la méthode *a* générale classique, donnée lorsque :g:`C` est quelconque sur :g:`AB` ; *b* doit donc être toujours employée et il n'y a pas à séparer le cas où :g:`C` tombe en :g:`A`, :g:`A` étant l'extrémité de :g:`AB` lorsque cette position est imposée par les dimensions de l'épure.
+
+Si l'on veut *élever une perpendiculaire quelconque* à :g:`AB`, on a alors :
+
+Symbole : :math:`\mathrm{op.} : (4R_1 + 2R_2 + C_3)` ; simplicité 7 ; exactitude 4 ; 2 droites, 1 cercle.
+
+On peut aussi, par :g:`A` et :g:`B`, points quelconques de :g:`AB`, tracer deux cercles quelconques ; ils se coupent suivant une perpendiculaire à :g:`AB`.
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 2C_2 + 2C_3)` ; simplicité 7 ; exactitude 4 ; 1 droite, 2 cercles.
+
+Si l'on veut *élever une perpendiculaire quelconque à une droite (non tracée) donnée par deux points* :g:`A` *et* :g:`B`, on décrit :g:`A(R)`, :g:`B(R')` ; :g:`R` et :g:`R'` étant quelconques, l'intersection de ces deux cercles résout la question.
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 2C_1 + 2C_3)` ; simplicité 7 ; exactitude 4 ; 1 droite, 2 cercles.
+
+*Abaisser d'un point* :g:`C` *extérieur à une droite (non tracée) donnée par deux points* :g:`A` *et* :g:`B`, *une perpendiculaire sur sa direction.*
+
+On mène :g:`A(AC)`, :g:`B(BC)` l'intersection de ces deux cercles est la perpendiculaire cherchée.

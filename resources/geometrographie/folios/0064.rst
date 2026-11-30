@@ -1,0 +1,55 @@
+:folio: 0064
+:page: 48
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 48 (fol. 0064) — Fin du Problème LVIII et Problèmes LIX (Gergonne) et LX (centre de gravité du périmètre)
+:language: fr
+:kind: body
+:status: ok
+
+avoir le diamètre rayon :math:`2R`, enfin, chercher la quatrième proportionnelle
+entre :g:`BC`, la hauteur, et :math:`2R`.
+
+Dans notre première construction de :math:`\frac{S}{R}`, au lieu de mener les perpendiculaires de :g:`A`
+sur :g:`BC`, de :g:`A'` sur :g:`AB` et sur :g:`AC` en plaçant leurs symétriques, j'aurais pu employer la construction classique XX *a*,
+et j'aurais obtenu la ligne :math:`\frac{S}{R}` par le symbole : :math:`\mathrm{op.} : (6R_1 + 3R_2 + 9C_1 + 9C_3)`, de même simplicité, mais exigeant plus de lignes ;
+remarquons, du reste, que je n'aurais pu alors construire :math:`\frac{2S}{R}` aussi simplement que je l'ai fait.
+
+**LIX.** — *Placer le point de* :person:`GERGONNE <gergonne>` *d'un des cercles tangents aux trois côtés d'un triangle.*
+
+La construction indiquée
+(*A. F.*, Congrès de Paris, 1889, p. 213, § 7) donne :
+
+.. math::
+
+   \mathrm{Op.} : \left(10R_1 + 5R_2 + 9C_1 + 3C_3\right) ; \quad \text{simplicité } 27 ; \quad \text{exactitude } 19 ; \quad 5\text{ droites}, 3\text{ cercles},
+
+pour placer un seul point, et :
+
+.. math::
+
+   \mathrm{Op.} : \left(22R_1 + 11R_2 + 9C_1 + 3C_3\right) ; \quad \text{simplicité } 45 ; \quad \text{exactitude } 31 ; \quad 11\text{ droites}, 3\text{ cercles},
+
+pour les placer tous les quatre.
+
+**LX.** — *Placer le centre de gravité* :g:`I` *du périmètre.*
+
+Je me sers de la première construction indiquée
+(*A. F.*, Congrès de Paris, 1889, p. 205, § 5).
+
+Je trace :g:`B(a)` ; puis :g:`A(a)`, qui coupe :g:`AC` en :math:`\beta` dans le sens de :g:`AC`
+et :g:`AB` en :math:`\gamma` dans le sens de :g:`AB` :math:`\mathrm{op.} : (3C_1 + 2C_3)`.
+
+Je prends le milieu :math:`\gamma'` de :math:`B\gamma` et le milieu :math:`\beta'` de :math:`C\beta`
+au moyen des trois nouveaux cercles :math:`\gamma(a)`, :g:`C(a)`, :math:`\beta(a)`, puisque :g:`B(a)` est déjà tracé :math:`\mathrm{op.} : (4R_1 + 2R_2 + 3C_1 + 3C_3)`.
+
+Je trace :math:`C(C\beta')` qui coupe :g:`CB`
+en :math:`\beta_1` dans le sens :g:`CB` et :math:`B(B\gamma')` qui coupe :g:`BC` en :math:`\gamma_1` dans le sens :g:`BC` :math:`\mathrm{op.} : (4C_1 + 2C_2)`.
+
+Enfin, je trace :math:`\beta'\beta_1`, :math:`\gamma'\gamma_1`
+qui se coupent en :g:`I` :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+En tout : :math:`\mathrm{op.} : (8R_1 + 4R_2 + 10C_1 + 7C_3)` ; simplicité 29 ; exactitude 18 ; 4 droites, 7 cercles.
+
+Par transformation continue en :g:`A`, on placerait d'une façon analogue le point :math:`\frac{b+c}{a}`, :math:`\frac{c-a}{b}`, :math:`\frac{b-a}{c}`.

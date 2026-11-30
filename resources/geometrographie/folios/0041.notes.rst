@@ -1,0 +1,10 @@
+Folio 0041 (p. 25) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``25`` (outer right).
+- **Gathering signature**: ``4`` at bottom right.
+- **Continuity**: Completes **XXXV(b)** from fol. ``0040`` (p. 24) and breaks mid-sentence at the bottom of p. 25 (``... dans l'ordre où l'énoncé de``) onto fol. ``0042`` (p. 26).
+- **Scan details**:
+  - ``NOTE.`` is printed in small caps; ``ROUCHÉ et DE COMBEROUSSE`` are also printed in small caps in the 1893 scan (normalized with italics as in ``fr.rst``).
+  - Orthography ``ayions`` preserved verbatim from the 1893 print.
+  - Preserves ``:person:`Edm.-Aug. Gouzy <gouzy>``` apparatus role from ``fr.rst``.

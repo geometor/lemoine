@@ -18,10 +18,6 @@ Problems XVIII & XVIII bis: Perpendicular Bisector & Point Reflection
 
 Symbol: :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 2C_3)`; simplicity 7; exactitude 4; 1 straight line, 2 circles.
 
-.. picture:: /_static/figures/fig_perpendicular_bisector.svg
-   :alt: Lemoine's S = 7 perpendicular bisector using arbitrary shared radius R > AB/2
-   :caption: Problem XVIII: Arbitrary-radius perpendicular bisector PQ of AB (2R₁ + R₂ + 2C₁ + 2C₃, S = 7, E = 4 vs. Euclid's S = 8).
-
 **XVIII bis.** — *To place the symmetric point* :g:`A'` *of a point* :g:`A` *with respect to a given straight line* :g:`BC`.
 
 From two arbitrary points :g:`B`, :g:`C` of :g:`BC`, I describe the circles :g:`B(BA)`, :g:`C(CA)` which intersect at :g:`A'`:

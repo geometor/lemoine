@@ -1,0 +1,48 @@
+:folio: 0055
+:page: 39
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division
+:title: Page 39 (fol. 0055) — Longueurs rationnelles et irrationnelles dérivées de la figure 10
+:language: fr
+:kind: body
+:status: ok
+
+.. math::
+
+   \begin{aligned}
+   HG &= \frac{\sqrt{7}}{6}\,BC ; \qquad DH = \frac{\sqrt{7}}{2}\,BC ; \qquad DF = \frac{\sqrt{13}}{3}\,BC ; \qquad EF = \frac{\sqrt{13}}{6}\,BC ; \\
+   DE &= \frac{\sqrt{13}}{2}\,BC ; \qquad KL = \frac{2\sqrt{79}}{35}\,BC ; \qquad GI = IF = \frac{1}{2\sqrt{3}}\,BC,\text{ etc., etc.}
+   \end{aligned}
+
+On voit que si, au lieu de prendre :math:`C'D = BC`, on prenait :math:`C'D = m \cdot BC` (:math:`m` étant entier ou fractionnaire), on
+aurait pour toutes les lignes, dont nous venons de donner les longueurs pour le cas particulier de :math:`m = 1`, des longueurs
+différentes très variées dont on pourra profiter pour construire les longueurs des formes :
+
+.. math::
+
+   l \cdot BC, \qquad \frac{1}{l} \cdot BC, \qquad \frac{m}{n} \cdot BC, \qquad \frac{\sqrt{l}}{m} \cdot BC, \qquad \frac{m\sqrt{l}}{n} \cdot BC,
+
+:math:`l, m, n` étant des nombres entiers.
+
+C'est une étude à faire pour chaque cas et qui n'est point sans présenter certaines difficultés. L'étude pourrait être faite
+pour le cas plus général où le triangle :g:`AB'C'` ne serait plus équilatéral. Je construis un triangle :g:`AB'C'` dont les
+côtés :g:`B'C'`, :g:`C'A`, :g:`B'A` sont :math:`l \cdot BC`, :math:`m \cdot BC`, :math:`n \cdot BC` ; je prends :g:`D` sur :g:`B'C'` tel que :math:`C'D' = d \cdot BC` ; je
+prends sur :g:`B'A`, :math:`B'E = p \cdot BC` et sur :g:`C'A`, :math:`C'H = q \cdot BC`, et je mène les mêmes droites que précédemment avec les mêmes notations
+et je calcule les longueurs :g:`HF`, :g:`FC'`, etc., etc. ; il me semble que l'on pourra toujours choisir, et même d'une
+infinité de façons, les nombres entiers :math:`l, m, n, d, p, q`, de manière à obtenir, parmi les longueurs :g:`HF`, :g:`FC'`, etc., toutes les expressions des formes :
+
+.. math::
+
+   \frac{\alpha}{\beta} \cdot BC, \qquad \frac{\alpha}{\beta} \sqrt{\frac{\gamma}{\delta}} \cdot BC,
+
+:math:`\alpha, \beta, \gamma, \delta` étant des nombres entiers.
+
+A cette question d'analyse indéterminée, assez imprévue à propos de notre sujet et que je crois très difficile
+et fort intéressante par elle-même sans que je puisse l'étudier en détail, s'en rattachent une foule d'autres comme les suivantes :
+*Parmi les nombres* :math:`l, m, n, d, p, q` ; *combien peuvent être choisis arbitrairement pour que l'on puisse déterminer les autres de*
+*façon que l'une des quantités* :g:`HF`, :g:`FC'`, *etc., ait une valeur donnée, ou encore :*
+*Étant donné un triangle* :g:`AB'C'` *dont les côtés sont des nombres entiers, peut-on toujours trouver une transversale* :g:`DEF` *qui*
+*divise les côtés du triangle en segments qui soient des nombres entiers, ou à quelles conditions le problème est-il possible ?*
+On ramène immédiatement, par le théorème de *Ménélaüs*, cette dernière question à celle-ci : :math:`a, b, c` étant des nombres entiers, l'équation
+:math:`ayz - bzx - cxy + bcx - cay - abz + abc = 0`, *a-t-elle toujours pour* :math:`x, y, z` *des solutions entières, positives ou négatives, dont aucune n'est zéro ?*

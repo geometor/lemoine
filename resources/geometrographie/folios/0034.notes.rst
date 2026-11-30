@@ -1,0 +1,9 @@
+Folio 0034 (p. 18) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``18`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Continuity**: Completes *Quatrième cas* of *Première méthode* from fol. ``0033`` (p. 17) and continues *Deuxième méthode* onto fol. ``0035`` (p. 19).
+- **Plate**: ``0034.g1`` (``FIG. 3.``), showing circles ``O`` and ``O'`` on axis ``A₁–O–A–V₁–A'–O'–A'₁–V`` with points ``α``, ``α₁``, ``α'``. Paired with calibrated ``0034.g1.svg``.
+- **Scan details**:
+  - The 1893 print has ``op.' : (4R_1 + 2R_2 + 2C_1 + C_3)`` with an apostrophe/prime after ``op.``; preserved.
+  - Both final totals print ``simplicité 48`` whereas the printed coefficient sums equal ``47`` (``14+7+18+8 = 47`` and ``14+7+16+10 = 47``); preserved faithfully as printed.

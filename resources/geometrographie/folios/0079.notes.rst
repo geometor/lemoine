@@ -1,0 +1,7 @@
+Folio 0079 (p. 63) — Notes
+==========================
+
+* **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE`` (center), ``63`` (outer right).
+* **Printed orthography**: Unaccented ``A`` in ``A une séance suivante`` (under ``4°``) preserved verbatim from the 1893 scan (normalized to ``À`` in ``25_note_complementaire_and_resume/fr.rst``).
+* **Apparatus**: ``:person:`d'Ocagne <docagne>``` and ``:person:`Laisant <laisant>``` preserved from ``25_note_complementaire_and_resume/fr.rst``.
+* **Continuity**: Continues mid-sentence from fol. ``0078`` (p. 62, ``parmi celles qu'il`` → ``a communiquées...``) and ends mid-sentence with ``qui n'aurait point eu``, continuing directly onto fol. ``0080`` (p. 64, ``cette préoccupation nouvelle...``).

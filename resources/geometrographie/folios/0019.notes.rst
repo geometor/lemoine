@@ -1,0 +1,11 @@
+Folio 0019 — Notes
+===================
+
+* **Printed page & running head**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        3``.
+* **Marginalia / markings**: Handwritten pencil word ``admit`` written above ``comporte`` in the first paragraph; small ink smudge over ``quelconque`` in ``pour une portion quelconque de droite tracée`` and minor ink dot over ``du`` in ``(Op. : est l'abrégé du mot opération.)``.
+* **Scan fidelity & discrepancies fixed**:
+  * In the five elementary operations, the 1893 print uses dot leaders ending in ``op. : (R₁).`` ... ``op. : (C₃).`` (with terminal periods outside the closing parentheses). Preserved the exact printed wording and punctuation while keeping the ``:term:`` roles (``r1``–``r2``, ``c1``–``c3``) from ``02_five_operations/fr.rst``.
+  * The display formula reads ``Op. : l₁R₁ + l₂R₂ + m₁C₁ + m₂C₂ + m₃C₃.`` **without** outer parentheses (``02_five_operations/fr.rst`` had added ``\left(...\right)``).
+  * Modern editorial diagram ``fig_elementary_operations.svg`` omitted per folio-layer purity.
+* **Printed footnote**: ``[#f_0019_1]`` (printed ``(*)``) at the foot of p. 3, anchored after ``le nombre des cercles`` (period follows ``(*)``).
+* **Continuity**: Ends mid-sentence with ``cette``; continues directly onto folio ``0020`` (p. 4, ``division ;...``).

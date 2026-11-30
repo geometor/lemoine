@@ -1,0 +1,51 @@
+:folio: 0040
+:page: 24
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/15_fourth_and_third_proportionals_xxxiii_xxxiv
+:title: Problème XXXIV bis (fin) et Problème XXXV — Moyenne proportionnelle (a, b)
+:language: fr
+:kind: body
+:status: ok
+
+Je fais l'angle :math:`BAK = C`, :g:`K` étant sur :g:`BC` dans le sens :g:`BC`.
+
+On a : :math:`AK = \frac{bc}{a}`, :math:`BK = \frac{c^2}{a}`.
+
+:math:`\mathrm{Op.} : (2R_1 + R_2 + 5C_1 + 3C_3)`.
+
+En faisant l'angle :math:`CAH = B`, :g:`H` étant dans le sens :g:`CB`,
+on aurait de même :math:`AH = \frac{bc}{a} = AK` ; :math:`CH = \frac{b^2}{a}`.
+
+On utilise fréquemment cette construction dans la géométrie du triangle.
+
+.. unit-break:: geometrographie/part_03_circles_and_tangency/16_mean_proportional_xxxv
+
+**XXXV.** — *Construire la moyenne proportionnelle entre deux droites données* :math:`M` *et* :math:`N`, :math:`X^2 = M \cdot N`.
+
+Employons d'abord les deux solutions classiques, cependant en faisant les économies possibles de tracé que suggèrent notre méthode.
+
+La première fondée sur la proposition :
+
+*Dans un triangle rectangle, la perpendiculaire abaissée du sommet de l'angle droit sur l'hypoténuse est moyenne proportionnelle entre les deux segments de l'hypoténuse ;*
+
+La seconde sur :
+
+*La longueur de la tangente menée d'un point* :math:`A` *à un cercle est moyenne proportionnelle entre les distances du point* :math:`A` *aux points* :math:`B` *et* :math:`C` *où une sécante menée par* :math:`A` *coupe le cercle.*
+
+*a)* Je trace une ligne :math:`AB` sur laquelle je prends :math:`AB = M`, :math:`BC = N` . . . :math:`\mathrm{op.} : (R_2 + 5C_1 + C_2 + 2C_3)`,
+soit :math:`AB > BC`. Je décris un cercle sur :math:`AC` comme diamètre en utilisant pour prendre le milieu :math:`O` de :math:`AC`
+la circonférence :math:`A(M)` tracée pour avoir :math:`B`, ce qui fait une économie de :math:`\mathrm{op.} : (C_1 + C_3)`, il reste . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 2C_3)`.
+
+Au point :math:`B`, j'élève une perpendiculaire sur :math:`AC` qui coupe :math:`O(OC)` en :math:`D` ; je l'obtiens par le symbole . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 2C_1 + 2C_3)`,
+si j'ai eu soin, en traçant :math:`B(N)` pour placer :math:`C`, de marquer le second point :math:`C'` où :math:`B(N)` coupe :math:`AC`.
+:math:`DB` est la moyenne proportionnelle cherchée.
+
+:math:`\mathrm{Op.} : (4R_1 + 3R_2 + 10C_1 + C_2 + 6C_3)` ; simplicité 24 ; exactitude 15 ; 3 droites, 6 cercles.
+
+*b)* Je trace une ligne :math:`AB` sur laquelle je prends :math:`AC = N`, :math:`AB = M` . . . :math:`\mathrm{op.} : (R_2 + 5C_1 + C_2 + 2C_3)`.
+
+Je décris sur :math:`CB` comme diamètre une circonférence en utilisant pour trouver le milieu de :math:`CB` la circonférence :math:`A(M)` tracée pour trouver :math:`B` ;
+soit :math:`O` le milieu de :math:`CB` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 3C_1 + 2C_3)`.
+
+Sur :math:`AO` comme diamètre, je décris une circonférence qui coupe :math:`O(OC)` en :math:`D` . . . :math:`\mathrm{op.} : (2R_1 + R_2 + 4C_1 + 3C_3)`.

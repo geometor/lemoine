@@ -1,0 +1,6 @@
+Folio 0078 (p. 62) — Notes
+==========================
+
+* **Running header**: ``62`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Apparatus**: ``:person:`Laisant <laisant>``` preserved from ``25_note_complementaire_and_resume/fr.rst``.
+* **Continuity**: Completes the hyphenated italicized word from fol. ``0077`` (``*Géomé-*`` → ``*trographie*``) and ends mid-sentence with ``parmi celles qu'il``, continuing directly onto fol. ``0079`` (p. 63, ``a communiquées à l'Institut...``).

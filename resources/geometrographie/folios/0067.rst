@@ -1,0 +1,43 @@
+:folio: 0067
+:page: 51
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii
+:title: Page 51 (fol. 0067)
+:language: fr
+:kind: body
+:status: ok
+
+correspondant, dans les trois cercles tracés, aux angles :g:`A, B, C`, puisque ces cercles sont tracés et que je pourrai alors utiliser, pour les constructions des angles, la corde d'un angle au moment où je l'aurai dans les branches du compas ; j'économiserai par là : :math:`\mathrm{op.} : (4C_1)`.
+
+J'ai ramené ainsi la solution à construire le point : :math:`\left(l_1 \frac{a}{c} - l_5\right)`, :math:`\left(l_3 - l_1 \frac{c}{b}\right)`, :math:`\left(l_2 - l_4 \frac{b}{c}\right)`, n'ayant encore fait que :math:`5[2R_1 + R_2 + 5C_1 + 3C_3] - 7C_1 - 7C_3 - 4C_1`, ou :math:`\mathrm{op.} : [10R_1 + 5R_2 + 14C_1 + 8C_3]`.
+
+Pour prendre les trois quatrièmes proportionnelles :math:`l_1 \cdot \frac{a}{c}`, :math:`l_1 \cdot \frac{c}{b}`, :math:`l_4 \cdot \frac{b}{c}` que j'appelle :math:`\lambda_1, \lambda_2, \lambda_3`, j'opère ainsi :
+
+*Construction de* :math:`\lambda_1` *ou* :math:`l_1 \cdot \frac{a}{c}` :
+
+Je porte :g:`AB` en :g:`CL` sur :g:`CB` dans le sens :g:`CB` :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Je porte :math:`l_1` en :g:`CL'` sur :g:`CA` dans le sens :g:`CA` :math:`\mathrm{op.} : (3C_1 + C_3)` ; puis je mènerai par :g:`B` une parallèle à :g:`LL'` (sans tracer :g:`LL'`), construction XVII.
+
+3° Cette parallèle coupera :g:`CA` en :g:`L''` et :g:`CL''` sera :math:`\frac{l_1 a}{c}` ou :math:`\lambda_1` :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`.
+
+*Construction de* :math:`\lambda_2` *ou* :math:`l_1 \cdot \frac{c}{b}` :
+
+Par :g:`L'`, je mène une parallèle à :g:`AL` (sans tracer :g:`AL`) :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`, qui coupe :g:`CB` en :g:`N` ; :g:`CN` sera :math:`\lambda_2`.
+
+*Construction de* :math:`\lambda_3` *ou* :math:`l_4 \cdot \frac{b}{c}` :
+
+Je porte :math:`l_4` sur :g:`CB` en :g:`CP` dans la direction :g:`CB` :math:`\mathrm{op.} : (3C_1 + C_3)`.
+
+Par :g:`P`, je mène une parallèle à :g:`LA` (sans tracer :g:`LA`) :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 2C_3)`, qui coupe :g:`CA` en :g:`P'` ; :g:`CP'` sera :math:`\lambda_3`.
+
+J'ai maintenant à construire les trois longueurs :math:`\lambda_1 - l_5`, :math:`l_3 - \lambda_2`, :math:`l_2 - \lambda_3`.
+
+Ce que je fais en portant :math:`l_5` sur :math:`\lambda_1`, :math:`\lambda_2` sur :math:`l_3`, :math:`\lambda_3` sur :math:`l_2` dans le sens convenable par :math:`\mathrm{op.} : (9C_1 + 3C_3)`, et j'ai enfin trois longueurs :math:`\mu_1, \mu_2, \mu_3` par le symbole :math:`\mathrm{op.} : (16R_1 + 8R_2 + 50C_1 + 20C_3)`.
+
+Il ne me restera plus, pour placer :g:`W`, qu'à faire la construction XLIX du point dont les coordonnées normales proportionnelles sont : :math:`\mu_1, \mu_2, \mu_3`, et je l'aurai obtenu par le symbole total :
+
+.. math::
+
+   \mathrm{Op.} : \left(32R_1 + 16R_2 + 68C_1 + 32C_3\right) ; \quad \text{simplicité } 148 ; \quad \text{exactitude } 100 ; \quad 16\text{ droites}, 32\text{ cercles}.

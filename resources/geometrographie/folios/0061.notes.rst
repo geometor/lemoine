@@ -1,0 +1,8 @@
+Folio 0061 — Page 45 (1893)
+==============================
+
+- **Running header**: ``É. LEMOINE. — LA GÉOMÉTROGRAPHIE        45``.
+- **Unit break**: Split across two units in ``structure_map.json``. ``.. unit-break:: geometrographie/part_04_triangle_and_reflections/23_brocard_steiner_nagel_liv_lxiii`` is inserted right after the three exercise items ending Problem LIII and before ``**LIV.** — *Placer un* :term:`point de BROCARD <points-de-brocard>`.``.
+- **Printer's slips & typography preserved**:
+  - Preserves ``avec les côtés de angle`` (missing ``l'``), lowercase ``:g:`c``` in ``que le point c``, and ``op : (2R_1 + R_2)`` without period after ``op``, all matching the 1893 scan verbatim.
+- **Continuity**: Opens with the displayed ``Op.`` formula of Problem LIII introduced on folio ``0060``; ends cleanly with the ``Op.`` formula of Problem LIV before Problem LV on folio ``0062``.

@@ -1,0 +1,44 @@
+:folio: 0056
+:page: 40
+:book: La Géométrographie (1893)
+:section: part_04_triangle_and_reflections
+:unit: geometrographie/part_04_triangle_and_reflections/21_normal_coordinates_xlix
+:title: Page 40 (fol. 0056) — Géométrie du triangle et Problème XLIX (coordonnées normales, fig. 11)
+:language: fr
+:kind: body
+:status: ok
+
+La nouvelle géométrie du triangle rend encore plus évident combien il est indispensable de s'occuper systématiquement de *l'art des constructions*, car
+tout ce qui se rapporte à elle, en fait de constructions, revient en dernière analyse à la construction des points *remarquables*,
+c'est-à-dire de ceux dont les coordonnées *normales* [#f_0056_1]_ présentent, exprimés en fonction des éléments du triangle, une symétrie tournante.
+
+Or, chaque propriété trouvée pour un point, donne une construction de ce point plus ou moins simple, plus ou moins
+directe ; il est donc nécessaire de classer ces constructions, de présenter *la plus simple* pour déterminer chaque point remarquable étudié
+dans cette géométrie et de connaître les principales constructions parmi les autres moins simples, mais qui pourront devenir fréquemment
+les plus simples dans tels ou tels tracés d'ensemble.
+
+.. container:: lemoine-plate-pair
+
+   .. picture:: 0056.g1.png
+      :alt: Gravure originale FIG. 11 (1893, fol. 0056) du Problème XLIX : point M par coordonnées normales l, m, n
+      :caption: FIG. 11 — Fac-similé d'archives (Paris 1893, fol. 0056, p. 40) : triangle homothétique A₂B₂C₂ et centre M.
+
+   .. picture:: 0056.g1.svg
+      :alt: Vectorisation interactive calibrée de la FIG. 11 (Problème XLIX, coordonnées normales)
+      :caption: FIG. 11 — Vectorisation calibrée : perpendiculaires A'O, B'O, C'γ₁, parallèles formant A₂B₂C₂ et rayons AM, BM concourants en M (S = 54).
+
+Le premier problème à résoudre dans la géométrie du triangle où les diverses coordonnées employées doivent se traduire pour les
+solutions graphiques en coordonnées normales est le suivant :
+
+**XLIX.** — *Placer un point* :g:`M` *dont on connaît les coordonnées normales*
+*proportionnelles* :math:`l, m, n`, *par rapport au triangle de référence* :g:`ABC`.
+
+Je suppose que :math:`l, m, n` sont des droites (autrement il faudrait
+déterminer d'abord des droites proportionnelles à ces quantités, nous en donnons plus loin un exemple).
+
+*a)* Je trace (*fig. 11*)
+trois perpendiculaires, une à chaque côté, en
+
+.. [#f_0056_1] Je dis *normales* à l'exclusion de *barycentriques*, parce que ces dernières
+   sont des coordonnées très utiles à la spéculation géométrique, mais se prêtent mal à la *construction directe* qui n'utilise
+   immédiatement que des droites et des cercles et non des poids ou des surfaces.

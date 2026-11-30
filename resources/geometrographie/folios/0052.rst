@@ -1,0 +1,55 @@
+:folio: 0052
+:page: 36
+:book: La Géométrographie (1893)
+:section: part_03_circles_and_tangency
+:unit: geometrographie/part_03_circles_and_tangency/19_square_and_ellipse_axes_xlvii_xlviii
+:title: Page 36 (fol. 0052) — Problème XLVIII (b) de Mannheim et Principes de Géométrographie (1°)
+:language: fr
+:kind: body
+:status: ok
+
+Nous nous proposons quelque jour de comparer les très nombreuses solutions qui ont été données
+du même problème afin de déterminer quelle est la plus simple, et de faire le même travail
+pour divers problèmes célèbres ; en attendant, nous donnerons, de ce même problème, une solution due à M. :person:`Mannheim <mannheim>`,
+qui est beaucoup plus simple que la solution classique de *Chasles*
+et qui se trouve dans les *N. A.*, 1878, p. 529.
+
+*b)* Soient *om*, *on* les deux diamètres conjugués donnés.
+
+De *m* j'abaisse une perpendiculaire *md* sur *on* (*d* étant sur *on*), je porte sur cette perpendiculaire
+(dans le sens *dm*) :math:`me = no` :math:`\mathrm{op.} : (2R_1 + R_2 + 6C_1 + 4C_3)`.
+
+Sur :math:`oe` comme diamètre, je trace une circonférence
+dont le centre est *i* et je trace *im* qui coupe cette circonférence en *c* et en *g* :math:`\mathrm{op.} : (6R_1 + 3R_2 + 4C_1 + 4C_3)`.
+
+Je trace *oc*, *og*, ce sont les axes en position :math:`\mathrm{op.} : (4R_1 + 2R_2)`.
+
+Les distances *mc* et *mg*
+(que je n'ai pas besoin de tracer) sont les longueurs des demi-axes.
+
+Je porte les longueurs *mc*, *mg* sur les directions respectives des axes qu'elles représentent et ces axes se trouvent
+placés aussi en grandeur :math:`\mathrm{op.} : (6C_1 + 2C_3)`.
+
+En tout : :math:`\mathrm{op.} : (12R_1 + 6R_2 + 16C_1 + 9C_3)` ; simplicité 43 ; exactitude 28 ; 6 droites, 9 cercles.
+
+M. *Mannheim* n'avait pas indiqué, non plus, dans l'article cité, quelle était celle des deux droites *oc* et *og*
+qui était le grand axe ; mais il a complété la solution (voir *N. A.*, 1889, p. 329)
+en montrant que la direction du grand axe est celle de la droite
+qui joint *o* à celui des deux points *c* ou *g* qui limite la longueur du petit axe.
+
+Cette solution complète est la plus simple de celles du même problème dont nous avons évalué la simplicité,
+mais rien ne prouve qu'il n'y en ait pas ou que l'on n'en trouve pas de plus simples encore.
+
+.. unit-break:: geometrographie/part_04_triangle_and_reflections/20_principles_and_rational_division
+
+Nous avons dit plus haut que l'art des constructions géométriques ou *Géométrographie* reposait sur des *principes* de la plus
+extrême simplicité ; la digression à propos des constructions de MM. :person:`Chasles <chasles>` et :person:`Mannheim <mannheim>` nous a fait différer l'énoncé de
+ces principes ; les voici :
+
+1° *Dans chaque construction, ne tracer aucune ligne inutile, c'est-à-dire employer, quand on le*
+*peut, soit les lignes tracées de la figure donnée, soit celles déjà tracées dans le cours de la construction.*
+
+COROLLAIRE : tracer, quand cela se peut, tous les cercles d'une ouverture de compas prise lorsque leurs centres sont placés, quoique
+le tracé de ces cercles ne se présente que plus tard dans le développement logique de la solution ; il faut
+donc, ainsi que nous l'avons déjà dit, que l'on fasse l'étude préalable de la question par une sorte de croquis
+raisonné de la construction.

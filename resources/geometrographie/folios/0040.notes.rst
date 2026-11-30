@@ -1,0 +1,7 @@
+Folio 0040 (p. 24) — Philological & Scan Notes
+================================================
+
+- **Running header**: ``24`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+- **Unit break**: Closes ``15_fourth_and_third_proportionals_xxxiii_xxxiv`` after **XXXIV bis** and opens ``16_mean_proportional_xxxv`` at **XXXV.** via ``.. unit-break::``.
+- **Continuity**: Completes **XXXIV bis** from fol. ``0039`` (p. 23); breaks at the end of the third paragraph of **XXXV(b)** onto fol. ``0041`` (p. 25).
+- **Scan details**: ``que suggèrent notre méthode`` prints plural ``suggèrent`` in the 1893 edition; preserved verbatim.

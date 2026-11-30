@@ -1,0 +1,6 @@
+Folio 0070 (p. 54) — Notes
+==========================
+
+* **Running header**: ``54`` (outer left), ``ASSOCIATION FRANÇAISE POUR L'AVANCEMENT DES SCIENCES`` (center).
+* **Printed footnote**: ``(*)`` on ``entraîne une erreur``; note unaccented ``A`` in ``A propos`` preserved verbatim from the 1893 scan (normalized to ``À`` in ``24_observations_diverses/fr.rst``).
+* **Continuity**: Continues mid-sentence from fol. ``0069`` (p. 53, ``Dans une pareille`` → ``théorie,...``) and ends mid-sentence with ``coefficients de R_1,``, continuing directly onto fol. ``0071`` (p. 55, ``R_2, etc.``).
