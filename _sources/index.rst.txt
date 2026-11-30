@@ -15,25 +15,9 @@
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb plate-light
-
-      .. image:: geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.png
-         :alt: Émile Lemoine 1893 Figure 8 — One-line Golden Section geometrographic construction
-         :target: geometrographie/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: AFAS Pau 1892 / Paris 1893 & Scientia 1902 · 4 Parts · 25 Atomic Leaves
-
-      **Geometrography** (*La Géométrographie, ou Art des constructions géométriques*) — Complete four-part critical edition across **English · French · Summary · Notes** tracks, featuring **11 paired archival plates**, **11 calibrated interactive SVGs**, and Lemoine's canonical operation benchmarks from elementary lines to the symmedian point.
-
-      .. container:: home-actions
-
-         * :doc:`Open La Géométrographie → <geometrographie/index>`
-         * :doc:`Part I (The 5 Operations) → <geometrographie/part_01_operations/index>`
-         * :doc:`Part IV (Triangle Geometry) → <geometrographie/part_04_triangle_and_reflections/index>`
+.. card:: geometrographie/index
+   :layout: hero
+   :highlights: Part I (The 5 Operations) <geometrographie/part_01_operations/index>, Part IV (Triangle Geometry) <geometrographie/part_04_triangle_and_reflections/index>
 
 Key Features
 ------------
