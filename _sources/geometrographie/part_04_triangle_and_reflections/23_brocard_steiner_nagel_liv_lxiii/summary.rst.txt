@@ -11,9 +11,6 @@ Problems LIV–LXIII: Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel & Neuber
 
 .. rubric:: Executive Summary & Complexity Metrics (Probs. LIV–LXIII, pp. 45–52, fols. ``0061–0068``)
 
-.. folio:: 0061
-   :page: pp. 45–52
-
 * **Scope**: Problems LIV–LXIII — Modern triangle centers from Brocard to Neuberg and :math:`W` (fols. ``0061``–``0068``, pp. 45–52).
 * **Triangle Center Cost Table**:
   * **LIV / LV** (Brocard :math:`\omega`, :math:`\omega'`): :math:`S = 28` (single), :math:`S = 38` (both vs. Brocard's :math:`S = 74`, :ref:`concordance-brocard-points`).

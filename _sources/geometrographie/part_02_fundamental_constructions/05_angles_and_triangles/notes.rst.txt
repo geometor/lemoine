@@ -13,9 +13,6 @@ Problems XI–XVI: Copying Angles & Constructing Triangles — Scholarly Notes
 
 .. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XI–XVI, fols. ``0023–0025``)
 
-.. folio:: 0023
-   :page: pp. 7–9
-
 * **Primary Witness**: Folios ``0023``–``0025`` (printed pp. 7–9).
 * **Critical Errata Observed on 300-DPI Scans**:
   * On folio ``0023`` (p. 7, Problem XII), the individual step costs sum to :math:`2R_1 + 2R_2 + 8C_1 + C_2 + 5C_3` (:math:`S = 18, E = 11`), whereas the printed summary line reads :math:`6C_3` with :math:`S = 18, E = 10` (counting :math:`C_2` outside :math:`E` or misprinting :math:`5C_3` as :math:`6C_3`).

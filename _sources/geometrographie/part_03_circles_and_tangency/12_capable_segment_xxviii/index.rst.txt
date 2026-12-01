@@ -3,6 +3,7 @@
 :order: 2
 :folio: 0032
 :folios: 0032
+:excerpt: Constructs the circular segment capable of a given angle (FIG. 2) in S = 23 by doubling the angle on C(AB), eliminating the classical tangent line and tangent perpendicular.
 
 .. _lemoine-12_capable_segment_xxviii-en:
 

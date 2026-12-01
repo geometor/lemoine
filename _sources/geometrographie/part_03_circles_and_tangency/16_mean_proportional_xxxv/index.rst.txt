@@ -3,6 +3,7 @@
 :order: 6
 :folio: 0040
 :folios: 0040, 0041, 0042, 0043
+:excerpt: Compares five distinct constructions of the mean proportional (FIGS. 6–7), achieving S = 14 (2 lines, 3 circles) in the Lemoine–Gouzy synthesis alongside chord-reflection and Colette variants.
 
 .. _lemoine-16_mean_proportional_xxxv-en:
 

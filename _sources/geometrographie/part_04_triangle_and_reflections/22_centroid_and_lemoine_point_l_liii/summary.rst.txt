@@ -11,9 +11,6 @@ Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Summary
 
 .. rubric:: Executive Summary & Complexity Metrics (Probs. L–LIII, pp. 42–45, fols. ``0058–0061``)
 
-.. folio:: 0058
-   :page: pp. 42–45
-
 * **Scope**: Problems L–LIII — Centroid :math:`X(2)`, Lemoine Point :math:`X(6)`, Lemoine Line, and joint :math:`(G, K)` synthesis (fols. ``0058``–``0061``, pp. 42–45).
 * **Headline Benchmarks**:
   * **L** (:math:`X(2)` Centroid): :math:`6R_1 + 3R_2 + 6C_1 + 2C_3` (:math:`S = 17` vs. :math:`S = 18` mediatrix / :math:`S = 84` trilinear, :ref:`concordance-centroid-x2`).

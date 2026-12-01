@@ -3,6 +3,7 @@
 :order: 1
 :folio: 0052
 :folios: 0052, 0053, 0054, 0055
+:excerpt: Formulates Lemoine's Five Guiding Principles of geometrographic design and demonstrates the equilateral-triangle rational factory (FIG. 10) simultaneously extracting 1/10, 1/15, and allied exact subdivisions.
 
 .. _lemoine-20_principles_and_rational_division-en:
 

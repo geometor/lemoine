@@ -11,9 +11,6 @@ Various Observations: Idealizations, Oran Notation & Replies to Mannheim and Bro
 
 .. rubric:: Executive Summary & Complexity Metrics (Observations, pp. 52–60, fols. ``0068–0076``)
 
-.. folio:: 0068
-   :page: pp. 52–60
-
 * **Scope**: *Observations diverses* (fols. ``0068``–``0076``, pp. 52–60).
 * **Four Polemical & Methodological Pillars**:
   1. Ideal unbounded sheet & drafting boundaries (pp. 52–54).

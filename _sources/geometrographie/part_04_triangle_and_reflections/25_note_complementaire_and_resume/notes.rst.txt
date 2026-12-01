@@ -11,9 +11,6 @@ Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index) —
 
 .. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Note & Résumé, fols. ``0076–0082``)
 
-.. folio:: 0076
-   :page: pp. 60–66
-
 * **Primary Witness**: Folios ``0076``–``0082`` (printed pp. 60–66, terminating the 1893 Gauthier-Villars print, colophon *Imprimerie Chaix, rue Bergère, 20, Paris. — 3438-2-93.*).
 * **Textual Collation & Editorial Context**:
   * *p. 60*: In Maurice d'Ocagne's letter excerpt, the 1893 print has ``contructions`` for *constructions* and ``1er Section`` for *1re Section*.

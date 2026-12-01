@@ -3,6 +3,7 @@
 :order: 7
 :folio: 0043
 :folios: 0043, 0044
+:excerpt: Constructs the Golden Section (FIG. 8) using only a single traced line and six circles (S = 18 vs. classical S = 25), followed by Problem XXXVII for joining a point to an inaccessible intersection.
 
 .. _lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-en:
 .. _lemoine-en-proportions-golden:

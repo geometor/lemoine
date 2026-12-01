@@ -3,6 +3,7 @@
 :order: 3
 :folio: 0058
 :folios: 0058, 0059, 0060, 0061
+:excerpt: Constructs the centroid X(2) in S = 17, the symmedian or Lemoine point X(6) in S = 27 (halving classical S = 54), the Lemoine line in S = 19, and the joint (G, K) pair in S = 32.
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-en:
 .. _lemoine-en-triangle-centers:

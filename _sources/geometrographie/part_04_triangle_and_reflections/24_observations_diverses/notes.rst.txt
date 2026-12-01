@@ -11,9 +11,6 @@ Various Observations: Idealizations, Oran Notation & Replies to Mannheim and Bro
 
 .. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Observations, fols. ``0068–0076``)
 
-.. folio:: 0068
-   :page: pp. 52–60
-
 * **Primary Witness**: Folios ``0068``–``0076`` (printed pp. 52–60).
 * **Textual Collation & 1893 Print Variants**:
   * *p. 54 footnote*: Lemoine poses the open probabilistic question of the ratio :math:`E_n / E_{n'}` of probable final errors between two constructions of simplicities :math:`n` and :math:`n'`.
