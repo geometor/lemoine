@@ -3,6 +3,7 @@
 :order: 1
 :folio: 0031
 :folios: 0031, 0032
+:excerpt: Replaces two classical angle bisectors and an altitude drop (S = 30) with direct semiperimeter transfer along the sides to construct the triangle incircle X(1) and excircles in S = 23 (FIG. 1).
 
 .. _lemoine-11_incircle_xxvii-en:
 .. _geometrographie-part-03-en:

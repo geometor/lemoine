@@ -3,6 +3,7 @@
 :order: 5
 :folio: 0028
 :folios: 0028, 0029, 0030
+:excerpt: Optimizes the triangle circumcircle X(3) by sharing a compass arc across mediatrices (S = 15), reduces angle bisection to S = 9, bisects an arc in S = 7, and bisects an angle with an inaccessible vertex.
 
 .. _lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-en:
 

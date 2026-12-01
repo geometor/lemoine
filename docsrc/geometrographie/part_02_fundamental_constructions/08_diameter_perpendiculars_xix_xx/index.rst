@@ -3,6 +3,7 @@
 :order: 4
 :folio: 0026
 :folios: 0026, 0027, 0028
+:excerpt: Locates a circle's center with three equal-radius circles (S = 12) and constructs external and boundary perpendiculars via compass reflection (S = 9) and Thales's single-circle method (S = 8).
 
 .. _lemoine-08_diameter_perpendiculars_xix_xx-en:
 .. _lemoine-en-perpendiculars-bisector:

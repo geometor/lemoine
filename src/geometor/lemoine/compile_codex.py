@@ -24,6 +24,41 @@ _FORBIDDEN_PY_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"^\s*\.\.\s+code-block::\s*py(?:thon)?\b", re.MULTILINE),
 )
 
+_EUCLID_REF_RE = re.compile(
+    r"(?<!<)(?<!:)(?:"
+    r"(?P<prefix>(?:Euclid\s+)?)(?P<book>I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII)\."
+    r"(?:(?P<post>Post\.)\s*(?P<p1>\d+)(?:[–-](?P<p2>\d+))?"
+    r"|(?P<n1>\d+)(?:[–-](?:(?P<book2>I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII)\.)?(?P<n2>\d+))?)"
+    r")(?!>)"
+)
+
+
+def _link_euclid_refs(text: str) -> str:
+    """Convert plain Euclid book/proposition/postulate references into canonical ``euclid`` InterSphinx ``:ref:`` links."""
+
+    def _repl(match: re.Match[str]) -> str:
+        prefix = match.group("prefix") or ""
+        book = match.group("book")
+        book_low = book.lower()
+        if match.group("post"):
+            p1 = match.group("p1")
+            p2 = match.group("p2")
+            first = f":ref:`{prefix}{book}.Post.{p1} <euclid:{book_low}.post.{p1}>`"
+            if p2:
+                return f"{first} – :ref:`{book}.Post.{p2} <euclid:{book_low}.post.{p2}>`"
+            return first
+        n1 = match.group("n1")
+        n2 = match.group("n2")
+        first = f":ref:`{prefix}{book}.{n1} <euclid:{book_low}.{n1}>`"
+        if n2:
+            b2 = match.group("book2") or book
+            return f"{first} – :ref:`{b2}.{n2} <euclid:{b2.lower()}.{n2}>`"
+        return first
+
+    linked = _EUCLID_REF_RE.sub(_repl, text)
+    # Ensure slash-adjacent :ref: roles have clean RST spacing (e.g., II.11/VI.30 -> `...` / `...`)
+    return re.sub(r"`/:ref:`", "` / :ref:`", linked)
+
 
 def mirror_apparatus_json(repo_root: Path | None = None) -> list[Path]:
     """Mirror ``persons.json``, ``citations.json``, and ``glossary.json`` to ``resources/``."""
@@ -154,7 +189,7 @@ def render_glossary_rst(app: LemoineApparatus) -> str:
                 f".. _term-{slug}:",
                 "",
                 f"**{g['headword']}** ({lname} · *{g['translation']}*)",
-                f"   {g['definition'].strip()}",
+                f"   {_link_euclid_refs(g['definition'].strip())}",
                 "",
             ]
         )
@@ -206,9 +241,9 @@ def render_concordance_rst(app: LemoineApparatus) -> str:
     ]
 
     for entry in app.entries:
-        euclid_etc = entry.euclid_ref
+        euclid_etc = _link_euclid_refs(entry.euclid_ref)
         if entry.etc_ref:
-            euclid_etc = f"{entry.euclid_ref} · {entry.etc_ref}"
+            euclid_etc = f"{euclid_etc} · {entry.etc_ref}"
         c_op = entry.classical_ops
         l_op = entry.lemoine_ops
         delta_str = f"{entry.delta_s:+d}" if entry.delta_s != 0 else "0"
@@ -246,7 +281,7 @@ def render_concordance_rst(app: LemoineApparatus) -> str:
             tilde = "~" * len(sub)
             meta_parts = [
                 f"**Lemoine Folio**: pp. {entry.folio_page}",
-                f"**Euclid**: {entry.euclid_ref}",
+                f"**Euclid**: {_link_euclid_refs(entry.euclid_ref)}",
                 f"**Elements DAG**: {entry.elements_ref}",
             ]
             if entry.etc_ref:
@@ -277,13 +312,13 @@ def render_concordance_rst(app: LemoineApparatus) -> str:
                     ),
                     (
                         f"- **Mascheroni Compass-Only Counterpart** (*{entry.mascheroni.locus}*): "
-                        f"{entry.mascheroni.method}"
+                        f"{_link_euclid_refs(entry.mascheroni.method)}"
                     ),
                     (
                         f"- **Poncelet–Steiner Fixed-Circle Counterpart** (*{entry.steiner.locus}*): "
-                        f"{entry.steiner.method}"
+                        f"{_link_euclid_refs(entry.steiner.method)}"
                     ),
-                    f"- **Critical Note**: {entry.notes}",
+                    f"- **Critical Note**: {_link_euclid_refs(entry.notes)}",
                     "",
                 ]
             )
@@ -301,10 +336,11 @@ def compile_apparatus_rst(repo_root: Path | None = None) -> list[Path]:
     codex_dir.mkdir(parents=True, exist_ok=True)
 
     outputs = {
-        codex_dir / "bibliography.rst": render_bibliography_rst(app),
         codex_dir / "glossary.rst": render_glossary_rst(app),
         codex_dir / "concordance.rst": render_concordance_rst(app),
     }
+    if not (root / "docsrc" / "bibliography" / "index.rst").is_file():
+        outputs[codex_dir / "bibliography.rst"] = render_bibliography_rst(app)
     if not (codex_dir / "people" / "index.rst").is_file():
         outputs[codex_dir / "persons.rst"] = render_persons_rst(app)
     written: list[Path] = []

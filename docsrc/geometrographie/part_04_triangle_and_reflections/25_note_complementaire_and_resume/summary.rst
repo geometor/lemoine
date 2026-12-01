@@ -11,9 +11,6 @@ Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index) —
 
 .. rubric:: Executive Summary & Complexity Metrics (Note & Résumé, pp. 60–66, fols. ``0076–0082``)
 
-.. folio:: 0076
-   :page: pp. 60–66
-
 * **Scope**: *Note complémentaire* & *Résumé analytique par ordre de matières* (fols. ``0076``–``0082``, pp. 60–66).
 * **d'Ocagne Debate (pp. 60–62)**: Explains why unweighted integer coefficients :math:`(l_1, l_2, m_1, m_2, m_3)` preserve universal mathematical invariance while still allowing any engineer to attach physical error weights afterward.
 * **Colleagues & Legacy (pp. 63–64)**: Credits :person:`Charles-Ange Laisant <laisant>`, Dunesme, and Choisy, bridging the 1892 Pau memoir directly to the 1902 *Scientia* No. 18 synthesis (:cite:`lemoine-1902`).

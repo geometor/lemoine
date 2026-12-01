@@ -3,6 +3,7 @@
 :order: 5
 :folio: 0068
 :folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
+:excerpt: Collects Lemoine's methodological reflections on ideal sheet assumptions, retirement of the 1888 Oran notation, set-square (équerre) extension, and point-by-point replies to Mannheim and Brocard.
 
 .. _lemoine-24_observations_diverses-en:
 

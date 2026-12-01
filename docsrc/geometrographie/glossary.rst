@@ -97,7 +97,7 @@ Glossary
 .. _term-moyenne-et-extreme-raison:
 
 **Division en moyenne et extrême raison (φ)** (French · *Division in Extreme and Mean Ratio (Golden Section)*)
-   Partition of segment AB at X such that AB · BX = AX^2, i.e., AB / AX = AX / XB = φ = (1 + √5)/2 (Euclid II.11, VI.30); constructed by Lemoine in Problem XXXVI using a single straight line and six circles (2R_1 + R_2 + 9C_1 + 6C_3, S = 18).
+   Partition of segment AB at X such that AB · BX = AX^2, i.e., AB / AX = AX / XB = φ = (1 + √5)/2 (:ref:`Euclid II.11 <euclid:ii.11>`, :ref:`VI.30 <euclid:vi.30>`); constructed by Lemoine in Problem XXXVI using a single straight line and six circles (2R_1 + R_2 + 9C_1 + 6C_3, S = 18).
 
 .. _term-point-de-lemoine:
 

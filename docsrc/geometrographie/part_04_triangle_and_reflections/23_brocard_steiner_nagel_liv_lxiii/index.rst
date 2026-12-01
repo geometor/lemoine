@@ -3,6 +3,7 @@
 :order: 4
 :folio: 0061
 :folios: 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068
+:excerpt: Benchmarks modern triangle centers in Problems LIV–LXIII—Brocard points (S = 28 single, S = 38 pair vs. Brocard's S = 74), Steiner X(99), Tarry X(98), Gergonne X(7), Spieker X(10), Nagel X(8), Neuberg, and W.
 
 .. _lemoine-23_brocard_steiner_nagel_liv_lxiii-en:
 

@@ -3,6 +3,7 @@
 :order: 3
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035
+:excerpt: Treats all four incidence cases of common tangents to two circles (FIG. 3), replacing concentric sum and difference circles with 60-degree parallel-radius centers of similitude.
 
 .. _lemoine-13_common_tangents_xxix-en:
 

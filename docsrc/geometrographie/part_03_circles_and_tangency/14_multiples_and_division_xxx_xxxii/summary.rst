@@ -11,9 +11,6 @@ Problems XXX–XXXII: Segment Division & Parallels — Summary
 
 .. rubric:: Executive Summary & Complexity Metrics (Probs. XXX–XXXII, pp. 19–20, fols. ``0035–0036``)
 
-.. folio:: 0035
-   :page: pp. 19–20
-
 * **Scope**: Problems XXX–XXXII — :math:`n`-fold multiples, :math:`1/n` division, and :math:`p`-part proportional division (fols. ``0035``–``0036``, pp. 19–20).
 * **Parametric Complexity**:
   * **XXX** (:math:`n \cdot AB`): :math:`S = n + 4` (unmarked) or :math:`2n + 3` (marked).

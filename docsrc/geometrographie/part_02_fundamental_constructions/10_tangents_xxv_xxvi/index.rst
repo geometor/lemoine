@@ -3,6 +3,7 @@
 :order: 6
 :folio: 0030
 :folios: 0030
+:excerpt: Constructs a tangent at a boundary point in a single traced line (S = 10) and delivers two S = 18 syntheses of the external tangents from a point to a circle via Thales's semicircle.
 
 .. _lemoine-10_tangents_xxv_xxvi-en:
 

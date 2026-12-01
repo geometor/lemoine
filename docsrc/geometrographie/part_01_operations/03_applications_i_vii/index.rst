@@ -3,6 +3,7 @@
 :order: 3
 :folio: 0021
 :folios: 0021
+:excerpt: Catalogs elementary straightedge and compass primitives I–VII—drawing lines through 0, 1, or 2 points, tracing arbitrary or constrained circles, capturing a segment (2C1), and transferring an aperture.
 
 .. _lemoine-03_applications_i_vii-en:
 .. _lemoine-en-fundamental-table:
