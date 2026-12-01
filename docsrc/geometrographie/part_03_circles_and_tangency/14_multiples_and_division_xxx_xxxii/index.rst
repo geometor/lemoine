@@ -3,6 +3,7 @@
 :order: 4
 :folio: 0035
 :folios: 0035, 0036
+:excerpt: Derives parametric complexity formulas for n-fold multiples (XXX), equal n-part division (XXXI), and proportional p-part division (XXXII), decoupling execution order from proof order to reuse radii.
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-en:
 

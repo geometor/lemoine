@@ -3,6 +3,7 @@
 :order: 2
 :folio: 0056
 :folios: 0056, 0057, 0058
+:excerpt: Establishes Problem XLIX (FIG. 11) for plotting any point from proportional (S = 54) or absolute (S = 38) normal coordinates, framing the universal baseline and Lemoine's openness remark on construction lower bounds.
 
 .. _lemoine-21_normal_coordinates_xlix-en:
 

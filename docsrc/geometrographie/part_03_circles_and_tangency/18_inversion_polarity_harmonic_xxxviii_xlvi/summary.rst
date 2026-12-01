@@ -11,9 +11,6 @@ Problems XXXVIII–XLVI: Inversion, Polarity, Radical Axis & Harmonic Conjugates
 
 .. rubric:: Executive Summary & Complexity Metrics (Probs. XXXVIII–XLVI, pp. 29–33, fols. ``0045–0049``)
 
-.. folio:: 0045
-   :page: pp. 29–33
-
 * **Scope**: Problems XXXVIII–XLVI — Inversion, polarity, radical axes/centers, Cartesian plotting, similitude, and harmonic conjugates (fols. ``0045``–``0049``, pp. 29–33).
 * **Minimal-Instrument Milestones**:
   * **XXXVIII** (Circle Inversion, :math:`OA > R/2`): Compass-only :math:`5C_1 + 3C_3` (:math:`S = 8`, :ref:`concordance-circle-inversion`).

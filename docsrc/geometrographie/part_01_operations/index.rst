@@ -4,6 +4,8 @@
 :order: 1
 :folio: 0017
 :excerpt: Lemoine's historical genesis of Geometrography, ideal instrument conventions, the five canonical operations (R1, R2, C1, C2, C3), simplicity S and exactitude E, and elementary building blocks I–X.
+:card_image: _static/figures/fig_elementary_operations.svg
+:media_style: vector
 
 .. _geometrographie-part_01_operations:
 

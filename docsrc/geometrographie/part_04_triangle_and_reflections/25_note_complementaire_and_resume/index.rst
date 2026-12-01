@@ -3,6 +3,7 @@
 :order: 6
 :folio: 0076
 :folios: 0076, 0077, 0078, 0079, 0080, 0081, 0082
+:excerpt: Concludes with Lemoine's exchange with Maurice d'Ocagne on unweighted integer complexity invariants, acknowledgments of Laisant, Dunesme, and Choisy, and the complete Analytical Summary of the memoir.
 
 .. _lemoine-25_note_complementaire_and_resume-en:
 

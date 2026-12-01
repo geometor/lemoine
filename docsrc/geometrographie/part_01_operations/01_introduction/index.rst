@@ -3,6 +3,7 @@
 :order: 1
 :folio: 0017
 :folios: 0017, 0018
+:excerpt: Opens Lemoine's 1892 Pau memoir by contrasting speculative textbook brevity with geometrographic simplicity, establishing the idealized unbounded plane, ungraduated straightedge, and modern divider compass.
 
 .. _lemoine-01_introduction-en:
 .. _geometrographie-part-01-en:

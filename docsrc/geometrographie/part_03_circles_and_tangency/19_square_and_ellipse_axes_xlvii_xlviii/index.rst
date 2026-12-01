@@ -3,6 +3,7 @@
 :order: 9
 :folio: 0050
 :folios: 0050, 0051, 0052
+:excerpt: Evaluates Catalan's one-line, four-circle square construction (FIG. 9, S = 13) and exposes the hidden drafting operations (S = 33 to 56) underlying Chasles's construction of the axes of an ellipse.
 
 .. _lemoine-19_square_and_ellipse_axes_xlvii_xlviii-en:
 

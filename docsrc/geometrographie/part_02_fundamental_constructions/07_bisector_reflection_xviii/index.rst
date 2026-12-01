@@ -3,6 +3,7 @@
 :order: 3
 :folio: 0026
 :folios: 0026
+:excerpt: Solves the perpendicular bisector with an arbitrary shared radius (S = 7 vs. Euclid's S = 8) and Problem XVIII bis—pure compass-only reflection of a point across a line in S = 6.
 
 .. _lemoine-07_bisector_reflection_xviii-en:
 .. _lemoine-en-bisector-reflection:

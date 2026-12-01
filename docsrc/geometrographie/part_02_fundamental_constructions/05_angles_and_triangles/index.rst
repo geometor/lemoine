@@ -3,6 +3,7 @@
 :order: 1
 :folio: 0023
 :folios: 0023, 0024, 0025
+:excerpt: Benchmarks Problems XI–XVI for copying angles (S = 11 vs. classical S = 19), finding a third angle, and constructing triangles from ASA, SAS, SSA, and SSS data (S = 19 vs. S = 22).
 
 .. _lemoine-05_angles_and_triangles-en:
 .. _geometrographie-part-02-en:

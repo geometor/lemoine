@@ -3,6 +3,7 @@
 :order: 5
 :folio: 0037
 :folios: 0037, 0038, 0039, 0040
+:excerpt: Solves the fourth and third proportionals via power of a point and circle chords (FIGS. 4–5), reducing fourth proportional cost to S = 22 and triangle-embedded ratios bc/a and c^2/a to S = 11.
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-en:
 
