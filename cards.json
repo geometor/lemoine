@@ -507,7 +507,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/lemoine/changelog.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "changed: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text :excerpt: descriptions and representative…",
+      "description": "Declarative Collection Container Assembly: Wired all 5 Book Codex .. collection:: container pages into structure_map.json[\"collections\"] so publish assemble deterministically builds every book/chapter container and live…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"

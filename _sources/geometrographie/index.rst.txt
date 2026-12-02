@@ -1,11 +1,9 @@
+:layout: book
+:type: book
 :navigation: header
 :order: 1
-:type: book
 :nav_title: Geometrography
 :breadcrumb_title: Geometrography
-:layout: book
-:folio: 0015
-:folios: 0011, 0013, 0014, 0015
 :title: Geometrography
 :book_title: Geometrography
 :book_subtitle: La Géométrographie, ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)
@@ -13,15 +11,16 @@
 :year: 1893
 :edition_year: 1902
 :tracks: English: index | French: title-fr | Summary: summary
-:excerpt: Lemoine's foundational treatise establishing geometrography—the quantitative measurement of simplicity and exactitude in geometric constructions via five elementary operations across 25 atomic leaves and 11 paired archival plates.
+:folios: 0011, 0013, 0014, 0015
+:folio: 0015
 :kicker: AFAS Pau 1892 / Paris 1893 & Scientia 1902 · 4 Parts · 25 Atomic Leaves
 :description: Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11 calibrated archival diagrams.
+:excerpt: Lemoine's foundational treatise establishing geometrography—the quantitative measurement of simplicity and exactitude in geometric constructions via five elementary operations across 25 atomic leaves and 11 paired archival plates.
 :card_image: geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg
 :media_style: vector
 
 .. _geometrographie-index:
 
-==============
 Geometrography
 ==============
 
