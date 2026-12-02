@@ -31,7 +31,7 @@ REPO_ROOT = default_repo_root()
 
 
 def test_version_and_repo_root() -> None:
-    assert __version__ == "0.2.2"
+    assert __version__ == "0.2.4"
     assert (REPO_ROOT / "pyproject.toml").is_file()
     assert len(CODEX_UNITS) == 4
     assert len(CODEX_LEAVES) == 25

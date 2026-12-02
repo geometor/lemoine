@@ -634,5 +634,148 @@
       "kind": "blank",
       "note": "Rear binding cover scan"
     }
-  }
+  },
+  "collections": [
+    {
+      "path": "",
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "Geometrography",
+        "breadcrumb_title": "Geometrography",
+        "title": "Geometrography",
+        "book_title": "Geometrography",
+        "book_subtitle": "La Géométrographie, ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)",
+        "author": "Émile Lemoine",
+        "year": "1893",
+        "edition_year": "1902",
+        "tracks": "English: index | French: title-fr | Summary: summary",
+        "folios": "0011, 0013, 0014, 0015",
+        "folio": "0015",
+        "kicker": "AFAS Pau 1892 / Paris 1893 & Scientia 1902 · 4 Parts · 25 Atomic Leaves",
+        "description": "Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11 calibrated archival diagrams.",
+        "excerpt": "Lemoine's foundational treatise establishing geometrography—the quantitative measurement of simplicity and exactitude in geometric constructions via five elementary operations across 25 atomic leaves and 11 paired archival plates.",
+        "card_image": "geometrographie/part_03_circles_and_tangency/17_golden_section_and_inaccessible_xxxvi_xxxvii/0044.g1.svg",
+        "media_style": "vector"
+      },
+      "anchors": [
+        "geometrographie-index"
+      ],
+      "title": "Geometrography",
+      "rubric": "*La Géométrographie, ou Art des constructions géométriques* — Émile Lemoine (1892/1893 & 1902)",
+      "title_page_lines": [
+        "| **Author:** :person:`Émile Lemoine <lemoine>` (1840–1912)",
+        "| **Treatise:** *La Géométrographie, ou Art des constructions géométriques*",
+        "| **Primary Witness:** AFAS Congrès de Pau (1892) / Paris: Gauthier-Villars (1893, 66 pp., 11 engraved figures), collated with Collection *Scientia* No. 18 (1902)",
+        "| **Format:** Synchronized 4-Track Book Codex (*English · French · Summary · Notes*) — 4 Parts, 25 Atomic Leaves (100 Track Pages), 100% Folio-Linked, 11 Paired Archival Plates"
+      ],
+      "intro": ".. epigraph::\n\n   “Geometrography aims to evaluate with precision the simplicity and exactitude of geometric constructions, and to replace habitual speculative constructions with genuinely geometrographic constructions.”\n\n   — :person:`Émile Lemoine <lemoine>`, :cite:`lemoine-1892`, :cite:`lemoine-1902` (*Introduction*, p. 1)",
+      "separator_before_collection": true,
+      "collection_heading": "The Four Parts",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        "Scholarly Apparatus\n-------------------\n\n* :doc:`/concordance/index` — Canonical construction benchmarks comparing speculative textbook execution with Lemoine's *Géométrographie* (:math:`R_1, R_2, C_1, C_2, C_3`), Mascheroni (1797), and Poncelet–Steiner (1833).\n* :doc:`/bibliography/index` — Primary treatises, archival witnesses, and modern constructive literature.\n* :doc:`people/index` — Biographical register of geometers from Euclid to Lemoine, Brocard, and Tarry.\n* :doc:`glossary` — Operational and constructive geometric terminology.\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Scholarly Apparatus\n\n   concordance\n   people/index\n   glossary\n\n.. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title Pages\n\n   title-fr"
+      ]
+    },
+    {
+      "path": "part_01_operations",
+      "meta": {
+        "layout": "book",
+        "order": "1",
+        "title": "Part I: Operations & Elementary Notations",
+        "folio": "0017",
+        "excerpt": "Lemoine's historical genesis of Geometrography, ideal instrument conventions, the five canonical operations (R1, R2, C1, C2, C3), simplicity S and exactitude E, and elementary building blocks I–X.",
+        "card_image": "_static/figures/fig_elementary_operations.svg",
+        "media_style": "vector",
+        "canonical_id": "Part I"
+      },
+      "anchors": [
+        "geometrographie-part_01_operations"
+      ],
+      "title": "Part I: Operations & Elementary Notations",
+      "rubric": "*La Géométrographie* (Pau 1892 / Paris 1893, pp. 1–6) — Introduction, Exposition & Applications I–X",
+      "intro": "Lemoine's historical genesis of Geometrography, ideal instrument conventions, the five canonical operations (R1, R2, C1, C2, C3), simplicity S and exactitude E, and elementary building blocks I–X.",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Part I",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "part_02_fundamental_constructions",
+      "meta": {
+        "layout": "book",
+        "order": "2",
+        "title": "Part II: Fundamental Euclidean Constructions",
+        "folio": "0023",
+        "excerpt": "Lemoine's geometrographic re-evaluation of the canonical Euclidean textbook constructions: copying angles, triangles, Gaston Tarry's S = 9 parallels, perpendicular bisector, compass-only reflection, Thales's single-circle perpendicular, circumcircle, angle bisectors, and circle tangents.",
+        "card_image": "_static/figures/fig_parallel_comparison.svg",
+        "media_style": "vector",
+        "canonical_id": "Part II"
+      },
+      "anchors": [
+        "geometrographie-part_02_fundamental_constructions"
+      ],
+      "title": "Part II: Fundamental Euclidean Constructions",
+      "rubric": "*La Géométrographie* (Pau 1892 / Paris 1893, pp. 7–14) — Problems XI–XXVI",
+      "intro": "Lemoine's geometrographic re-evaluation of the canonical Euclidean textbook constructions: copying angles, triangles, Gaston Tarry's S = 9 parallels, perpendicular bisector, compass-only reflection, Thales's single-circle perpendicular, circumcircle, angle bisectors, and circle tangents.",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Part II",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "part_03_circles_and_tangency",
+      "meta": {
+        "layout": "book",
+        "order": "3",
+        "title": "Part III: Circles, Tangency, Proportions & Projective Geometry",
+        "folio": "0031",
+        "excerpt": "Incircle and excircles (FIG. 1), capable circular segment (FIG. 2), common tangents & centers of similitude (FIG. 3), proportional segments (FIGS. 4–5), mean proportionals (FIGS. 6–7), 1-line Golden Section (FIG. 8), inversion, polarity, radical axes, harmonic conjugates, Catalan's square (FIG. 9), and Chasles's ellipse axes.",
+        "card_image": "geometrographie/part_03_circles_and_tangency/11_incircle_xxvii/0031.g1.svg",
+        "media_style": "vector",
+        "canonical_id": "Part III"
+      },
+      "anchors": [
+        "geometrographie-part_03_circles_and_tangency"
+      ],
+      "title": "Part III: Circles, Tangency, Proportions & Projective Geometry",
+      "rubric": "*La Géométrographie* (Pau 1892 / Paris 1893, pp. 15–36) — Problems XXVII–XLVIII (FIGS. 1–9)",
+      "intro": "Incircle and excircles (FIG. 1), capable circular segment (FIG. 2), common tangents & centers of similitude (FIG. 3), proportional segments (FIGS. 4–5), mean proportionals (FIGS. 6–7), 1-line Golden Section (FIG. 8), inversion, polarity, radical axes, harmonic conjugates, Catalan's square (FIG. 9), and Chasles's ellipse axes.",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Part III",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "part_04_triangle_and_reflections",
+      "meta": {
+        "layout": "book",
+        "order": "4",
+        "title": "Part IV: Guiding Principles, Modern Triangle Geometry & Reflections",
+        "folio": "0052",
+        "excerpt": "Lemoine's Five Guiding Principles and simultaneous 1/10 & 1/15 division (FIG. 10), normal coordinates (FIG. 11), modern triangle centers X(2), X(6), Brocard, Steiner X(99), Tarry X(98), Gergonne X(7), Spieker X(10), Nagel X(8), Neuberg Φ, methodological replies to Mannheim, Brocard, and d'Ocagne, and the complete Analytical Summary.",
+        "card_image": "_static/figures/fig_lemoine_symmedian_x6.svg",
+        "media_style": "vector",
+        "canonical_id": "Part IV"
+      },
+      "anchors": [
+        "geometrographie-part_04_triangle_and_reflections"
+      ],
+      "title": "Part IV: Guiding Principles, Modern Triangle Geometry & Reflections",
+      "rubric": "*La Géométrographie* (Pau 1892 / Paris 1893, pp. 36–66) — Principes, Probs. XLIX–LXIII (FIGS. 10–11), Observations & Résumé",
+      "intro": "Lemoine's Five Guiding Principles and simultaneous 1/10 & 1/15 division (FIG. 10), normal coordinates (FIG. 11), modern triangle centers X(2), X(6), Brocard, Steiner X(99), Tarry X(98), Gergonne X(7), Spieker X(10), Nagel X(8), Neuberg Φ, methodological replies to Mannheim, Brocard, and d'Ocagne, and the complete Analytical Summary.",
+      "separator_before_collection": false,
+      "collection_heading": "Outline of Part IV",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ]
 }
