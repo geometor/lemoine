@@ -7,11 +7,14 @@ Scholarly Digital Scriptorium Book Codex (`:layout: book`) and Dual Minimal-Inst
 - `src/geometor/lemoine/`:
   - `concordance.py`: `OpCount` operation-vector algebra (`S = l1+l2+m1+m2+m3`, `E = l1+m1+m2`, `lines = l2`, `circles = m3`), `ConcordanceEntry`, `LemoineApparatus`, and SHA-256 `sources_manifest.json` verification.
   - `compile_codex.py`: Deterministic compiler generating `docsrc/geometrographie/{concordance,bibliography,persons,glossary}.rst`, mirroring JSON apparatus to `resources/`, and verifying 4-track synchronization, `.euclid-graphic` SVG layers, and zero embedded Python in treatise RST.
-  - `assemble.py`: Auditable folio-to-codex assembler powered by `photon_platform.publish.folio_assemble`, compiling all **70** visually verified 1893 content folios (`resources/geometrographie/folios/`) into `title-fr.rst` (4 frontmatter folios) and the 25 `fr.rst` leaves, compiling apparatus RST from `resources/geometrographie/*.json`, syncing all 11 calibrated `.euclid-graphic` `.g1.svg` diagrams, and injecting GitHub PR provenance tables into `notes.rst`.
+  - `assemble.py`: 100% source-first auditable folio-to-codex assembler powered by `photon_platform.publish.folio_assemble`, deterministically compiling all 152 files under `docsrc/geometrographie/` exclusively from `resources/geometrographie/` (`structure_map.json`, `folios/`, `en/`, `summaries/`, `notes/`, `people/`, and apparatus JSON) with zero-drift `--check` verification.
   - `sphinx_ext.py`: Runtime registration of the `fr` (`"French (1902)"`) Book Codex track in `photon_platform.publish.book` and offline-safe local intersphinx binding across sister `geometor/*` repositories.
   - `cli.py`: `geometor-lemoine` CLI (`summary`, `compile-apparatus`, `verify`).
 - `scripts/build_figures.py`: Exact SymPy generator emitting all 9 standalone theme-adaptive `.euclid-graphic` SVG plates into `docsrc/_static/figures/`.
 - `resources/geometrographie/`:
+  - `structure_map.json` (90 scan mappings, 5 declarative `.. collection::` containers, 25 declarative unit preambles)
+  - `folios/` (90 300-DPI scans, 70 visually verified French `<NNNN>.rst` + `<NNNN>.notes.rst`, 11 calibrated `.g1.svg`/`.g1.png` plates)
+  - `en/` (25 English tracks), `summaries/` (30 container & leaf summaries), `notes/` (25 clean notes prose sources), `people/` (28 prosopographical records)
   - `concordance.json`, `persons.json`, `citations.json`, `glossary.json`, `sources_manifest.json`
   - `sources/`: UTF-8 primary archival witnesses (`lemoine_geometrographie_fr.txt`, `mascheroni_1797_compasso_it.txt`, `steiner_1833_constructionen_de.txt`; raw `.pdf` scans are git-ignored).
 - `docsrc/geometrographie/`: 4-unit, 4-track synchronized Book Codex (`-en.rst`, `-fr.rst`, `-summary.rst`, `-notes.rst`) + critical apparatus.
