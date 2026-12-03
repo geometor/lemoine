@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.5 (2026-12-03)
+------------------
+
+- **100% Canonical Source-First Resource Architecture**: Migrated all 25 English leaf tracks (``resources/geometrographie/en/``), all 30 book/part/leaf summaries (``resources/geometrographie/summaries/``), all 25 clean notes prose sources (``resources/geometrographie/notes/``), all 28 prosopographical records (``resources/geometrographie/people/``), and declarative French leaf metadata (``structure_map.json["units"]``) under ``resources/geometrographie/``.
+- **Deterministic Full-Book Assembly & Drift Verification**: Upgraded ``src/geometor/lemoine/assemble.py`` so ``publish assemble`` deterministically builds all 152 files under ``docsrc/geometrographie/`` exclusively from ``resources/geometrographie/`` (including ``.. collection::`` containers, ``title-fr.rst``, ``fr.rst``, ``index.rst``, ``summary.rst``, ``notes.rst`` + GitHub provenance tables, ``people/``, apparatus RST, and all 11 calibrated ``.g1.svg`` diagrams) and verifies zero drift under ``--check`` (``diffs == []``).
+- **Clean-Room Rebuild Tests**: Extended ``tests/test_assemble.py`` to verify complete ``resources/geometrographie/`` coverage, byte-for-byte clean-room rebuild idempotence from an empty ``docsrc/geometrographie/``, and ``--check`` drift detection.
+
 0.2.4 (2026-12-01)
 ------------------
 
