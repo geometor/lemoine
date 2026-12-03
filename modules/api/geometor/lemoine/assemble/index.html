@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/lemoine/modules/api/geometor/lemoine/assemble/" />
-  <meta name="description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine." />
+  <meta name="description" content="Auditable 100% source-first folio-to-codex assembly pipeline for GEOMETOR Lemoine." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="geometor.lemoine.assemble — Émile Lemoine • GEOMETOR" />
-  <meta property="og:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine." />
+  <meta property="og:description" content="Auditable 100% source-first folio-to-codex assembly pipeline for GEOMETOR Lemoine." />
   <meta property="og:url" content="https://geometor.github.io/lemoine/modules/api/geometor/lemoine/assemble/" />
   <meta property="og:image" content="https://geometor.github.io/lemoine/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Émile Lemoine — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="geometor.lemoine.assemble — Émile Lemoine • GEOMETOR" />
-  <meta name="twitter:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine." />
+  <meta name="twitter:description" content="Auditable 100% source-first folio-to-codex assembly pipeline for GEOMETOR Lemoine." />
   <meta name="twitter:image" content="https://geometor.github.io/lemoine/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Émile Lemoine — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -104,12 +104,21 @@
       <div class="content body book-content" role="main">
         <section class="level-1" id="module-geometor.lemoine.assemble">
         <span id="geometor-lemoine-assemble"></span><h1>geometor.lemoine.assemble<a class="headerlink" href="#module-geometor.lemoine.assemble" title="Link to this heading">¶</a></h1>
-        <p>Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine.</p>
-        <p>Compiles the 70 visually verified 1893 French folio transcriptions under
-        <code class="docutils literal notranslate"><span class="pre">resources/geometrographie/folios/</span></code> into the 25 Book Codex <code class="docutils literal notranslate"><span class="pre">fr.rst</span></code> leaves
-        under <code class="docutils literal notranslate"><span class="pre">docsrc/geometrographie/</span></code>, synchronizes all 11 paired archival plates
-        (<code class="docutils literal notranslate"><span class="pre">.g1.png</span></code> + <code class="docutils literal notranslate"><span class="pre">.g1.svg</span></code>), and injects live GitHub scholar-audit provenance
-        tables into every leaf’s <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p>
+        <p>Auditable 100% source-first folio-to-codex assembly pipeline for GEOMETOR Lemoine.</p>
+        <p>Deterministically compiles EVERY file under <code class="docutils literal notranslate"><span class="pre">docsrc/geometrographie/</span></code> exclusively
+        from canonical sources under <code class="docutils literal notranslate"><span class="pre">resources/geometrographie/</span></code>:</p>
+        <ul class="simple">
+        <li><p><code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> -&gt; 5 <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> pages</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/{0011,0013,0014,0015}.rst</span></code> -&gt; <code class="docutils literal notranslate"><span class="pre">title-fr.rst</span></code></p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code> + <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;units&quot;]</span></code> -&gt; 25 French <code class="docutils literal notranslate"><span class="pre">fr.rst</span></code> leaves</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">en/&lt;slug&gt;.rst</span></code> -&gt; 25 English <code class="docutils literal notranslate"><span class="pre">index.rst</span></code> leaves (folio-normalized)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summaries/{book_root,&lt;part&gt;,&lt;slug&gt;}.rst</span></code> -&gt; 30 container &amp; leaf <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> tracks</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes/&lt;slug&gt;.rst</span></code> + GitHub PR provenance tables -&gt; 25 <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> leaves</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.g1.svg</span></code> -&gt; 11 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> diagrams</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">people/*.rst</span></code> -&gt; 28 prosopographical directory records</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">{concordance,glossary,persons,citations}.json</span></code> -&gt; <code class="docutils literal notranslate"><span class="pre">concordance.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>,
+        and mirrored <code class="docutils literal notranslate"><span class="pre">resources/*.json</span></code></p></li>
+        </ul>
         <p>Usage:</p>
         <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">lemoine</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
         <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">lemoine</span><span class="o">.</span><span class="n">assemble</span>
@@ -141,16 +150,19 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.collect_edition_folios" title="geometor.lemoine.assemble.collect_edition_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">collect_edition_folios</span></code></a>(repo_root) → dict[str, list[photon_platform.publish.folio_assemble.FolioRecord]]</p></td>
         <td><p>Load all transcribed body folios and group them by canonical unit ID.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.inject_provenance_into_notes" title="geometor.lemoine.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.compose_unit_notes" title="geometor.lemoine.assemble.compose_unit_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compose_unit_notes</span></code></a>(prose_rst, folios, *, repo_root, ...) → str</p></td>
+        <td><p>Combine canonical notes prose with the generated GitHub scholar-audit provenance table.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.inject_provenance_into_notes" title="geometor.lemoine.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
         <td><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.compile_title_fr_rst" title="geometor.lemoine.assemble.compile_title_fr_rst"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_title_fr_rst</span></code></a>(frontmatter_folios) → str</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.compile_title_fr_rst" title="geometor.lemoine.assemble.compile_title_fr_rst"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_title_fr_rst</span></code></a>(frontmatter_folios) → str</p></td>
         <td><p>Compile <code class="docutils literal notranslate"><span class="pre">docsrc/geometrographie/title-fr.rst</span></code> from vetted 1893 French frontmatter folios.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.assemble_edition" title="geometor.lemoine.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write]) → dict[str, Any]</p></td>
-        <td><p>Audit and compile frontmatter, apparatus, and all 25 French leaves of <em>La Géométrographie</em> (1893).</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.assemble_edition" title="geometor.lemoine.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write]) → dict[str, Any]</p></td>
+        <td><p>Audit and deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/geometrographie/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/geometrographie/</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.main" title="geometor.lemoine.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.lemoine.assemble.main" title="geometor.lemoine.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
         <td><p></p></td>
         </tr>
         </tbody>
@@ -186,6 +198,12 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.lemoine.assemble.compose_unit_notes">
+        <span class="sig-prename descclassname"><span class="pre">geometor.lemoine.assemble.</span></span><span class="sig-name descname"><span class="pre">compose_unit_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prose_rst</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.lemoine.assemble.compose_unit_notes" title="Link to this definition">¶</a></dt>
+        <dd><p>Combine canonical notes prose with the generated GitHub scholar-audit provenance table.</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="geometor.lemoine.assemble.inject_provenance_into_notes">
         <span class="sig-prename descclassname"><span class="pre">geometor.lemoine.assemble.</span></span><span class="sig-name descname"><span class="pre">inject_provenance_into_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.lemoine.assemble.inject_provenance_into_notes" title="Link to this definition">¶</a></dt>
         <dd><p>Insert or refresh the GitHub scholar-audit provenance table in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
@@ -200,7 +218,7 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.lemoine.assemble.assemble_edition">
         <span class="sig-prename descclassname"><span class="pre">geometor.lemoine.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.lemoine.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
-        <dd><p>Audit and compile frontmatter, apparatus, and all 25 French leaves of <em>La Géométrographie</em> (1893).</p>
+        <dd><p>Audit and deterministically compile 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/geometrographie/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/geometrographie/</span></code>.</p>
         </dd></dl>
 
         <dl class="py function">
@@ -301,7 +319,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=6ffd866b"></script>
+  <script src="../../../../../_static/documentation_options.js?v=cb850272"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

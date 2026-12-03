@@ -507,7 +507,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/lemoine/changelog.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "Declarative Collection Container Assembly: Wired all 5 Book Codex .. collection:: container pages into structure_map.json[\"collections\"] so publish assemble deterministically builds every book/chapter container and live…",
+      "description": "100% Canonical Source-First Resource Architecture: Migrated all 25 English leaf tracks (resources/geometrographie/en/), all 30 book/part/leaf summaries (resources/geometrographie/summaries/), all 25 clean notes prose sources…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
@@ -3757,7 +3757,7 @@
       "title": "geometor.lemoine.assemble",
       "url": "https://geometor.github.io/lemoine/modules/api/geometor/lemoine/assemble/",
       "kicker": "GEOMETOR • lemoine",
-      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine.",
+      "description": "Auditable 100% source-first folio-to-codex assembly pipeline for GEOMETOR Lemoine.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "geometor.lemoine.assemble"

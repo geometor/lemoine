@@ -5,13 +5,21 @@ geometor.lemoine.assemble
 
 .. autoapi-nested-parse::
 
-   Auditable folio-to-codex assembly pipeline for GEOMETOR Lemoine.
+   Auditable 100% source-first folio-to-codex assembly pipeline for GEOMETOR Lemoine.
 
-   Compiles the 70 visually verified 1893 French folio transcriptions under
-   ``resources/geometrographie/folios/`` into the 25 Book Codex ``fr.rst`` leaves
-   under ``docsrc/geometrographie/``, synchronizes all 11 paired archival plates
-   (``.g1.png`` + ``.g1.svg``), and injects live GitHub scholar-audit provenance
-   tables into every leaf's ``notes.rst``.
+   Deterministically compiles EVERY file under ``docsrc/geometrographie/`` exclusively
+   from canonical sources under ``resources/geometrographie/``:
+
+   - ``structure_map.json["collections"]`` -> 5 ``.. collection::`` container ``index.rst`` pages
+   - ``folios/{0011,0013,0014,0015}.rst`` -> ``title-fr.rst``
+   - ``folios/<NNNN>.rst`` + ``structure_map.json["units"]`` -> 25 French ``fr.rst`` leaves
+   - ``en/<slug>.rst`` -> 25 English ``index.rst`` leaves (folio-normalized)
+   - ``summaries/{book_root,<part>,<slug>}.rst`` -> 30 container & leaf ``summary.rst`` tracks
+   - ``notes/<slug>.rst`` + GitHub PR provenance tables -> 25 ``notes.rst`` leaves
+   - ``folios/<NNNN>.g1.svg`` -> 11 calibrated ``.euclid-graphic`` diagrams
+   - ``people/*.rst`` -> 28 prosopographical directory records
+   - ``{concordance,glossary,persons,citations}.json`` -> ``concordance.rst``, ``glossary.rst``,
+     and mirrored ``resources/*.json``
 
    Usage::
 
@@ -37,6 +45,7 @@ Functions
 
    geometor.lemoine.assemble.collect_frontmatter_folios
    geometor.lemoine.assemble.collect_edition_folios
+   geometor.lemoine.assemble.compose_unit_notes
    geometor.lemoine.assemble.inject_provenance_into_notes
    geometor.lemoine.assemble.compile_title_fr_rst
    geometor.lemoine.assemble.assemble_edition
@@ -68,6 +77,11 @@ Module Contents
    Load all transcribed body folios and group them by canonical unit ID.
 
 
+.. py:function:: compose_unit_notes(prose_rst: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
+
+   Combine canonical notes prose with the generated GitHub scholar-audit provenance table.
+
+
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
 
    Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
@@ -80,7 +94,7 @@ Module Contents
 
 .. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
 
-   Audit and compile frontmatter, apparatus, and all 25 French leaves of *La Géométrographie* (1893).
+   Audit and deterministically compile 100% of ``docsrc/geometrographie/`` from ``resources/geometrographie/``.
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int
