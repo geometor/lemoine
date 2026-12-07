@@ -6,10 +6,10 @@
 
 .. _lemoine-21_normal_coordinates_xlix-notes:
 
-Problem XLIX: Constructing a Point from Normal Coordinates — Scholarly Notes
-============================================================================
+Problem XLIX — Notes
+====================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Prob. XLIX, fols. ``0056–0058``)
+.. rubric:: Constructing a Point from Normal Coordinates — Archival Folio Provenance, Textual Collation & Cross-References (Prob. XLIX, fols. ``0056–0058``)
 
 * **Primary Witness**: Folios ``0056``–``0058`` (printed pp. 40–42); **FIG. 11** (the final printed figure of the 1893 Pau memoir) appears on folio ``0056`` (p. 40).
 * **Baseline Benchmark for ETC Centers**: Notice that Problem XLIX's :math:`S = 54` serves directly as the classical trilinear-coordinate benchmark for the Lemoine Symmedian Point :math:`K = X(6)` (trilinears :math:`a : b : c`, :ref:`concordance-lemoine-point-x6`), which Lemoine halves to :math:`S = 27` in Problem LI!

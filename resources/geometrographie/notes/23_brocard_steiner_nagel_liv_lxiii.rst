@@ -6,10 +6,10 @@
 
 .. _lemoine-23_brocard_steiner_nagel_liv_lxiii-notes:
 
-Problems LIV–LXIII: Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel & Neuberg — Scholarly Notes
-=================================================================================================
+Problems LIV–LXIII — Notes
+==========================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. LIV–LXIII, fols. ``0061–0068``)
+.. rubric:: Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel & Neuberg Points — Archival Folio Provenance, Textual Collation & Cross-References (Probs. LIV–LXIII, fols. ``0061–0068``)
 
 * **Primary Witness**: Folios ``0061``–``0068`` (printed pp. 45–52).
 * **Continuous Transformation**: In Problems LX and LXI (folios ``0064``–``0065``), Lemoine invokes his signature *transformation continue en A, B, C*—the algebraic sign-substitution rule (:math:`a \to -a, b \to b, c \to c`) generating three associate points from any triangle center without redrawing the logic.

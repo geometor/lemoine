@@ -6,10 +6,10 @@
 
 .. _lemoine-25_note_complementaire_and_resume-notes:
 
-Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index) — Scholarly Notes
-==============================================================================================
+Complementary Note and Analytical Summary by Order of Subject Matter — Notes
+============================================================================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Note & Résumé, fols. ``0076–0082``)
+.. rubric:: Replies to d'Ocagne, Laisant, Dunesme & Complete Analytical Summary — Archival Folio Provenance, Textual Collation & Cross-References (Note & Résumé, fols. ``0076–0082``)
 
 * **Primary Witness**: Folios ``0076``–``0082`` (printed pp. 60–66, terminating the 1893 Gauthier-Villars print, colophon *Imprimerie Chaix, rue Bergère, 20, Paris. — 3438-2-93.*).
 * **Textual Collation & Editorial Context**:

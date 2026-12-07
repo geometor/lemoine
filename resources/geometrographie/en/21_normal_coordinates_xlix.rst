@@ -3,14 +3,13 @@
 :order: 2
 :folio: 0056
 :folios: 0056, 0057, 0058
-:excerpt: Establishes Problem XLIX (FIG. 11) for plotting any point from proportional (S = 54) or absolute (S = 38) normal coordinates, framing the universal baseline and Lemoine's openness remark on construction lower bounds.
+:excerpt: Constructing a point from normal coordinates (FIG. 11): plots any triangle center from proportional (S = 54) or absolute (S = 38) trilinear coordinates, establishing the universal baseline for modern triangle geometry.
 
 .. _lemoine-21_normal_coordinates_xlix-en:
 
-Problem XLIX: Constructing a Point from Normal Coordinates
-==========================================================
+Problem XLIX
+============
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 40–42, fols. ``0056–0058``)
 
 The new geometry of the triangle makes even more evident how indispensable it is to occupy oneself systematically with *the art of constructions*, for everything relating to it, in the matter of constructions, reduces in the last analysis to the construction of *remarkable* points—that is, those whose *normal* [*]_ coordinates, expressed as functions of the elements of the triangle, exhibit cyclic symmetry.
 

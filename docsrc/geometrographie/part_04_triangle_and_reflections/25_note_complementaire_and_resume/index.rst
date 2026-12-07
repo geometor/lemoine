@@ -3,14 +3,12 @@
 :order: 6
 :folio: 0076
 :folios: 0076, 0077, 0078, 0079, 0080, 0081, 0082
-:excerpt: Concludes with Lemoine's exchange with Maurice d'Ocagne on unweighted integer complexity invariants, acknowledgments of Laisant, Dunesme, and Choisy, and the complete Analytical Summary of the memoir.
+:excerpt: Replies to Maurice d'Ocagne, Laisant, Dunesme, and the complete Analytical Summary: defends unweighted integer complexity invariants, cites historical drawing practices, and closes with Lemoine's subject-ordered index of all 63 constructions.
 
 .. _lemoine-25_note_complementaire_and_resume-en:
 
-Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index)
-============================================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 60–66, fols. ``0076–0082``)
+Complementary Note and Analytical Summary by Order of Subject Matter
+====================================================================
 
 My friend M. :person:`Maurice d'Ocagne <docagne>`, who kindly presented this memoir to the Section of Mathematics, wrote me a gracious letter regarding it from which I extract the following lines: 
 "... I believe that from the point of view of pure speculation, a solution capable of being summed up in briefer language will always be preferred to another, even if the latter were simpler in the absolute sense you give to that word; one must indeed note 

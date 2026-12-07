@@ -8,10 +8,10 @@
 .. _geometrographie-part-02-summary:
 .. _geometrographie-unit-2-summary:
 
-Problems XI–XVI: Copying Angles & Constructing Triangles — Summary
-==================================================================
+Problems XI–XVI — Summary
+=========================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XI–XVI, pp. 7–9, fols. ``0023–0025``)
+.. rubric:: Copying Angles & Constructing Triangles — Executive Summary & Complexity Metrics (Probs. XI–XVI, pp. 7–9, fols. ``0023–0025``)
 
 * **Scope**: Problems XI–XVI (fols. ``0023``–``0025``, pp. 7–9).
 * **Benchmarks**:

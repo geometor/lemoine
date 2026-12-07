@@ -1,12 +1,12 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Part II: Fundamental Euclidean Constructions
+:title: Part II: Fundamental Euclidean Constructions — Summary
 
 .. _geometrographie-part_02_fundamental_constructions-summary:
 
-Summary — Part II: Fundamental Euclidean Constructions (pp. 7–14)
-=================================================================
+Part II: Fundamental Euclidean Constructions — Summary
+======================================================
 
 .. summary::
 

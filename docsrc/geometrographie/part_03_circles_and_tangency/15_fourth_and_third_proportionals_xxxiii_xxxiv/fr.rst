@@ -7,8 +7,8 @@
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-fr:
 
-Problèmes XXXIII–XXXIV bis : Quatrième et troisième proportionnelles
-====================================================================
+Problèmes XXXIII–XXXIV bis
+==========================
 
 **XXXIII.** — *Construire la quatrième proportionnelle* :g:`X` *à trois droites données* :math:`M, N, P` ;
 :math:`X = \frac{N \cdot P}{M}`, ou : *Diviser une longueur* :g:`P` *proportionnellement à deux longueurs données* :g:`M` *et* :g:`N`.

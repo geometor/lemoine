@@ -6,10 +6,10 @@
 
 .. _lemoine-04_applications_viii_x-notes:
 
-Applications VIII–X: Segment Transfer & Equidistant Points — Scholarly Notes
-============================================================================
+Applications VIII–X — Notes
+===========================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Apps. VIII–X, fols. ``0022``)
+.. rubric:: Segment Transfer & Equidistant Points — Archival Folio Provenance, Textual Collation & Cross-References (Apps. VIII–X, fols. ``0022``)
 
 * **Primary Witness**: Folio ``0022`` (printed p. 6 of the 1893 Pau memoir).
 * **Scan Verification**: Direct reading of ``0022.png`` restores the exact canonical identities of Applications IX (*arbitrary circle through two points*, :math:`3C_1 + 3C_3`) and X (*equidistant point*, :math:`2C_1 + 2C_3`), together with Lemoine's :math:`n`-fold stepping formulas later invoked in Problems XXX and XXXI.

@@ -66,6 +66,7 @@ def test_source_first_resources_completeness() -> None:
         txt = notes_src.read_text(encoding="utf-8")
         assert PROVENANCE_BEGIN not in txt, f"Generated provenance marker leaked into {notes_src}"
         assert PROVENANCE_END not in txt, f"Generated provenance marker leaked into {notes_src}"
+        assert "provenance-colophon" not in txt
         assert "Primary-Source Folio Traceability" not in txt
 
     smap = json.loads((res_dir / "structure_map.json").read_text(encoding="utf-8"))
@@ -151,4 +152,95 @@ def test_lemoine_compiled_tracks_purity_and_provenance() -> None:
 
         notes_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
         assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
-        assert "Primary-Source Folio Traceability" in notes_txt
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "Primary-Source Folio Traceability" not in notes_txt
+
+
+def _extract_headings(rst_text: str) -> list[tuple[str, str, int]]:
+    """Return ``(adornment_char, heading_text, underline_len)`` for all underlined headings."""
+    lines = rst_text.splitlines()
+    out: list[tuple[str, str, int]] = []
+    for i in range(len(lines) - 1):
+        ul = lines[i + 1]
+        h = lines[i]
+        if (
+            len(ul) >= 3
+            and len(set(ul)) == 1
+            and ul[0] in "=-~^\"*+#"
+            and h.strip()
+            and not h.lstrip().startswith("..")
+        ):
+            out.append((ul[0], h, len(ul)))
+    return out
+
+
+def test_primary_source_title_parity_and_heading_hygiene() -> None:
+    """Enforce 1893/1902 primary-source title parity, clean EN/FR/Summary/Notes tracks, and zero ALL-CAPS headings."""
+    book_dir = PROJECT_ROOT / "docsrc" / "geometrographie"
+    smap = json.loads(
+        (PROJECT_ROOT / "resources" / "geometrographie" / "structure_map.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    units_meta = smap["units"]
+
+    forbidden_fr_words = re.compile(
+        r"\b(Problem|Problems|Various|Complementary|Principles|French|English|Summary|Notes)\b"
+    )
+    forbidden_gloss_re = re.compile(
+        r"(:math:|Français|—\s*French|\(189[23]\)|\(1902\))"
+    )
+
+    # Preserve docsrc/sources/ hygiene (no generated _stats.rst.inc)
+    assert not (PROJECT_ROOT / "docsrc" / "sources" / "_stats.rst.inc").exists()
+    sources_idx = (PROJECT_ROOT / "docsrc" / "sources" / "index.rst").read_text(encoding="utf-8")
+    assert "_stats.rst.inc" not in sources_idx
+
+    # Check every RST file under docsrc/geometrographie/ for valid underline lengths & zero ALL-CAPS headings
+    for rst_path in sorted(book_dir.rglob("*.rst")):
+        text = rst_path.read_text(encoding="utf-8")
+        headings = _extract_headings(text)
+        eq_headings = [h for ch, h, _ul in headings if ch == "="]
+        assert len(eq_headings) == 1, f"Expected exactly 1 H1 in {rst_path}, got {eq_headings}"
+        for _ch, h, ul_len in headings:
+            assert ul_len >= len(h), f"Short RST underline ({ul_len} < {len(h)}) for {h!r} in {rst_path}"
+            alpha_only = re.sub(r"[^A-Za-zÀ-ÿ]+", "", h)
+            # Exclude pure Roman numerals
+            if alpha_only and not re.fullmatch(r"[IVXLCDM]+", alpha_only):
+                assert not h.isupper(), f"Legacy ALL-CAPS heading {h!r} in {rst_path}"
+
+    # Verify all 25 atomic leaves across fr.rst, index.rst, summary.rst, and notes.rst
+    for part_id, leaf_id, _folio, expected_en_h1 in CODEX_LEAVES:
+        unit_id = f"geometrographie/{part_id}/{leaf_id}"
+        unit_dir = book_dir / part_id / leaf_id
+        expected_fr_h1 = units_meta[unit_id]["heading_fr"]
+
+        fr_txt = (unit_dir / "fr.rst").read_text(encoding="utf-8")
+        en_txt = (unit_dir / "index.rst").read_text(encoding="utf-8")
+        sum_txt = (unit_dir / "summary.rst").read_text(encoding="utf-8")
+        notes_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
+
+        fr_h1 = next(h for ch, h, _ in _extract_headings(fr_txt) if ch == "=")
+        en_h1 = next(h for ch, h, _ in _extract_headings(en_txt) if ch == "=")
+        sum_h1 = next(h for ch, h, _ in _extract_headings(sum_txt) if ch == "=")
+        notes_h1 = next(h for ch, h, _ in _extract_headings(notes_txt) if ch == "=")
+
+        assert fr_h1 == expected_fr_h1
+        assert en_h1 == expected_en_h1
+        assert sum_h1 == f"{expected_en_h1} — Summary"
+        assert notes_h1 == f"{expected_en_h1} — Notes"
+
+        # No invented editorial topic subtitles bolted onto primary H1s
+        assert ":" not in fr_h1, f"Editorial subtitle colon in FR H1: {fr_h1!r}"
+        assert ":" not in en_h1, f"Editorial subtitle colon in EN H1: {en_h1!r}"
+        assert not forbidden_fr_words.search(fr_h1), f"English token in FR H1: {fr_h1!r}"
+        assert not forbidden_gloss_re.search(fr_h1), f"Forbidden gloss in FR H1: {fr_h1!r}"
+        assert not forbidden_gloss_re.search(en_h1), f"Forbidden gloss in EN H1: {en_h1!r}"
+        assert "(" not in en_h1 and ")" not in en_h1, f"Parenthetical gloss in EN H1: {en_h1!r}"
+
+        # No editorial English Translation rubric banner on primary English track
+        assert "(English Translation," not in en_txt, f"Editorial rubric banner still in {unit_id}/index.rst"
+        assert re.search(r"^:excerpt:\s+\S+", en_txt, re.MULTILINE), f"Missing :excerpt: in {unit_id}/index.rst"
+        assert ".. rubric::" in sum_txt, f"Missing scannable topic rubric in {unit_id}/summary.rst"
+        assert ".. rubric::" in notes_txt, f"Missing scannable topic rubric in {unit_id}/notes.rst"

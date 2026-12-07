@@ -3,14 +3,12 @@
 :order: 5
 :folio: 0028
 :folios: 0028, 0029, 0030
-:excerpt: Optimizes the triangle circumcircle X(3) by sharing a compass arc across mediatrices (S = 15), reduces angle bisection to S = 9, bisects an arc in S = 7, and bisects an angle with an inaccessible vertex.
+:excerpt: Circumcircle X(3) and angle or arc bisectors: optimizes the circumcircle by sharing a compass arc across mediatrices (S = 15), reduces angle bisection to S = 9, bisects an arc in S = 7, and bisects an angle with an inaccessible vertex.
 
 .. _lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-en:
 
-Problems XXI–XXIV: Circumcircle & Angle Bisectors
-=================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 12–14, fols. ``0028–0030``)
+Problems XXI–XXIV
+=================
 
 **XXI.** — *To describe a circumference passing through three given points.*
 

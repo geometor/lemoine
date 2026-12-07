@@ -7,8 +7,8 @@
 
 .. _lemoine-23_brocard_steiner_nagel_liv_lxiii-fr:
 
-Problèmes LIV–LXIII : Points de Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel et Neuberg
-============================================================================================
+Problèmes LIV–LXIII
+===================
 
 **LIV.** — *Placer un* :term:`point de BROCARD <points-de-brocard>`.
 

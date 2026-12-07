@@ -6,10 +6,10 @@
 
 .. _lemoine-10_tangents_xxv_xxvi-summary:
 
-Problems XXV–XXVI: Tangents to a Given Circle — Summary
-=======================================================
+Problems XXV–XXVI — Summary
+===========================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XXV–XXVI, p. 14, fols. ``0030``)
+.. rubric:: Tangents to a Given Circle — Executive Summary & Complexity Metrics (Probs. XXV–XXVI, p. 14, fols. ``0030``)
 
 * **Scope**: Problems XXV and XXVI — Circle tangents (fol. ``0030``, p. 14).
 * **Problem XXV (Tangent at Boundary Point)**: Single-line equal-radius construction :math:`2R_1 + R_2 + 4C_1 + 3C_3` (:math:`S = 10, E = 6`, 1 line, 3 circles vs. classical :math:`S = 11`, 3 lines, 1 circle).

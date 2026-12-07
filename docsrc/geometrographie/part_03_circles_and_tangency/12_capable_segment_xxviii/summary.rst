@@ -6,10 +6,10 @@
 
 .. _lemoine-12_capable_segment_xxviii-summary:
 
-Problem XXVIII: Circular Segment Capable of a Given Angle — Summary
-===================================================================
+Problem XXVIII — Summary
+========================
 
-.. rubric:: Executive Summary & Complexity Metrics (Prob. XXVIII, p. 16, fols. ``0032``)
+.. rubric:: Circular Segment Capable of a Given Angle — Executive Summary & Complexity Metrics (Prob. XXVIII, p. 16, fols. ``0032``)
 
 * **Scope**: Problem XXVIII — Circular segment capable of a given angle (fol. ``0032``, p. 16, **FIG. 2**).
 * **Geometric Economy**: Eliminates the classical tangent line and tangent perpendicular (:ref:`Euclid III.33 <euclid:iii.33>`) by doubling the given angle on :math:`C(AB)` and cutting :math:`PQ` directly with chord :math:`BD` at center :math:`O` (:math:`S = 23`, 2 lines, 6 circles).

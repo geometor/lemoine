@@ -8,9 +8,8 @@
 :kind: body
 :status: ok
 
-EXPOSITION DE LA THÉORIE DE LA SIMPLICITÉ
-ET DE L'EXACTITUDE
-=========================================
+EXPOSITION DE LA THÉORIE DE LA SIMPLICITÉ ET DE L'EXACTITUDE
+============================================================
 
 Une construction exécutée avec la règle et le compas ne comporte que les opérations élémentaires suivantes :
 

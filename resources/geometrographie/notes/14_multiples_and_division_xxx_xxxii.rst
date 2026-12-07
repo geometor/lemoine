@@ -6,10 +6,10 @@
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-notes:
 
-Problems XXX–XXXII: Segment Division & Parallels — Scholarly Notes
-==================================================================
+Problems XXX–XXXII — Notes
+==========================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXX–XXXII, fols. ``0035–0036``)
+.. rubric:: Segment Division & Parallels — Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXX–XXXII, fols. ``0035–0036``)
 
 * **Primary Witness**: Folios ``0035``–``0036`` (printed pp. 19–20).
 * **Foreshadowing**: Lemoine's *Remarque* on folio ``0036`` (p. 20) directly prepares his astonishing equilateral-triangle simultaneous :math:`1/10` and :math:`1/15` division in *Principes* (**FIG. 10**, fol. ``0054``, p. 38), which slashes error accumulation for large :math:`n`.

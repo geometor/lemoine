@@ -7,8 +7,8 @@
 
 .. _lemoine-20_principles_and_rational_division-fr:
 
-Principes de Géométrographie et division simultanée en 1/10 et 1/15
-===================================================================
+Principes de l'art de la construction géométrique
+=================================================
 
 Nous avons dit plus haut que l'art des constructions géométriques ou *Géométrographie* reposait sur des *principes* de la plus
 extrême simplicité ; la digression à propos des constructions de MM. :person:`Chasles <chasles>` et :person:`Mannheim <mannheim>` nous a fait différer l'énoncé de

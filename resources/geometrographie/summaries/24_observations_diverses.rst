@@ -6,10 +6,10 @@
 
 .. _lemoine-24_observations_diverses-summary:
 
-Various Observations: Idealizations, Oran Notation & Replies to Mannheim and Brocard — Summary
-==============================================================================================
+Various Observations on the Art of Geometric Constructions — Summary
+====================================================================
 
-.. rubric:: Executive Summary & Complexity Metrics (Observations, pp. 52–60, fols. ``0068–0076``)
+.. rubric:: Idealizations, Oran Notation & Replies to Mannheim and Brocard — Executive Summary & Complexity Metrics (Observations, pp. 52–60, fols. ``0068–0076``)
 
 * **Scope**: *Observations diverses* (fols. ``0068``–``0076``, pp. 52–60).
 * **Four Polemical & Methodological Pillars**:

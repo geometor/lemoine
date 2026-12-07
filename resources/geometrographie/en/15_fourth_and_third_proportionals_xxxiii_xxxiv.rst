@@ -3,14 +3,13 @@
 :order: 5
 :folio: 0037
 :folios: 0037, 0038, 0039, 0040
-:excerpt: Solves the fourth and third proportionals via power of a point and circle chords (FIGS. 4–5), reducing fourth proportional cost to S = 22 and triangle-embedded ratios bc/a and c^2/a to S = 11.
+:excerpt: Fourth and third proportionals (FIGS. 4–5): applies power of a point and circle chords to reduce fourth proportional cost to S = 22 and triangle-embedded ratios bc/a and c^2/a to S = 11.
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-en:
 
-Problems XXXIII–XXXIV bis: Fourth & Third Proportionals
-=======================================================
+Problems XXXIII–XXXIV bis
+=========================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 21–24, fols. ``0037–0040``)
 
 **XXXIII.** — *To construct the fourth proportional* :g:`X` *to three given straight lines* :math:`M, N, P`; :math:`X = \frac{N \cdot P}{M}`, or: *To divide a length* :g:`P` *proportionally to two given lengths* :g:`M` *and* :g:`N`.
 

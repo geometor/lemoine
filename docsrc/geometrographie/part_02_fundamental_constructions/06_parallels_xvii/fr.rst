@@ -8,8 +8,8 @@
 .. _lemoine-06_parallels_xvii-fr:
 .. _lemoine-fr-parallel-tarry:
 
-Problème XVII : Parallèle menée par un point extérieur
-======================================================
+Problème XVII
+=============
 
 **XVII.** — *Par un point* :g:`A` *pris hors d'une droite* :g:`BC`, *mener une parallèle à cette droite.*
 

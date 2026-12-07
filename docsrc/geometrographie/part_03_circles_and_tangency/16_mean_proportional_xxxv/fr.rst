@@ -7,8 +7,8 @@
 
 .. _lemoine-16_mean_proportional_xxxv-fr:
 
-Problème XXXV : Moyenne proportionnelle entre deux longueurs
-============================================================
+Problème XXXV
+=============
 
 **XXXV.** — *Construire la moyenne proportionnelle entre deux droites données* :math:`M` *et* :math:`N`, :math:`X^2 = M \cdot N`.
 

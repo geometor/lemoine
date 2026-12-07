@@ -3,17 +3,16 @@
 :order: 1
 :folio: 0023
 :folios: 0023, 0024, 0025
-:excerpt: Benchmarks Problems XI–XVI for copying angles (S = 11 vs. classical S = 19), finding a third angle, and constructing triangles from ASA, SAS, SSA, and SSS data (S = 19 vs. S = 22).
+:excerpt: Copying angles and constructing triangles: benchmarks angle transfer (S = 11 vs. classical S = 19), finding a third angle, and constructing triangles from ASA, SAS, SSA, and SSS data (S = 19 vs. S = 22).
 
 .. _lemoine-05_angles_and_triangles-en:
 .. _geometrographie-part-02-en:
 .. _geometrographie-unit-2-en:
 .. _lemoine-en-copy-angle-triangles:
 
-Problems XI–XVI: Copying Angles & Constructing Triangles
-========================================================
+Problems XI–XVI
+===============
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 7–9, fols. ``0023–0025``)
 
 **XI.** — *Through a given point* :g:`B` *on a straight line* :g:`BC`, *to draw a second straight line making with the first an angle equal to a given angle* :g:`DAE` [*]_ .
 

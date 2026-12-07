@@ -6,10 +6,10 @@
 
 .. _lemoine-07_bisector_reflection_xviii-notes:
 
-Problems XVIII & XVIII bis: Perpendicular Bisector & Point Reflection — Scholarly Notes
-=======================================================================================
+Problems XVIII and XVIII bis — Notes
+====================================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Prob. XVIII, fols. ``0026``)
+.. rubric:: Perpendicular Bisector & Point Reflection — Archival Folio Provenance, Textual Collation & Cross-References (Prob. XVIII, fols. ``0026``)
 
 * **Primary Witness**: Folio ``0026`` (printed p. 10).
 * **Crucial Primitive**: Lemoine reuses Problem XVIII *bis*'s zero-line reflection inside Problem XX (perpendicular from an external point), Problem LVIII (:math:`S/R` and :math:`2S/R`), and his :math:`S = 27` symmedian construction (Problem LI).

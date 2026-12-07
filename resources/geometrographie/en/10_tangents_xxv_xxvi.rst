@@ -3,14 +3,13 @@
 :order: 6
 :folio: 0030
 :folios: 0030
-:excerpt: Constructs a tangent at a boundary point in a single traced line (S = 10) and delivers two S = 18 syntheses of the external tangents from a point to a circle via Thales's semicircle.
+:excerpt: Tangents to a given circle: constructs a tangent at a boundary point in a single traced line (S = 10) and delivers two S = 18 syntheses of external tangents from an exterior point via Thales's semicircle.
 
 .. _lemoine-10_tangents_xxv_xxvi-en:
 
-Problems XXV–XXVI: Tangents to a Given Circle
-=============================================
+Problems XXV–XXVI
+=================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, p. 14, fols. ``0030``)
 
 **XXV.** — *To trace through a point* :g:`A` *taken upon a circumference of center* :g:`O` *a tangent to the circumference.*
 

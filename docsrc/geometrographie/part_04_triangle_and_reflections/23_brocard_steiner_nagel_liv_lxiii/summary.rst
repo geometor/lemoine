@@ -6,10 +6,10 @@
 
 .. _lemoine-23_brocard_steiner_nagel_liv_lxiii-summary:
 
-Problems LIV–LXIII: Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel & Neuberg — Summary
-=========================================================================================
+Problems LIV–LXIII — Summary
+============================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. LIV–LXIII, pp. 45–52, fols. ``0061–0068``)
+.. rubric:: Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel & Neuberg Points — Executive Summary & Complexity Metrics (Probs. LIV–LXIII, pp. 45–52, fols. ``0061–0068``)
 
 * **Scope**: Problems LIV–LXIII — Modern triangle centers from Brocard to Neuberg and :math:`W` (fols. ``0061``–``0068``, pp. 45–52).
 * **Triangle Center Cost Table**:

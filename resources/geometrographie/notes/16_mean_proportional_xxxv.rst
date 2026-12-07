@@ -6,10 +6,10 @@
 
 .. _lemoine-16_mean_proportional_xxxv-notes:
 
-Problem XXXV: Mean Proportional Between Two Segments — Scholarly Notes
-======================================================================
+Problem XXXV — Notes
+====================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Prob. XXXV, fols. ``0040–0043``)
+.. rubric:: Mean Proportional Between Two Segments — Archival Folio Provenance, Textual Collation & Cross-References (Prob. XXXV, fols. ``0040–0043``)
 
 * **Primary Witness**: Folios ``0040``–``0043`` (printed pp. 24–27); **FIG. 6** on fol. ``0042`` (p. 26) and **FIG. 7** on fol. ``0043`` (p. 27).
 * **Credit Attribution**: Lemoine explicitly cites *Edm.-Aug. Gouzy, de Lausanne* (*Nouvelles Annales de Mathématiques*, 1857, p. 125) on folio ``0041`` (p. 25), emphasizing that Gouzy stated the geometric construction without realizing its extraordinary operational simplicity until *Géométrographie* quantified it at :math:`S = 14`.

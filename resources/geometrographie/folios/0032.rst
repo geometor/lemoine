@@ -46,7 +46,7 @@ Je prends :g:`D` sur :g:`A(AB)` tel que arc :math:`\mathrm{BPD} = \text{arc }\ma
 
 **XXIX.** — *Construire les tangentes communes à deux circonférences données* :g:`O` *et* :g:`O'`.
 
-PREMIÈRE MÉTHODE
+Première méthode
 ----------------
 
 *Premier cas.* — *Les deux circonférences sont extérieures* [#f_0032_1]_, il y a quatre tangentes communes ; soit :g:`O` la plus grande des deux circonférences.

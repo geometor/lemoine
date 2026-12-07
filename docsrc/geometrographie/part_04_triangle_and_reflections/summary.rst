@@ -1,12 +1,12 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Part IV: Principles, Modern Triangle Geometry & Reflections
+:title: Part IV: Guiding Principles, Modern Triangle Geometry & Reflections — Summary
 
 .. _geometrographie-part_04_triangle_and_reflections-summary:
 
-Summary — Part IV: Principles, Triangle Geometry & Reflections (pp. 36–66)
-==========================================================================
+Part IV: Guiding Principles, Modern Triangle Geometry & Reflections — Summary
+=============================================================================
 
 .. summary::
 

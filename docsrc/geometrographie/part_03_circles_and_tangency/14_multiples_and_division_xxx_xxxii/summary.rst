@@ -6,10 +6,10 @@
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-summary:
 
-Problems XXX–XXXII: Segment Division & Parallels — Summary
-==========================================================
+Problems XXX–XXXII — Summary
+============================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XXX–XXXII, pp. 19–20, fols. ``0035–0036``)
+.. rubric:: Segment Division & Parallels — Executive Summary & Complexity Metrics (Probs. XXX–XXXII, pp. 19–20, fols. ``0035–0036``)
 
 * **Scope**: Problems XXX–XXXII — :math:`n`-fold multiples, :math:`1/n` division, and :math:`p`-part proportional division (fols. ``0035``–``0036``, pp. 19–20).
 * **Parametric Complexity**:

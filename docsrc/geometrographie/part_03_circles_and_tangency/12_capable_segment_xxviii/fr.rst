@@ -7,8 +7,8 @@
 
 .. _lemoine-12_capable_segment_xxviii-fr:
 
-Problème XXVIII : Segment capable d'un angle donné
-==================================================
+Problème XXVIII
+===============
 
 **XXVIII.** — *Construire sur une droite donnée* :g:`AB` *un segment capable d'un angle donné* :g:`EGD`.
 

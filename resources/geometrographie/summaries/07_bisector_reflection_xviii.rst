@@ -6,10 +6,10 @@
 
 .. _lemoine-07_bisector_reflection_xviii-summary:
 
-Problems XVIII & XVIII bis: Perpendicular Bisector & Point Reflection — Summary
-===============================================================================
+Problems XVIII and XVIII bis — Summary
+======================================
 
-.. rubric:: Executive Summary & Complexity Metrics (Prob. XVIII, p. 10, fols. ``0026``)
+.. rubric:: Perpendicular Bisector & Point Reflection — Executive Summary & Complexity Metrics (Prob. XVIII, p. 10, fols. ``0026``)
 
 * **Scope**: Problems XVIII & XVIII *bis* (fol. ``0026``, p. 10).
 * **Problem XVIII (Perpendicular Bisector)**: Arbitrary radius :math:`R > AB/2` saves :math:`C_1` over :ref:`Euclid I.10 <euclid:i.10>` (:math:`2R_1 + R_2 + 2C_1 + 2C_3`, :math:`S = 7, E = 4`, :ref:`concordance-perpendicular-bisector`).

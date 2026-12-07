@@ -7,8 +7,8 @@
 
 .. _lemoine-19_square_and_ellipse_axes_xlvii_xlviii-fr:
 
-Problèmes XLVII–XLVIII : Carré de Catalan et axes de l'ellipse
-==============================================================
+Problèmes XLVII–XLVIII
+======================
 
 Nous allons compléter cette étude par quelques applications prises un peu au hasard et par quelques remarques
 qui permettront de comprendre mieux l'esprit et, je l'espère, l'utilité de notre méthode.
