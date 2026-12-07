@@ -3,15 +3,13 @@
 :order: 3
 :folio: 0026
 :folios: 0026
-:excerpt: Solves the perpendicular bisector with an arbitrary shared radius (S = 7 vs. Euclid's S = 8) and Problem XVIII bis—pure compass-only reflection of a point across a line in S = 6.
+:excerpt: Perpendicular bisector and point reflection: solves the perpendicular bisector with an arbitrary shared radius (S = 7 vs. Euclid's S = 8) and pure compass-only reflection across a line in S = 6.
 
 .. _lemoine-07_bisector_reflection_xviii-en:
 .. _lemoine-en-bisector-reflection:
 
-Problems XVIII & XVIII bis: Perpendicular Bisector & Point Reflection
-=====================================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, p. 10, fols. ``0026``)
+Problems XVIII and XVIII bis
+============================
 
 **XVIII.** — *To trace the perpendicular at its midpoint to a straight line bounded by two points, or to place the midpoint of a given length.*
 

@@ -3,14 +3,13 @@
 :order: 4
 :folio: 0035
 :folios: 0035, 0036
-:excerpt: Derives parametric complexity formulas for n-fold multiples (XXX), equal n-part division (XXXI), and proportional p-part division (XXXII), decoupling execution order from proof order to reuse radii.
+:excerpt: Segment multiples and equal or proportional division: derives parametric complexity formulas for n-fold multiples (XXX), equal n-part division (XXXI), and proportional p-part division (XXXII), decoupling execution order from proof order to reuse radii.
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-en:
 
-Problems XXX–XXXII: Segment Division & Parallels
-================================================
+Problems XXX–XXXII
+==================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 19–20, fols. ``0035–0036``)
 
 **XXX.** — *To construct a straight line* :g:`CD` *that is* :math:`n` *times a given length* :g:`AB'`: *1° without marking the intermediate divisions; 2° marking the divisions.*
 

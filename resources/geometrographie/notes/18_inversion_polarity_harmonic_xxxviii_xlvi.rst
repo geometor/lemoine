@@ -6,10 +6,10 @@
 
 .. _lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-notes:
 
-Problems XXXVIII–XLVI: Inversion, Polarity, Radical Axis & Harmonic Conjugates — Scholarly Notes
-================================================================================================
+Problems XXXVIII–XLVI — Notes
+=============================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXXVIII–XLVI, fols. ``0045–0049``)
+.. rubric:: Inversion, Polarity, Radical Axis & Harmonic Conjugates — Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXXVIII–XLVI, fols. ``0045–0049``)
 
 * **Primary Witness**: Folios ``0045``–``0049`` (printed pp. 29–33).
 * **Cross-Corpus Unity**: This block forms the exact bridge between :person:`Lemoine <lemoine>`'s ruler-and-compass canon, :person:`Adler <adler>`'s 1890 inversion proof of :person:`Mascheroni <mascheroni>` (Problem XXXVIII), :person:`Steiner <steiner>`'s fixed-circle projective chapters (Problems XXXIX, XLI, XLIV, XLVI), and :person:`Pappus <pappus>` Book VII (:cite:`pappus-synagoge`).

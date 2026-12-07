@@ -11,9 +11,6 @@
 Applications I–VII
 ==================
 
-APPLICATIONS
-------------
-
 * **I.** — *Tracer une droite quelconque* :math:`\mathrm{op.} : (R_2)`.
 * **II.** — *Tracer une droite par un point donné* :math:`\mathrm{op.} : (R_1 + R_2)`.
 * **III.** — *Tracer une droite par deux points donnés* :math:`\mathrm{op.} : (2R_1 + R_2)`.

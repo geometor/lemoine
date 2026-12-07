@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.6 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 25 units and 5 containers directly against the 300-DPI scans including Lemoine's printed *Résumé analytique par ordre de matières* (``0081``–``0082``), restoring authentic French structural headings (``Principes de l'art de la construction géométrique``, ``Observations diverses sur l'art des constructions géométriques``, ``Note complémentaire et Résumé analytique par ordre de matières``) and clean problem numbering (``Problèmes XI–XVI`` / ``Problems XI–XVI`` through ``Problèmes LIV–LXIII`` / ``Problems LIV–LXIII``), stripping invented editorial subtitles and duplicate H1 underlines while moving all scannable construction topics into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/lemoine/assemble.py`` to use shared ``render_provenance_colophon`` and ``skip_leading_headings=True``, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, synced ``concordance.py``, and added ``test_primary_source_title_parity_and_heading_hygiene`` in ``tests/test_assemble.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (226/226 badges resolved), ``pytest`` (17 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.5 (2026-12-03)
 ------------------
 

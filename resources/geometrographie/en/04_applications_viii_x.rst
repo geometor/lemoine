@@ -3,7 +3,7 @@
 :order: 4
 :folio: 0022
 :folios: 0022
-:excerpt: Covers Applications VIII–X: transferring a segment onto a line in S = 4 (saving 12 operations over Euclid I.2–I.3), drawing a circle through two points without a bisector (S = 6), and finding an equidistant point (S = 4).
+:excerpt: Segment transfer and equidistant points: lays off a segment onto a line in S = 4 (saving 12 operations over Euclid I.2–I.3), draws a circle through two points without a bisector (S = 6), and places an equidistant point (S = 4).
 
 .. _lemoine-04_applications_viii_x-en:
 

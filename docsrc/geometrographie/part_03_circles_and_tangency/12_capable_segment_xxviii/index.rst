@@ -3,14 +3,12 @@
 :order: 2
 :folio: 0032
 :folios: 0032
-:excerpt: Constructs the circular segment capable of a given angle (FIG. 2) in S = 23 by doubling the angle on C(AB), eliminating the classical tangent line and tangent perpendicular.
+:excerpt: Circular segment capable of a given angle (FIG. 2): achieves S = 23 by doubling the angle on C(AB), eliminating the classical tangent line and tangent perpendicular.
 
 .. _lemoine-12_capable_segment_xxviii-en:
 
-Problem XXVIII: Circular Segment Capable of a Given Angle
-=========================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, p. 16, fol. ``0032``)
+Problem XXVIII
+==============
 
 **XXVIII.** — *To construct upon a given straight line* :g:`AB` *a segment capable of a given angle* :g:`EGD`.
 

@@ -7,8 +7,8 @@
 
 .. _lemoine-14_multiples_and_division_xxx_xxxii-fr:
 
-Problèmes XXX–XXXII : Division d'une droite en parties égales ou proportionnelles
-=================================================================================
+Problèmes XXX–XXXII
+===================
 
 **XXX.** — *Construire une droite* :g:`CD` *qui soit* :math:`n` *fois une longueur donnée* :g:`AB'` :
 *1° sans marquer les divisions intermédiaires ; 2° en marquant les divisions.*

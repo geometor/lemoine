@@ -3,14 +3,12 @@
 :order: 5
 :folio: 0068
 :folios: 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076
-:excerpt: Collects Lemoine's methodological reflections on ideal sheet assumptions, retirement of the 1888 Oran notation, set-square (équerre) extension, and point-by-point replies to Mannheim and Brocard.
+:excerpt: Idealizations, 1888 Oran notation, and replies to Mannheim and Brocard: collects Lemoine's methodological reflections on unbounded-sheet assumptions, retirement of the 1888 notation, set-square (équerre) extensions, and case studies against Mannheim and Brocard.
 
 .. _lemoine-24_observations_diverses-en:
 
-Various Observations: Idealizations, Oran Notation & Replies to Mannheim and Brocard
-====================================================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 52–60, fols. ``0068–0076``)
+Various Observations on the Art of Geometric Constructions
+==========================================================
 
 I have treated this question especially to give an example of how construction problems are discussed; I will add that constructions drawn from theorems of the geometry of the triangle (like construction *b* of this point :math:`W`) are, so to speak, always much simpler than those deduced merely from the value of the coordinates of the point to be constructed, 
 whatever care one takes, moreover, as I have done here, to economize the constructions by taking advantage of all simplifications suggested by the nature of the data.

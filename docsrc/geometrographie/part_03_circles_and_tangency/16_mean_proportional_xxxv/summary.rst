@@ -6,10 +6,10 @@
 
 .. _lemoine-16_mean_proportional_xxxv-summary:
 
-Problem XXXV: Mean Proportional Between Two Segments — Summary
-==============================================================
+Problem XXXV — Summary
+======================
 
-.. rubric:: Executive Summary & Complexity Metrics (Prob. XXXV, pp. 24–27, fols. ``0040–0043``)
+.. rubric:: Mean Proportional Between Two Segments — Executive Summary & Complexity Metrics (Prob. XXXV, pp. 24–27, fols. ``0040–0043``)
 
 * **Scope**: Problem XXXV — Five constructions of the mean proportional :math:`\sqrt{MN}` (fols. ``0040``–``0043``, pp. 24–27, **FIGS. 6 & 7**).
 * **Optimal Benchmark**: Lemoine–:person:`Gouzy <gouzy>` Method (c) achieves :math:`2R_1 + 2R_2 + 6C_1 + C_2 + 3C_3` (:math:`S = 14, E = 9`, 2 lines, 3 circles—a 42% reduction from classical :math:`S = 24` and :math:`S = 27`, :ref:`concordance-mean-proportional`).

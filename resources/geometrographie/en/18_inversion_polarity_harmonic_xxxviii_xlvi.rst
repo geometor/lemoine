@@ -3,15 +3,14 @@
 :order: 8
 :folio: 0045
 :folios: 0045, 0046, 0047, 0048, 0049
-:excerpt: Unites pure-instrument milestones across Problems XXXVIII–XLVI: compass-only circle inversion (S = 8), straightedge-only polar of a point (S = 19), radical axis (S = 17 vs. Mannheim's S = 58), and harmonic conjugates.
+:excerpt: Inversion, polarity, radical axis, and harmonic conjugates: unites pure-instrument milestones—compass-only circle inversion (S = 8), straightedge-only polar of a point (S = 19), radical axis (S = 17 vs. Mannheim's S = 58), centers and axes of similitude, and harmonic conjugates.
 
 .. _lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-en:
 .. _lemoine-en-projective-inversive:
 
-Problems XXXVIII–XLVI: Inversion, Polarity, Radical Axis & Harmonic Conjugates
-==============================================================================
+Problems XXXVIII–XLVI
+=====================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 29–33, fols. ``0045–0049``)
 
 **XXXVIII.** — *Locate the point* :math:`A'` *reciprocal to a given point* :math:`A` *with respect to a given circle of radius* :math:`R` *and center* :math:`O`.
 

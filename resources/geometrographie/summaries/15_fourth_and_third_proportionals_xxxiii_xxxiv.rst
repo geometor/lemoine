@@ -6,10 +6,10 @@
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-summary:
 
-Problems XXXIII–XXXIV bis: Fourth & Third Proportionals — Summary
-=================================================================
+Problems XXXIII–XXXIV bis — Summary
+===================================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XXXIII–XXXIV, pp. 21–24, fols. ``0037–0040``)
+.. rubric:: Fourth & Third Proportionals — Executive Summary & Complexity Metrics (Probs. XXXIII–XXXIV, pp. 21–24, fols. ``0037–0040``)
 
 * **Scope**: Problems XXXIII, XXXIV, and XXXIV *bis* (fols. ``0037``–``0040``, pp. 21–24, **FIGS. 4 & 5**).
 * **Fourth Proportional (XXXIII)**: Reduces classical :math:`S = 25` to :math:`S = 22, E = 14` (power of a point, **FIG. 4**, :ref:`concordance-fourth-proportional`) and evaluates chord (**FIG. 5**) and Mascheronian concentric-circle variants.

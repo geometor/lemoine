@@ -8,7 +8,7 @@ from canonical sources under ``resources/geometrographie/``:
 - ``folios/<NNNN>.rst`` + ``structure_map.json["units"]`` -> 25 French ``fr.rst`` leaves
 - ``en/<slug>.rst`` -> 25 English ``index.rst`` leaves (folio-normalized)
 - ``summaries/{book_root,<part>,<slug>}.rst`` -> 30 container & leaf ``summary.rst`` tracks
-- ``notes/<slug>.rst`` + GitHub PR provenance tables -> 25 ``notes.rst`` leaves
+- ``notes/<slug>.rst`` + GitHub archival provenance colophons -> 25 ``notes.rst`` leaves
 - ``folios/<NNNN>.g1.svg`` -> 11 calibrated ``.euclid-graphic`` diagrams
 - ``people/*.rst`` -> 28 prosopographical directory records
 - ``{concordance,glossary,persons,citations}.json`` -> ``concordance.rst``, ``glossary.rst``,
@@ -23,6 +23,7 @@ Usage::
 from __future__ import annotations
 
 import argparse
+import importlib
 import re
 import sys
 from pathlib import Path
@@ -37,7 +38,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -53,7 +54,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -61,6 +62,11 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
 _repo_src = Path(__file__).resolve().parents[2]
 if _repo_src.is_dir() and str(_repo_src) not in sys.path:
     sys.path.insert(0, str(_repo_src))
+
+if "photon_platform.publish.mcp_server" in sys.modules:
+    for _mod_name in ("geometor.lemoine.concordance", "geometor.lemoine.compile_codex"):
+        if _mod_name in sys.modules:
+            importlib.reload(sys.modules[_mod_name])
 
 from geometor.lemoine.compile_codex import (
     render_bibliography_rst,
@@ -185,8 +191,8 @@ def compose_unit_notes(
     repo_root: Path,
     unit_rel_docsrc: str,
 ) -> str:
-    """Combine canonical notes prose with the generated GitHub scholar-audit provenance table."""
-    table_rst = render_provenance_table(
+    """Combine canonical notes prose with the generated archival provenance colophon."""
+    colophon_rst = render_provenance_colophon(
         folios,
         repo_root=repo_root,
         gh_org="geometor",
@@ -194,7 +200,7 @@ def compose_unit_notes(
         gh_branch="main",
         unit_rel_docsrc=unit_rel_docsrc,
     ).strip()
-    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
+    block = f"{PROVENANCE_BEGIN}\n\n{colophon_rst}\n\n{PROVENANCE_END}\n"
     if PROVENANCE_BEGIN in prose_rst and PROVENANCE_END in prose_rst:
         pattern = re.compile(
             re.escape(PROVENANCE_BEGIN) + r".*?" + re.escape(PROVENANCE_END) + r"\n?",
@@ -213,7 +219,7 @@ def inject_provenance_into_notes(
     unit_rel_docsrc: str,
     write: bool = True,
 ) -> str:
-    """Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``."""
+    """Insert or refresh the archival provenance colophon in ``notes_path``."""
     existing = notes_path.read_text(encoding="utf-8") if notes_path.is_file() else ""
     updated = compose_unit_notes(
         existing,
@@ -492,7 +498,7 @@ def assemble_edition(repo_root: Path | None = None, *, write: bool = True) -> di
             track_type="fr",
             rst_class="",
             anchor="",
-            skip_leading_headings=False,
+            skip_leading_headings=True,
         )
         if anchors_fr:
             anchor_block = "\n".join(f".. _{a}:" for a in anchors_fr)

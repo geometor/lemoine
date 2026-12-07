@@ -6,10 +6,10 @@
 
 .. _lemoine-21_normal_coordinates_xlix-summary:
 
-Problem XLIX: Constructing a Point from Normal Coordinates — Summary
-====================================================================
+Problem XLIX — Summary
+======================
 
-.. rubric:: Executive Summary & Complexity Metrics (Prob. XLIX, pp. 40–42, fols. ``0056–0058``)
+.. rubric:: Constructing a Point from Normal Coordinates — Executive Summary & Complexity Metrics (Prob. XLIX, pp. 40–42, fols. ``0056–0058``)
 
 * **Scope**: Problem XLIX — Plotting any point :math:`M` from proportional (:math:`S = 54`) or absolute (:math:`S = 38`) trilinear/normal coordinates (fols. ``0056``–``0058``, pp. 40–42, **FIG. 11**).
 * **Homothety Baseline**: :math:`16R_1 + 8R_2 + 18C_1 + 12C_3` (:math:`S = 54, E = 34`, 8 lines, 12 circles)—establishing the exact universal baseline that Lemoine beats by half or more on :math:`X(2)`, :math:`X(6)`, :math:`X(7)`, :math:`X(8)`, and :math:`X(99)`.

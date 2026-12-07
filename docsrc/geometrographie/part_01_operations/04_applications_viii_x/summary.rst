@@ -6,10 +6,10 @@
 
 .. _lemoine-04_applications_viii_x-summary:
 
-Applications VIII–X: Segment Transfer & Equidistant Points — Summary
-====================================================================
+Applications VIII–X — Summary
+=============================
 
-.. rubric:: Executive Summary & Complexity Metrics (Apps. VIII–X, p. 6, fols. ``0022``)
+.. rubric:: Segment Transfer & Equidistant Points — Executive Summary & Complexity Metrics (Apps. VIII–X, p. 6, fols. ``0022``)
 
 * **Scope**: Applications VIII, IX, and X (fol. ``0022``, p. 6).
 * **Application VIII**: Segment transfer on a traced line in :math:`2C_1 + C_2 + C_3` (indeterminate origin) or :math:`3C_1 + C_3` (fixed origin), :math:`S = 4, E = 3`, saving 12 operations relative to :ref:`Euclid I.2 <euclid:i.2>` – :ref:`I.3 <euclid:i.3>` (:math:`S = 16`, :ref:`concordance-transfer-segment`).

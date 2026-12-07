@@ -1,12 +1,14 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Geometrography (1893 / 1902)
+:title: Geometrography — Summary
 
 .. _geometrographie-summary:
 
-Summary — *La Géométrographie* (Émile Lemoine, 1893)
-====================================================
+Geometrography — Summary
+========================
+
+.. rubric:: Overview of Émile Lemoine's *La Géométrographie* (Pau 1892 / Paris 1893 & Scientia 1902)
 
 .. summary::
 

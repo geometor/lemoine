@@ -6,10 +6,10 @@
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-notes:
 
-Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Scholarly Notes
-===================================================================================
+Problems L–LIII — Notes
+=======================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. L–LIII, fols. ``0058–0061``)
+.. rubric:: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Archival Folio Provenance, Textual Collation & Cross-References (Probs. L–LIII, fols. ``0058–0061``)
 
 * **Primary Witness**: Folios ``0058``–``0061`` (printed pp. 42–45).
 * **Steiner Pure-Straightedge Duality**: Once circumcircle :math:`(ABC)` is traced, :math:`X(6)` can be built by **pure straightedge** (zero compass acts!) via tangents/polars at :math:`A, B, C` (:ref:`concordance-lemoine-point-x6`), linking Lemoine's 1873 Lyon discovery (:cite:`lemoine-1873`) to :person:`Steiner <steiner>` § 10.
@@ -19,36 +19,8 @@ Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Scholarl
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0058``
-     - 42
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0058.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0058.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0058.notes.rst>`_
-   * - ``0059``
-     - 43
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0059.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0059.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0059.notes.rst>`_
-   * - ``0060``
-     - 44
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0060.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0060.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0060.notes.rst>`_
-   * - ``0061``
-     - 45
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0061.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0061.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0061.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii <https://github.com/geometor/lemoine/blob/main/docsrc/geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii>`_.
+   **Archival Provenance:** Folios ``0058``–``0061`` (pp. 42–45) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/lemoine/tree/main/resources/geometrographie/folios>`_ · `Edit this unit <https://github.com/geometor/lemoine/tree/main/docsrc/geometrographie/part_04_triangle_and_reflections/22_centroid_and_lemoine_point_l_liii>`_.
 
 .. END_FOLIO_PROVENANCE

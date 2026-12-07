@@ -6,10 +6,10 @@
 
 .. _lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-notes:
 
-Problems XXXIII–XXXIV bis: Fourth & Third Proportionals — Scholarly Notes
-=========================================================================
+Problems XXXIII–XXXIV bis — Notes
+=================================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXXIII–XXXIV, fols. ``0037–0040``)
+.. rubric:: Fourth & Third Proportionals — Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXXIII–XXXIV, fols. ``0037–0040``)
 
 * **Primary Witness**: Folios ``0037``–``0040`` (printed pp. 21–24); **FIG. 4** on fol. ``0037`` (p. 21) and **FIG. 5** on fol. ``0038`` (p. 22).
 * **Mascheroni & Fazzari Cross-Reference**: :person:`Gaetano Fazzari <fazzari>`'s 1901 Palermo preface (:cite:`fazzari-1901`, p. xi) famously highlights :person:`Mascheroni <mascheroni>`'s concentric-circle fourth proportional (§ 93) as a classic triumph of compass-only *Géométrographie* (:math:`S = 14` within its domain).

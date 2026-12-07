@@ -3,18 +3,17 @@
 :order: 3
 :folio: 0032
 :folios: 0032, 0033, 0034, 0035
-:excerpt: Treats all four incidence cases of common tangents to two circles (FIG. 3), replacing concentric sum and difference circles with 60-degree parallel-radius centers of similitude.
+:excerpt: Common tangents to two circles (FIG. 3): treats all four incidence cases, replacing concentric sum and difference circles with 60-degree parallel-radius centers of similitude.
 
 .. _lemoine-13_common_tangents_xxix-en:
 
-Problem XXIX: Common Tangents to Two Circles
-============================================
+Problem XXIX
+============
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 16–19, fols. ``0032–0035``)
 
 **XXIX.** — *To construct the common tangents to two given circumferences* :g:`O` *and* :g:`O'`.
 
-FIRST METHOD
+First Method
 ------------
 
 *First case.* — *The two circumferences are exterior* [*]_ ; there are four common tangents; let :g:`O` be the larger of the two circumferences.
@@ -117,7 +116,7 @@ We trace :g:`OO'` and draw at :g:`A` the perpendicular to :g:`OA`:
 
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + C_1 + C_2)` ; simplicity 11 ; exactitude 7 ; 3 lines, 1 circle.
 
-SECOND METHOD
+Second Method
 -------------
 
 *First case.* — *The two circumferences are exterior to each other (fig. 3).*

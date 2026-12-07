@@ -8,8 +8,8 @@
 .. _lemoine-07_bisector_reflection_xviii-fr:
 .. _lemoine-fr-bisector-reflection:
 
-Problèmes XVIII et XVIII bis : Médiatrice, milieu et symétrique d'un point
-==========================================================================
+Problèmes XVIII et XVIII bis
+============================
 
 **XVIII.** — *Tracer une perpendiculaire en son milieu à une droite limitée par deux points, ou placer le milieu d'une longueur donnée.*
 

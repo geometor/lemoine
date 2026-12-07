@@ -8,10 +8,10 @@
 .. _geometrographie-part-02-notes:
 .. _geometrographie-unit-2-notes:
 
-Problems XI–XVI: Copying Angles & Constructing Triangles — Scholarly Notes
-==========================================================================
+Problems XI–XVI — Notes
+=======================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XI–XVI, fols. ``0023–0025``)
+.. rubric:: Copying Angles & Constructing Triangles — Archival Folio Provenance, Textual Collation & Cross-References (Probs. XI–XVI, fols. ``0023–0025``)
 
 * **Primary Witness**: Folios ``0023``–``0025`` (printed pp. 7–9).
 * **Critical Errata Observed on 300-DPI Scans**:
@@ -23,32 +23,8 @@ Problems XI–XVI: Copying Angles & Constructing Triangles — Scholarly Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0023``
-     - 7
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0023.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0023.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0023.notes.rst>`_
-   * - ``0024``
-     - 8
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0024.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0024.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0024.notes.rst>`_
-   * - ``0025``
-     - 9
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0025.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0025.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0025.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometrographie/part_02_fundamental_constructions/05_angles_and_triangles <https://github.com/geometor/lemoine/blob/main/docsrc/geometrographie/part_02_fundamental_constructions/05_angles_and_triangles>`_.
+   **Archival Provenance:** Folios ``0023``–``0025`` (pp. 7–9) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/lemoine/tree/main/resources/geometrographie/folios>`_ · `Edit this unit <https://github.com/geometor/lemoine/tree/main/docsrc/geometrographie/part_02_fundamental_constructions/05_angles_and_triangles>`_.
 
 .. END_FOLIO_PROVENANCE

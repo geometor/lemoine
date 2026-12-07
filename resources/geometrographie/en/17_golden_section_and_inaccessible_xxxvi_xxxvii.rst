@@ -3,15 +3,14 @@
 :order: 7
 :folio: 0043
 :folios: 0043, 0044
-:excerpt: Constructs the Golden Section (FIG. 8) using only a single traced line and six circles (S = 18 vs. classical S = 25), followed by Problem XXXVII for joining a point to an inaccessible intersection.
+:excerpt: Golden Section (FIG. 8) and inaccessible intersections: divides a segment in extreme and mean ratio with a single traced line and six circles (S = 18 vs. classical S = 25), then joins a point to an inaccessible intersection.
 
 .. _lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-en:
 .. _lemoine-en-proportions-golden:
 
-Problems XXXVI–XXXVII: Golden Section & Inaccessible Intersections
-==================================================================
+Problems XXXVI–XXXVII
+=====================
 
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 27–28, fols. ``0043–0044``)
 
 **XXXVI.** — *Divide a straight line* :g:`AB` *in extreme and mean ratio.*
 

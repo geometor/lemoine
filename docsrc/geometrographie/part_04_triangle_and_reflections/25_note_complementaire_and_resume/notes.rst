@@ -6,10 +6,10 @@
 
 .. _lemoine-25_note_complementaire_and_resume-notes:
 
-Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index) — Scholarly Notes
-==============================================================================================
+Complementary Note and Analytical Summary by Order of Subject Matter — Notes
+============================================================================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Note & Résumé, fols. ``0076–0082``)
+.. rubric:: Replies to d'Ocagne, Laisant, Dunesme & Complete Analytical Summary — Archival Folio Provenance, Textual Collation & Cross-References (Note & Résumé, fols. ``0076–0082``)
 
 * **Primary Witness**: Folios ``0076``–``0082`` (printed pp. 60–66, terminating the 1893 Gauthier-Villars print, colophon *Imprimerie Chaix, rue Bergère, 20, Paris. — 3438-2-93.*).
 * **Textual Collation & Editorial Context**:
@@ -24,48 +24,8 @@ Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index) —
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0076``
-     - 60
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0076.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0076.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0076.notes.rst>`_
-   * - ``0077``
-     - 61
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0077.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0077.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0077.notes.rst>`_
-   * - ``0078``
-     - 62
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0078.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0078.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0078.notes.rst>`_
-   * - ``0079``
-     - 63
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0079.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0079.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0079.notes.rst>`_
-   * - ``0080``
-     - 64
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0080.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0080.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0080.notes.rst>`_
-   * - ``0081``
-     - 65
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0081.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0081.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0081.notes.rst>`_
-   * - ``0082``
-     - 66
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0082.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0082.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0082.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume <https://github.com/geometor/lemoine/blob/main/docsrc/geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume>`_.
+   **Archival Provenance:** Folios ``0076``–``0082`` (pp. 60–66) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/lemoine/tree/main/resources/geometrographie/folios>`_ · `Edit this unit <https://github.com/geometor/lemoine/tree/main/docsrc/geometrographie/part_04_triangle_and_reflections/25_note_complementaire_and_resume>`_.
 
 .. END_FOLIO_PROVENANCE

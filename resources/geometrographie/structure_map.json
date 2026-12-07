@@ -844,7 +844,7 @@
       "part": "part_02_fundamental_constructions",
       "order": 2,
       "canonical_id": "Prob. XVII",
-      "heading_fr": "Problème XVII : Parallèle menée par un point extérieur",
+      "heading_fr": "Problème XVII",
       "anchors_fr": [
         "lemoine-06_parallels_xvii-fr",
         "lemoine-fr-parallel-tarry"
@@ -855,7 +855,7 @@
       "part": "part_02_fundamental_constructions",
       "order": 3,
       "canonical_id": "Prob. XVIII",
-      "heading_fr": "Problèmes XVIII et XVIII bis : Médiatrice, milieu et symétrique d'un point",
+      "heading_fr": "Problèmes XVIII et XVIII bis",
       "anchors_fr": [
         "lemoine-07_bisector_reflection_xviii-fr",
         "lemoine-fr-bisector-reflection"
@@ -866,7 +866,7 @@
       "part": "part_02_fundamental_constructions",
       "order": 4,
       "canonical_id": "Probs. XIX–XX",
-      "heading_fr": "Problèmes XIX–XX : Centre d'un cercle et perpendiculaires",
+      "heading_fr": "Problèmes XIX–XX",
       "anchors_fr": [
         "lemoine-08_diameter_perpendiculars_xix_xx-fr",
         "lemoine-fr-perpendiculars-bisector"
@@ -877,7 +877,7 @@
       "part": "part_02_fundamental_constructions",
       "order": 5,
       "canonical_id": "Probs. XXI–XXIV",
-      "heading_fr": "Problèmes XXI–XXIV : Cercle circonscrit et bissectrices",
+      "heading_fr": "Problèmes XXI–XXIV",
       "anchors_fr": [
         "lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-fr"
       ]
@@ -887,7 +887,7 @@
       "part": "part_02_fundamental_constructions",
       "order": 6,
       "canonical_id": "Probs. XXV–XXVI",
-      "heading_fr": "Problèmes XXV–XXVI : Tangentes à un cercle donné",
+      "heading_fr": "Problèmes XXV–XXVI",
       "anchors_fr": [
         "lemoine-10_tangents_xxv_xxvi-fr"
       ]
@@ -897,7 +897,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 1,
       "canonical_id": "Prob. XXVII",
-      "heading_fr": "Problème XXVII : Inscrire un cercle dans un triangle donné ABC",
+      "heading_fr": "Problème XXVII",
       "anchors_fr": [
         "lemoine-11_incircle_xxvii-fr",
         "geometrographie-part-03-fr",
@@ -910,7 +910,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 2,
       "canonical_id": "Prob. XXVIII",
-      "heading_fr": "Problème XXVIII : Segment capable d'un angle donné",
+      "heading_fr": "Problème XXVIII",
       "anchors_fr": [
         "lemoine-12_capable_segment_xxviii-fr"
       ]
@@ -920,7 +920,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 3,
       "canonical_id": "Prob. XXIX",
-      "heading_fr": "Problème XXIX : Tangentes communes à deux cercles",
+      "heading_fr": "Problème XXIX",
       "anchors_fr": [
         "lemoine-13_common_tangents_xxix-fr"
       ]
@@ -930,7 +930,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 4,
       "canonical_id": "Probs. XXX–XXXII",
-      "heading_fr": "Problèmes XXX–XXXII : Division d'une droite en parties égales ou proportionnelles",
+      "heading_fr": "Problèmes XXX–XXXII",
       "anchors_fr": [
         "lemoine-14_multiples_and_division_xxx_xxxii-fr"
       ]
@@ -940,7 +940,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 5,
       "canonical_id": "Probs. XXXIII–XXXIV",
-      "heading_fr": "Problèmes XXXIII–XXXIV bis : Quatrième et troisième proportionnelles",
+      "heading_fr": "Problèmes XXXIII–XXXIV bis",
       "anchors_fr": [
         "lemoine-15_fourth_and_third_proportionals_xxxiii_xxxiv-fr"
       ]
@@ -950,7 +950,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 6,
       "canonical_id": "Prob. XXXV",
-      "heading_fr": "Problème XXXV : Moyenne proportionnelle entre deux longueurs",
+      "heading_fr": "Problème XXXV",
       "anchors_fr": [
         "lemoine-16_mean_proportional_xxxv-fr"
       ]
@@ -960,7 +960,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 7,
       "canonical_id": "Probs. XXXVI–XXXVII",
-      "heading_fr": "Problèmes XXXVI–XXXVII : Moyenne et extrême raison et droites concourantes",
+      "heading_fr": "Problèmes XXXVI–XXXVII",
       "anchors_fr": [
         "lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-fr",
         "lemoine-fr-proportions-golden"
@@ -971,7 +971,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 8,
       "canonical_id": "Probs. XXXVIII–XLVI",
-      "heading_fr": "Problèmes XXXVIII–XLVI : Inversion, polaire, axe radical et conjugué harmonique",
+      "heading_fr": "Problèmes XXXVIII–XLVI",
       "anchors_fr": [
         "lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-fr",
         "lemoine-fr-projective-inversive"
@@ -982,7 +982,7 @@
       "part": "part_03_circles_and_tangency",
       "order": 9,
       "canonical_id": "Probs. XLVII–XLVIII",
-      "heading_fr": "Problèmes XLVII–XLVIII : Carré de Catalan et axes de l'ellipse",
+      "heading_fr": "Problèmes XLVII–XLVIII",
       "anchors_fr": [
         "lemoine-19_square_and_ellipse_axes_xlvii_xlviii-fr"
       ]
@@ -992,7 +992,7 @@
       "part": "part_04_triangle_and_reflections",
       "order": 1,
       "canonical_id": "Principes",
-      "heading_fr": "Principes de Géométrographie et division simultanée en 1/10 et 1/15",
+      "heading_fr": "Principes de l'art de la construction géométrique",
       "anchors_fr": [
         "lemoine-20_principles_and_rational_division-fr"
       ]
@@ -1002,7 +1002,7 @@
       "part": "part_04_triangle_and_reflections",
       "order": 2,
       "canonical_id": "Prob. XLIX",
-      "heading_fr": "Problème XLIX : Point déterminé par ses coordonnées normales",
+      "heading_fr": "Problème XLIX",
       "anchors_fr": [
         "lemoine-21_normal_coordinates_xlix-fr"
       ]
@@ -1012,7 +1012,7 @@
       "part": "part_04_triangle_and_reflections",
       "order": 3,
       "canonical_id": "Probs. L–LIII",
-      "heading_fr": "Problèmes L–LIII : Centre de gravité G, point de Lemoine K et droite de Lemoine",
+      "heading_fr": "Problèmes L–LIII",
       "anchors_fr": [
         "lemoine-22_centroid_and_lemoine_point_l_liii-fr",
         "lemoine-fr-triangle-centers"
@@ -1023,7 +1023,7 @@
       "part": "part_04_triangle_and_reflections",
       "order": 4,
       "canonical_id": "Probs. LIV–LXIII",
-      "heading_fr": "Problèmes LIV–LXIII : Points de Brocard, Steiner, Tarry, Gergonne, Spieker, Nagel et Neuberg",
+      "heading_fr": "Problèmes LIV–LXIII",
       "anchors_fr": [
         "lemoine-23_brocard_steiner_nagel_liv_lxiii-fr"
       ]
@@ -1033,7 +1033,7 @@
       "part": "part_04_triangle_and_reflections",
       "order": 5,
       "canonical_id": "Observations",
-      "heading_fr": "Observations diverses : Conventions, notation d'Oran et réponses à Mannheim et Brocard",
+      "heading_fr": "Observations diverses sur l'art des constructions géométriques",
       "anchors_fr": [
         "lemoine-24_observations_diverses-fr"
       ]

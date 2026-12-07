@@ -6,10 +6,10 @@
 
 .. _lemoine-10_tangents_xxv_xxvi-notes:
 
-Problems XXV–XXVI: Tangents to a Given Circle — Scholarly Notes
-===============================================================
+Problems XXV–XXVI — Notes
+=========================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXV–XXVI, fols. ``0030``)
+.. rubric:: Tangents to a Given Circle — Archival Folio Provenance, Textual Collation & Cross-References (Probs. XXV–XXVI, fols. ``0030``)
 
 * **Primary Witness**: Folio ``0030`` (printed p. 14).
 * **Scan Verification**: Direct reading of ``0030.png`` confirms the exact 1-line, 3-circle boundary tangent symbol :math:`2R_1 + R_2 + 4C_1 + 3C_3` (:math:`S = 10, E = 6`), which Lemoine subsequently invokes verbatim inside Problem XL (pole of a secant line, fol. ``0046``, p. 30) and Problem XLI (radical axis of tangent circles, fol. ``0047``, p. 31).

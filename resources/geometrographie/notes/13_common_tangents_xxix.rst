@@ -6,10 +6,10 @@
 
 .. _lemoine-13_common_tangents_xxix-notes:
 
-Problem XXIX: Common Tangents to Two Circles — Scholarly Notes
-==============================================================
+Problem XXIX — Notes
+====================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Prob. XXIX, fols. ``0032–0035``)
+.. rubric:: Common Tangents to Two Circles — Archival Folio Provenance, Textual Collation & Cross-References (Prob. XXIX, fols. ``0032–0035``)
 
 * **Primary Witness**: Folios ``0032``–``0035`` (printed pp. 16–19); **FIG. 3** appears on folio ``0034`` (p. 18).
 * **Steiner Connection**: The centers of similitude (*Aehnlichkeitspunkte*, :term:`aehnlichkeitspunkte`) constructed here in **FIG. 3** form the exact projective engine of :person:`Jakob Steiner <steiner>`'s *Zweites Kapitel* (§§ 12–13) and Sixth–Eighth Problems (:cite:`steiner-1833`), where Steiner projects an un-drawn circle onto his fixed circle :math:`M`.

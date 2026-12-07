@@ -1,12 +1,12 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Part I: Operations & Elementary Notations
+:title: Part I: Operations & Elementary Notations — Summary
 
 .. _geometrographie-part_01_operations-summary:
 
-Summary — Part I: Operations & Elementary Notations (pp. 1–6)
-=============================================================
+Part I: Operations & Elementary Notations — Summary
+===================================================
 
 .. summary::
 

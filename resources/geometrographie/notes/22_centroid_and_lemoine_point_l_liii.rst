@@ -6,10 +6,10 @@
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-notes:
 
-Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Scholarly Notes
-===================================================================================
+Problems L–LIII — Notes
+=======================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. L–LIII, fols. ``0058–0061``)
+.. rubric:: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Archival Folio Provenance, Textual Collation & Cross-References (Probs. L–LIII, fols. ``0058–0061``)
 
 * **Primary Witness**: Folios ``0058``–``0061`` (printed pp. 42–45).
 * **Steiner Pure-Straightedge Duality**: Once circumcircle :math:`(ABC)` is traced, :math:`X(6)` can be built by **pure straightedge** (zero compass acts!) via tangents/polars at :math:`A, B, C` (:ref:`concordance-lemoine-point-x6`), linking Lemoine's 1873 Lyon discovery (:cite:`lemoine-1873`) to :person:`Steiner <steiner>` § 10.

@@ -7,8 +7,8 @@
 
 .. _lemoine-10_tangents_xxv_xxvi-fr:
 
-Problèmes XXV–XXVI : Tangentes à un cercle donné
-================================================
+Problèmes XXV–XXVI
+==================
 
 **XXV.** — *Tracer par un point* :g:`A` *pris sur une circonférence de centre* :g:`O` *une tangente à la circonférence.*
 

@@ -6,10 +6,10 @@
 
 .. _lemoine-19_square_and_ellipse_axes_xlvii_xlviii-summary:
 
-Problems XLVII–XLVIII: Catalan's Square & Axes of an Ellipse — Summary
-======================================================================
+Problems XLVII–XLVIII — Summary
+===============================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XLVII–XLVIII, pp. 34–36, fols. ``0050–0052``)
+.. rubric:: Catalan's Square & Axes of an Ellipse — Executive Summary & Complexity Metrics (Probs. XLVII–XLVIII, pp. 34–36, fols. ``0050–0052``)
 
 * **Scope**: Problems XLVII (Catalan's square, **FIG. 9**) and XLVIII (Chasles's ellipse axes) (fols. ``0050``–``0052``, pp. 34–36).
 * **Problem XLVII (Catalan's Square)**: Locates vertices :math:`C, D` in only :math:`2R_1 + R_2 + 6C_1 + 4C_3` (:math:`S = 13, E = 8`, 1 line, 4 circles), illustrating the gap between locating vertices vs. ruling all four sides (:math:`S = 22` vs. ordinary :math:`S = 21`).

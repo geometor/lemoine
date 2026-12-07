@@ -3,7 +3,7 @@
 :order: 2
 :folio: 0019
 :folios: 0019, 0020, 0021
-:excerpt: Defines the five irreducible ruler-and-compass operations (R1, R2, C1, C2, C3), circle shorthand O(AB), and the exact invariants of simplicity S, exactitude E, traced lines, and traced circles.
+:excerpt: The five elementary operations (R1, R2, C1, C2, C3): defines circle shorthand O(AB) and the exact invariants of simplicity S, exactitude E, traced lines, and traced circles.
 
 .. _lemoine-02_five_operations-en:
 .. _lemoine-en-five-operations:

@@ -193,10 +193,10 @@ Master Operation-Count Summary
      - :math:`11R_1 + 6R_2` (:math:`S=17, E=11`)
      - ``-8``
 
-Part I: Operations & Elementary Notations (Notations et Symboles)
------------------------------------------------------------------
+Part I: Operations & Elementary Notations
+-----------------------------------------
 
-Companion codex part: :doc:`Part I: Operations & Elementary Notations (Notations et Symboles) <part_01_operations/index>`.
+Companion codex part: :doc:`Part I: Operations & Elementary Notations <part_01_operations/index>`.
 
 .. _concordance-line-two-points:
 
@@ -228,10 +228,10 @@ VIII — Laying Off a Given Segment Along a Traced Line
 - **Poncelet–Steiner Fixed-Circle Counterpart** (*Drittes Kapitel, § 18, Sechste Aufgabe ([76]–[78], pp. 56–57)*): Pure straightedge transfer of segment M_1 a_1 to a given origin M_2 by constructing the centers of similitude A_1, I_1 of the fixed circle M and the virtual circle (M_2, M_1 a_1).
 - **Critical Note**: :ref:`Euclid I.2 <euclid:i.2>` – :ref:`I.3 <euclid:i.3>` avoids assuming a divider compass that retains its opening when lifted (S = 16); Lemoine's modern compass takes AB in 2C_1 and lays it off in C_2 + C_3 (or C_1 + C_3 from a fixed point, S = 4, E = 3).
 
-Part II: Fundamental Euclidean Constructions (Constructions Fondamentales)
---------------------------------------------------------------------------
+Part II: Fundamental Euclidean Constructions
+--------------------------------------------
 
-Companion codex part: :doc:`Part II: Fundamental Euclidean Constructions (Constructions Fondamentales) <part_02_fundamental_constructions/index>`.
+Companion codex part: :doc:`Part II: Fundamental Euclidean Constructions <part_02_fundamental_constructions/index>`.
 
 .. _concordance-copy-angle:
 
@@ -413,10 +413,10 @@ Steiner § 18 Aufg. 1–8 — Poncelet–Steiner Straightedge-Only Parallel & Vi
 - **Poncelet–Steiner Fixed-Circle Counterpart** (*Drittes Kapitel, § 18, Erste bis Achte Aufgabe ([68]–[85], pp. 50–62, Figs. 19–24)*): Proves straightedge-only completeness given ONE fixed circle with center M: parallel to a diameter aMb takes 11R_1 + 6R_2 (S = 17, 6 lines, 0 circles); Seventh & Eighth Problems find line-circle and circle-circle intersections of un-drawn circles via Aehnlichkeitspunkte A, I and the radical axis.
 - **Critical Note**: Notice that center M IS indispensable: by Poncelet–Steiner–Hilbert projective invariance, a projective transformation fixing a circle without fixing its center destroys Euclidean parallelism and orthogonality!
 
-Part III: Circles, Tangency, Proportions & Projective Geometry (Cercles, Tangentes et Proportions)
---------------------------------------------------------------------------------------------------
+Part III: Circles, Tangency, Proportions & Projective Geometry
+--------------------------------------------------------------
 
-Companion codex part: :doc:`Part III: Circles, Tangency, Proportions & Projective Geometry (Cercles, Tangentes et Proportions) <part_03_circles_and_tangency/index>`.
+Companion codex part: :doc:`Part III: Circles, Tangency, Proportions & Projective Geometry <part_03_circles_and_tangency/index>`.
 
 .. _concordance-incircle-x1:
 
@@ -538,10 +538,10 @@ XLVI — Harmonic Conjugate of a Point with Respect to a Segment
 - **Poncelet–Steiner Fixed-Circle Counterpart** (*Erstes Kapitel, §§ 4–6 ([10]–[16], pp. 9–13)*): Identical pure-straightedge complete quadrilateral construction (9R_1 + 6R_2, S = 15, 0 circles) — didn't even require the fixed circle M!
 - **Critical Note**: Projective invariant cross-ratio (A, B; C, D) = -1 constructed with zero compass operations; choosing the first auxiliary ray as R_1 + R_2 through A saves 3R_1 over naive alignment.
 
-Part IV: Guiding Principles, Modern Triangle Geometry & Reflections (Principes et Géométrie du Triangle)
---------------------------------------------------------------------------------------------------------
+Part IV: Guiding Principles, Modern Triangle Geometry & Reflections
+-------------------------------------------------------------------
 
-Companion codex part: :doc:`Part IV: Guiding Principles, Modern Triangle Geometry & Reflections (Principes et Géométrie du Triangle) <part_04_triangle_and_reflections/index>`.
+Companion codex part: :doc:`Part IV: Guiding Principles, Modern Triangle Geometry & Reflections <part_04_triangle_and_reflections/index>`.
 
 .. _concordance-centroid-x2:
 

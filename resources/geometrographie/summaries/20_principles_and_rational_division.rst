@@ -6,10 +6,10 @@
 
 .. _lemoine-20_principles_and_rational_division-summary:
 
-Five Guiding Principles & Simultaneous 1/10 and 1/15 Division — Summary
-=======================================================================
+Principles of the Art of Geometric Construction — Summary
+=========================================================
 
-.. rubric:: Executive Summary & Complexity Metrics (Principes, pp. 36–39, fols. ``0052–0055``)
+.. rubric:: Five Guiding Principles & Simultaneous 1/10 and 1/15 Division — Executive Summary & Complexity Metrics (Principes, pp. 36–39, fols. ``0052–0055``)
 
 * **Scope**: *Principes* (Five Guiding Principles) and simultaneous :math:`1/10` & :math:`1/15` equilateral-triangle division (fols. ``0052``–``0055``, pp. 36–39, **FIG. 10**).
 * **Five Guiding Principles**: Resource reuse, total-symbol selection, special-case discussion, general-subroutine discipline, and targeted concrete optimization.

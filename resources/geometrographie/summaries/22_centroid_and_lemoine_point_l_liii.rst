@@ -6,10 +6,10 @@
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-summary:
 
-Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Summary
-===========================================================================
+Problems L–LIII — Summary
+=========================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. L–LIII, pp. 42–45, fols. ``0058–0061``)
+.. rubric:: Centroid X(2), Lemoine Point X(6) & Lemoine Line — Executive Summary & Complexity Metrics (Probs. L–LIII, pp. 42–45, fols. ``0058–0061``)
 
 * **Scope**: Problems L–LIII — Centroid :math:`X(2)`, Lemoine Point :math:`X(6)`, Lemoine Line, and joint :math:`(G, K)` synthesis (fols. ``0058``–``0061``, pp. 42–45).
 * **Headline Benchmarks**:

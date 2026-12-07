@@ -6,10 +6,10 @@
 
 .. _lemoine-24_observations_diverses-notes:
 
-Various Observations: Idealizations, Oran Notation & Replies to Mannheim and Brocard — Scholarly Notes
-======================================================================================================
+Various Observations on the Art of Geometric Constructions — Notes
+==================================================================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Observations, fols. ``0068–0076``)
+.. rubric:: Idealizations, Oran Notation & Replies to Mannheim and Brocard — Archival Folio Provenance, Textual Collation & Cross-References (Observations, fols. ``0068–0076``)
 
 * **Primary Witness**: Folios ``0068``–``0076`` (printed pp. 52–60).
 * **Textual Collation & 1893 Print Variants**:

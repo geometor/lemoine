@@ -8,10 +8,10 @@
 .. _geometrographie-part-02-notes:
 .. _geometrographie-unit-2-notes:
 
-Problems XI–XVI: Copying Angles & Constructing Triangles — Scholarly Notes
-==========================================================================
+Problems XI–XVI — Notes
+=======================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Probs. XI–XVI, fols. ``0023–0025``)
+.. rubric:: Copying Angles & Constructing Triangles — Archival Folio Provenance, Textual Collation & Cross-References (Probs. XI–XVI, fols. ``0023–0025``)
 
 * **Primary Witness**: Folios ``0023``–``0025`` (printed pp. 7–9).
 * **Critical Errata Observed on 300-DPI Scans**:

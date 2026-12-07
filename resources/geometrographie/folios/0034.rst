@@ -10,7 +10,7 @@
 
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + C_1 + C_2)` ; simplicité 11 ; exactitude 7 ; 3 droites, 1 cercle.
 
-DEUXIÈME MÉTHODE
+Deuxième méthode
 ----------------
 
 *Premier cas.* — *Les deux circonférences sont extérieures l'une à l'autre (fig. 3).*

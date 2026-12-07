@@ -6,10 +6,10 @@
 
 .. _lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-summary:
 
-Problems XXI–XXIV: Circumcircle & Angle Bisectors — Summary
-===========================================================
+Problems XXI–XXIV — Summary
+===========================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XXI–XXIV, pp. 12–14, fols. ``0028–0030``)
+.. rubric:: Circumcircle & Angle Bisectors — Executive Summary & Complexity Metrics (Probs. XXI–XXIV, pp. 12–14, fols. ``0028–0030``)
 
 * **Scope**: Problems XXI–XXIV (fols. ``0028``–``0030``, pp. 12–14).
 * **Problem XXI** (Circumcircle, :ref:`Euclid IV.5 <euclid:iv.5>` / :math:`X(3)`): Reusing :math:`B(R)` across both mediatrices lowers cost from :math:`S = 17` to :math:`S = 15, E = 9` (4 circles, :ref:`concordance-circumcircle`).

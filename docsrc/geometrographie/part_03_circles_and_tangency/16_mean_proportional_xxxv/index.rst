@@ -3,14 +3,12 @@
 :order: 6
 :folio: 0040
 :folios: 0040, 0041, 0042, 0043
-:excerpt: Compares five distinct constructions of the mean proportional (FIGS. 6–7), achieving S = 14 (2 lines, 3 circles) in the Lemoine–Gouzy synthesis alongside chord-reflection and Colette variants.
+:excerpt: Mean proportional between two segments (FIGS. 6–7): compares five distinct constructions, achieving S = 14 (2 lines, 3 circles) in the Lemoine–Gouzy synthesis alongside chord-reflection and Colette variants.
 
 .. _lemoine-16_mean_proportional_xxxv-en:
 
-Problem XXXV: Mean Proportional Between Two Segments
-====================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 24–27, fols. ``0040–0043``)
+Problem XXXV
+============
 
 **XXXV.** — *Construct the mean proportional between two given straight lines* :math:`M` *and* :math:`N`, :math:`X^2 = M \cdot N`.
 

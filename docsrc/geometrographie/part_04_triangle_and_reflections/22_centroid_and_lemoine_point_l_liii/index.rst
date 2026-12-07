@@ -3,15 +3,13 @@
 :order: 3
 :folio: 0058
 :folios: 0058, 0059, 0060, 0061
-:excerpt: Constructs the centroid X(2) in S = 17, the symmedian or Lemoine point X(6) in S = 27 (halving classical S = 54), the Lemoine line in S = 19, and the joint (G, K) pair in S = 32.
+:excerpt: Centroid X(2), Lemoine point X(6), and Lemoine line: constructs the centroid in S = 17, the symmedian or Lemoine point in S = 27 (halving classical S = 54), the Lemoine line in S = 19, and the joint (G, K) pair in S = 32.
 
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-en:
 .. _lemoine-en-triangle-centers:
 
-Problems L–LIII: Centroid X(2), Lemoine Point X(6) & Lemoine Line
-=================================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 42–45, fols. ``0058–0061``)
+Problems L–LIII
+===============
 
 **L.** — *Place the center of gravity of a triangle* :g:`ABC`.
 
