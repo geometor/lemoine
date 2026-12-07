@@ -7,8 +7,8 @@
 
 .. _lemoine-09_circumcircle_angle_bisectors_xxi_xxiv-fr:
 
-Problèmes XXI–XXIV : Cercle circonscrit et bissectrices
-=======================================================
+Problèmes XXI–XXIV
+==================
 
 **XXI.** — *Décrire une circonférence passant par trois points donnés.*
 

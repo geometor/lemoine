@@ -6,10 +6,10 @@
 
 .. _lemoine-25_note_complementaire_and_resume-summary:
 
-Complementary Note & Analytical Summary (d'Ocagne, Laisant & Complete Index) — Summary
-======================================================================================
+Complementary Note and Analytical Summary by Order of Subject Matter — Summary
+==============================================================================
 
-.. rubric:: Executive Summary & Complexity Metrics (Note & Résumé, pp. 60–66, fols. ``0076–0082``)
+.. rubric:: Replies to d'Ocagne, Laisant, Dunesme & Complete Analytical Summary — Executive Summary & Complexity Metrics (Note & Résumé, pp. 60–66, fols. ``0076–0082``)
 
 * **Scope**: *Note complémentaire* & *Résumé analytique par ordre de matières* (fols. ``0076``–``0082``, pp. 60–66).
 * **d'Ocagne Debate (pp. 60–62)**: Explains why unweighted integer coefficients :math:`(l_1, l_2, m_1, m_2, m_3)` preserve universal mathematical invariance while still allowing any engineer to attach physical error weights afterward.

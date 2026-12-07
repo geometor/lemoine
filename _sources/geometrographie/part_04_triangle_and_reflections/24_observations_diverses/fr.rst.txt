@@ -7,8 +7,8 @@
 
 .. _lemoine-24_observations_diverses-fr:
 
-Observations diverses : Conventions, notation d'Oran et réponses à Mannheim et Brocard
-======================================================================================
+Observations diverses sur l'art des constructions géométriques
+==============================================================
 
 J'ai traité cette question surtout pour donner un exemple de la façon de discuter les problèmes de construction ; j'ajouterai que les constructions tirées des théorèmes de la géométrie du triangle (comme la construction *b* de ce point :math:`W`) sont, pour ainsi dire, toujours beaucoup plus simples que celles qui sont déduites simplement de la valeur des coordonnées du point à construire, quelque soin que l'on mette d'ailleurs, comme je l'ai fait ici, à économiser les constructions en profitant de toutes les simplifications que la nature des données suggère.
 

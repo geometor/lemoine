@@ -6,10 +6,10 @@
 
 .. _lemoine-02_five_operations-notes:
 
-The Five Elementary Operations & Coefficients S and E — Scholarly Notes
-=======================================================================
+Exposition of the Theory of Simplicity and Exactitude — Notes
+=============================================================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Exposition, fols. ``0019–0021``)
+.. rubric:: The Five Elementary Operations & Coefficients S and E — Archival Folio Provenance, Textual Collation & Cross-References (Exposition, fols. ``0019–0021``)
 
 * **Primary Witness**: Folios ``0019``–``0021`` (printed pp. 3–5 of the 1893 Gauthier-Villars Pau memoir).
 * **Subspace Specializations**: Setting :math:`l_1 = l_2 = 0` yields :term:`Géométrographie Mascheronienne <geometrographie-mascheronienne>` (compass alone, :cite:`mascheroni-1797`); setting :math:`m_1 = m_2 = m_3 = 0` yields :term:`Géométrographie Steinerienne <geometrographie-steinerienne>` (straightedge alone with one fixed circle, :cite:`steiner-1833`).
@@ -20,32 +20,8 @@ The Five Elementary Operations & Coefficients S and E — Scholarly Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0019``
-     - 3
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0019.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0019.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0019.notes.rst>`_
-   * - ``0020``
-     - 4
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0020.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0020.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0020.notes.rst>`_
-   * - ``0021``
-     - 5
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0021.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0021.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0021.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometrographie/part_01_operations/02_five_operations <https://github.com/geometor/lemoine/blob/main/docsrc/geometrographie/part_01_operations/02_five_operations>`_.
+   **Archival Provenance:** Folios ``0019``–``0021`` (pp. 3–5) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/lemoine/tree/main/resources/geometrographie/folios>`_ · `Edit this unit <https://github.com/geometor/lemoine/tree/main/docsrc/geometrographie/part_01_operations/02_five_operations>`_.
 
 .. END_FOLIO_PROVENANCE

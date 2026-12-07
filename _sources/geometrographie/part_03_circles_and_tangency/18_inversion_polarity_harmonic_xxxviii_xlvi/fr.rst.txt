@@ -8,8 +8,8 @@
 .. _lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-fr:
 .. _lemoine-fr-projective-inversive:
 
-Problèmes XXXVIII–XLVI : Inversion, polaire, axe radical et conjugué harmonique
-===============================================================================
+Problèmes XXXVIII–XLVI
+======================
 
 **XXXVIII.** — *Placer le point* :math:`A'` *réciproque du point donné* :math:`A` *par rapport à un cercle donné de rayon* :math:`R` *et de centre* :math:`O`.
 

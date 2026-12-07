@@ -6,10 +6,10 @@
 
 .. _lemoine-08_diameter_perpendiculars_xix_xx-summary:
 
-Problems XIX–XX: Circle Center & Perpendiculars — Summary
-=========================================================
+Problems XIX–XX — Summary
+=========================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XIX–XX, pp. 10–12, fols. ``0026–0028``)
+.. rubric:: Circle Center & Perpendiculars — Executive Summary & Complexity Metrics (Probs. XIX–XX, pp. 10–12, fols. ``0026–0028``)
 
 * **Scope**: Problems XIX and XX (fols. ``0026``–``0028``, pp. 10–12).
 * **Problem XIX (Circle Center)**: Three equal-radius circles from three circumference points: :math:`4R_1 + 2R_2 + 3C_2 + 3C_3` (:math:`S = 12, E = 7`).

@@ -7,8 +7,8 @@
 
 .. _lemoine-21_normal_coordinates_xlix-fr:
 
-Problème XLIX : Point déterminé par ses coordonnées normales
-============================================================
+Problème XLIX
+=============
 
 La nouvelle géométrie du triangle rend encore plus évident combien il est indispensable de s'occuper systématiquement de *l'art des constructions*, car
 tout ce qui se rapporte à elle, en fait de constructions, revient en dernière analyse à la construction des points *remarquables*,

@@ -3,15 +3,13 @@
 :order: 2
 :folio: 0025
 :folios: 0025, 0026
-:excerpt: Presents Problem XVII for drawing a parallel through an external point, highlighting Gaston Tarry's two optimal S = 9 syntheses and their compass-only link to Mascheroni.
+:excerpt: Parallel through an external point: compares the classical construction (S = 11) with Gaston Tarry's two optimal S = 9 syntheses and their compass-only link to Mascheroni.
 
 .. _lemoine-06_parallels_xvii-en:
 .. _lemoine-en-parallel-tarry:
 
-Problem XVII: Parallel Through an External Point
-================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 9–10, fols. ``0025–0026``)
+Problem XVII
+============
 
 **XVII.** — *Through a point* :g:`A` *taken outside a straight line* :g:`BC`, *to draw a parallel to that straight line.*
 

@@ -8,8 +8,8 @@
 .. _lemoine-22_centroid_and_lemoine_point_l_liii-fr:
 .. _lemoine-fr-triangle-centers:
 
-Problèmes L–LIII : Centre de gravité G, point de Lemoine K et droite de Lemoine
-===============================================================================
+Problèmes L–LIII
+================
 
 **L.** — *Placer le centre de gravité d'un triangle* :g:`ABC`.
 

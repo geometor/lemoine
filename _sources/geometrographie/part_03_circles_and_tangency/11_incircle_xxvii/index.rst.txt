@@ -3,15 +3,15 @@
 :order: 1
 :folio: 0031
 :folios: 0031, 0032
-:excerpt: Replaces two classical angle bisectors and an altitude drop (S = 30) with direct semiperimeter transfer along the sides to construct the triangle incircle X(1) and excircles in S = 23 (FIG. 1).
+:excerpt: Incircle X(1) and excircles of a triangle (FIG. 1): replaces two classical angle bisectors and an altitude drop (S = 30) with direct semiperimeter transfer along the sides in S = 23.
 
 .. _lemoine-11_incircle_xxvii-en:
 .. _geometrographie-part-03-en:
 .. _geometrographie-unit-3-en:
 .. _lemoine-en-circles-tangents-incircle:
 
-Problem XXVII: Inscribe a Circle in a Given Triangle ABC
-========================================================
+Problem XXVII
+=============
 
 **XXVII.** — *Inscribe a circle in a given triangle ABC.*
 

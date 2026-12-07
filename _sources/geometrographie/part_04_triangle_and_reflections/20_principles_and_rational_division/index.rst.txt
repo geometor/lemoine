@@ -3,14 +3,12 @@
 :order: 1
 :folio: 0052
 :folios: 0052, 0053, 0054, 0055
-:excerpt: Formulates Lemoine's Five Guiding Principles of geometrographic design and demonstrates the equilateral-triangle rational factory (FIG. 10) simultaneously extracting 1/10, 1/15, and allied exact subdivisions.
+:excerpt: Five guiding principles and simultaneous 1/10 and 1/15 division (FIG. 10): codifies Lemoine's geometrographic heuristics and demonstrates the equilateral-triangle rational factory extracting 1/10, 1/15, 1/14, and allied exact subdivisions in S = 35.
 
 .. _lemoine-20_principles_and_rational_division-en:
 
-Five Guiding Principles & Simultaneous 1/10 and 1/15 Division
-=============================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 36–39, fols. ``0052–0055``)
+Principles of the Art of Geometric Construction
+===============================================
 
 We said above that the art of geometric constructions, or *Geometrography*, rested upon *principles* of the most extreme simplicity; the digression concerning the constructions of Messrs. :person:`Chasles <chasles>` and :person:`Mannheim <mannheim>` caused us to defer the statement of these principles; here they are:
 

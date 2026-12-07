@@ -48,12 +48,12 @@ Module Contents
 
 .. py:data:: CODEX_UNITS
    :type:  tuple[tuple[str, str], ...]
-   :value: (('part_01_operations', 'Part I: Operations & Elementary Notations (Notations et Symboles)'),...
+   :value: (('part_01_operations', 'Part I: Operations & Elementary Notations'),...
 
 
 .. py:data:: CODEX_LEAVES
    :type:  tuple[tuple[str, str, str, str], ...]
-   :value: (('part_01_operations', '01_introduction', '0017', 'Introduction: Aim & Ideal Postulates of...
+   :value: (('part_01_operations', '01_introduction', '0017', 'Introduction'), ('part_01_operations',...
 
 
 .. py:data:: PAIRED_ARCHIVAL_PLATES

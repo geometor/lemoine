@@ -8,10 +8,10 @@
 .. _geometrographie-part-03-notes:
 .. _geometrographie-unit-3-notes:
 
-Problem XXVII: Incircle & Excircles of a Triangle — Scholarly Notes
-===================================================================
+Problem XXVII — Notes
+=====================
 
-.. rubric:: Archival Folio Provenance, Textual Collation & Cross-References (Prob. XXVII, fols. ``0031–0032``)
+.. rubric:: Incircle & Excircles of a Triangle — Archival Folio Provenance, Textual Collation & Cross-References (Prob. XXVII, fols. ``0031–0032``)
 
 * **Primary Witness**: Folios ``0031``–``0032`` (printed pp. 15–16); **FIG. 1** appears on folio ``0031`` (p. 15).
 * **Scan-Verified Geometric Fidelity**: Inspecting ``0031.png`` directly clarifies that Lemoine's actual :math:`S = 23` incircle construction does *not* draw the angle bisectors :math:`BO, CO` at all; instead it leverages :math:`AD = b, BE = a` along ray :math:`BA` so :math:`DE = 2(s - a)`, placing both contact points :math:`Q, R` and the incenter :math:`O` via two perpendicular bisectors :math:`OR, OQ` sharing the single circle :math:`A(DE)`.
@@ -21,28 +21,8 @@ Problem XXVII: Incircle & Excircles of a Triangle — Scholarly Notes
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0031``
-     - 15
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0031.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0031.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0031.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0031.json>`_
-   * - ``0032``
-     - 16
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/lemoine/main/resources/geometrographie/folios/0032.png>`_ · `Transcription (.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0032.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0032.notes.rst>`_ · `Graphics (.json) <https://github.com/geometor/lemoine/blob/main/resources/geometrographie/folios/0032.json>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `geometrographie/part_03_circles_and_tangency/11_incircle_xxvii <https://github.com/geometor/lemoine/blob/main/docsrc/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii>`_.
+   **Archival Provenance:** Folios ``0031``–``0032`` (pp. 15–16) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/lemoine/tree/main/resources/geometrographie/folios>`_ · `Edit this unit <https://github.com/geometor/lemoine/tree/main/docsrc/geometrographie/part_03_circles_and_tangency/11_incircle_xxvii>`_.
 
 .. END_FOLIO_PROVENANCE

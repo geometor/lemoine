@@ -7,12 +7,12 @@
 
 .. _lemoine-13_common_tangents_xxix-fr:
 
-Problème XXIX : Tangentes communes à deux cercles
-=================================================
+Problème XXIX
+=============
 
 **XXIX.** — *Construire les tangentes communes à deux circonférences données* :g:`O` *et* :g:`O'`.
 
-PREMIÈRE MÉTHODE
+Première méthode
 ----------------
 
 *Premier cas.* — *Les deux circonférences sont extérieures* [#f_0032_1]_, il y a quatre tangentes communes ; soit :g:`O` la plus grande des deux circonférences.
@@ -116,7 +116,7 @@ On trace :g:`OO'` et l'on mène en :g:`A` la perpendiculaire à :g:`OA` :
 
 :math:`\mathrm{Op.} : (6R_1 + 3R_2 + C_1 + C_2)` ; simplicité 11 ; exactitude 7 ; 3 droites, 1 cercle.
 
-DEUXIÈME MÉTHODE
+Deuxième méthode
 ----------------
 
 *Premier cas.* — *Les deux circonférences sont extérieures l'une à l'autre (fig. 3).*

@@ -15,7 +15,7 @@ geometor.lemoine.assemble
    - ``folios/<NNNN>.rst`` + ``structure_map.json["units"]`` -> 25 French ``fr.rst`` leaves
    - ``en/<slug>.rst`` -> 25 English ``index.rst`` leaves (folio-normalized)
    - ``summaries/{book_root,<part>,<slug>}.rst`` -> 30 container & leaf ``summary.rst`` tracks
-   - ``notes/<slug>.rst`` + GitHub PR provenance tables -> 25 ``notes.rst`` leaves
+   - ``notes/<slug>.rst`` + GitHub archival provenance colophons -> 25 ``notes.rst`` leaves
    - ``folios/<NNNN>.g1.svg`` -> 11 calibrated ``.euclid-graphic`` diagrams
    - ``people/*.rst`` -> 28 prosopographical directory records
    - ``{concordance,glossary,persons,citations}.json`` -> ``concordance.rst``, ``glossary.rst``,
@@ -79,12 +79,12 @@ Module Contents
 
 .. py:function:: compose_unit_notes(prose_rst: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
 
-   Combine canonical notes prose with the generated GitHub scholar-audit provenance table.
+   Combine canonical notes prose with the generated archival provenance colophon.
 
 
 .. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
 
-   Insert or refresh the GitHub scholar-audit provenance table in ``notes_path``.
+   Insert or refresh the archival provenance colophon in ``notes_path``.
 
 
 .. py:function:: compile_title_fr_rst(frontmatter_folios: list[photon_platform.publish.folio_assemble.FolioRecord]) -> str

@@ -3,14 +3,12 @@
 :order: 9
 :folio: 0050
 :folios: 0050, 0051, 0052
-:excerpt: Evaluates Catalan's one-line, four-circle square construction (FIG. 9, S = 13) and exposes the hidden drafting operations (S = 33 to 56) underlying Chasles's construction of the axes of an ellipse.
+:excerpt: Catalan's square (FIG. 9) and axes of an ellipse: evaluates Catalan's one-line, four-circle square construction (S = 13) and exposes the hidden drafting operations (S = 33 to 56) underlying Chasles's and Mannheim's constructions of the axes of an ellipse.
 
 .. _lemoine-19_square_and_ellipse_axes_xlvii_xlviii-en:
 
-Problems XLVII–XLVIII: Catalan's Square & Axes of an Ellipse
-============================================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 34–36, fols. ``0050–0052``)
+Problems XLVII–XLVIII
+=====================
 
 We shall complete this study with a few applications chosen somewhat at random and a few remarks that will enable the reader to understand better the spirit and, I hope, the usefulness of our method.
 

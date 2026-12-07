@@ -12,10 +12,6 @@
 Exposition de la théorie de la simplicité et de l'exactitude
 ============================================================
 
-EXPOSITION DE LA THÉORIE DE LA SIMPLICITÉ
-ET DE L'EXACTITUDE
-=========================================
-
 Une construction exécutée avec la règle et le compas ne comporte que les opérations élémentaires suivantes :
 
 * Mettre le bord de la règle en coïncidence avec un point :math:`\mathrm{op.} :` (:term:`R₁ <r1>`).

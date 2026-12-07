@@ -6,10 +6,10 @@
 
 .. _lemoine-06_parallels_xvii-summary:
 
-Problem XVII: Parallel Through an External Point — Summary
-==========================================================
+Problem XVII — Summary
+======================
 
-.. rubric:: Executive Summary & Complexity Metrics (Prob. XVII, pp. 9–10, fols. ``0025–0026``)
+.. rubric:: Parallel Through an External Point — Executive Summary & Complexity Metrics (Prob. XVII, pp. 9–10, fols. ``0025–0026``)
 
 * **Scope**: Problem XVII — Parallel through an external point (fols. ``0025``–``0026``, pp. 9–10).
 * **Efficiency Trade-Off**: Both constructions by :person:`Gaston Tarry <tarry>` tie at :math:`S = 9` (down from classical :math:`S = 11`, :ref:`concordance-parallel-external`), illustrating the subtle duality between fewer circles (1st method: 2 circles, :math:`E = 6`) and superior alignment precision (2nd rhombus method: 3 circles, :math:`E = 5`).

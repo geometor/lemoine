@@ -6,10 +6,10 @@
 
 .. _lemoine-18_inversion_polarity_harmonic_xxxviii_xlvi-summary:
 
-Problems XXXVIII–XLVI: Inversion, Polarity, Radical Axis & Harmonic Conjugates — Summary
-========================================================================================
+Problems XXXVIII–XLVI — Summary
+===============================
 
-.. rubric:: Executive Summary & Complexity Metrics (Probs. XXXVIII–XLVI, pp. 29–33, fols. ``0045–0049``)
+.. rubric:: Inversion, Polarity, Radical Axis & Harmonic Conjugates — Executive Summary & Complexity Metrics (Probs. XXXVIII–XLVI, pp. 29–33, fols. ``0045–0049``)
 
 * **Scope**: Problems XXXVIII–XLVI — Inversion, polarity, radical axes/centers, Cartesian plotting, similitude, and harmonic conjugates (fols. ``0045``–``0049``, pp. 29–33).
 * **Minimal-Instrument Milestones**:

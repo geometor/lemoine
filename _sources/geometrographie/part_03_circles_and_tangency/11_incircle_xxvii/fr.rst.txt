@@ -10,8 +10,8 @@
 .. _geometrographie-unit-3-fr:
 .. _lemoine-fr-circles-tangents-incircle:
 
-Problème XXVII : Inscrire un cercle dans un triangle donné ABC
-==============================================================
+Problème XXVII
+==============
 
 **XXVII.** — *Inscrire un cercle dans un triangle donné ABC.*
 

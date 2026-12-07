@@ -6,10 +6,10 @@
 
 .. _lemoine-13_common_tangents_xxix-summary:
 
-Problem XXIX: Common Tangents to Two Circles — Summary
-======================================================
+Problem XXIX — Summary
+======================
 
-.. rubric:: Executive Summary & Complexity Metrics (Prob. XXIX, pp. 16–19, fols. ``0032–0035``)
+.. rubric:: Common Tangents to Two Circles — Executive Summary & Complexity Metrics (Prob. XXIX, pp. 16–19, fols. ``0032–0035``)
 
 * **Scope**: Problem XXIX — Common tangents to two circles across all four incidence cases (fols. ``0032``–``0035``, pp. 16–19, **FIG. 3**).
 * **Homothety Victory**: Replacing concentric circles :math:`O(R \pm r)` (:math:`S = 57` for 4 tangents, :math:`S = 34` for 2) with 60° parallel-radius centers of similitude :math:`V, V_1` cuts two-tangent cost to :math:`S = 28` and isolates :math:`V, V_1` in only :math:`S = 15`.

@@ -6,10 +6,10 @@
 
 .. _lemoine-02_five_operations-summary:
 
-The Five Elementary Operations & Coefficients S and E — Summary
+Exposition of the Theory of Simplicity and Exactitude — Summary
 ===============================================================
 
-.. rubric:: Executive Summary & Complexity Metrics (Exposition, pp. 3–5, fols. ``0019–0021``)
+.. rubric:: The Five Elementary Operations & Coefficients S and E — Executive Summary & Complexity Metrics (Exposition, pp. 3–5, fols. ``0019–0021``)
 
 * **Scope**: *Exposition* of the five canonical operations and algebraic invariants (fols. ``0019``–``0021``, pp. 3–5).
 * **Five Canonical Operations**: :math:`R_1` (ruler point-alignment), :math:`R_2` (draw line), :math:`C_1` (compass leg on determined point), :math:`C_2` (compass leg on indeterminate point of traced locus), :math:`C_3` (draw circle/arc).

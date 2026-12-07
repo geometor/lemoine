@@ -1,12 +1,12 @@
 :type: summary
 :layout: book
 :lang: en
-:title: Summary — Part III: Circles, Tangency, Proportions & Projective Geometry
+:title: Part III: Circles, Tangency, Proportions & Projective Geometry — Summary
 
 .. _geometrographie-part_03_circles_and_tangency-summary:
 
-Summary — Part III: Circles, Tangency, Proportions & Projective Geometry (pp. 15–36)
-====================================================================================
+Part III: Circles, Tangency, Proportions & Projective Geometry — Summary
+========================================================================
 
 .. summary::
 

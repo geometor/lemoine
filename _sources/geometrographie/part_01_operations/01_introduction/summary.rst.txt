@@ -8,10 +8,10 @@
 .. _geometrographie-part-01-summary:
 .. _geometrographie-unit-1-summary:
 
-Introduction: Aim & Ideal Postulates of Geometrography — Summary
-================================================================
+Introduction — Summary
+======================
 
-.. rubric:: Executive Summary & Complexity Metrics (Intro., pp. 1–2, fols. ``0017–0018``)
+.. rubric:: Aim & Ideal Postulates of Geometrography — Executive Summary & Complexity Metrics (Intro., pp. 1–2, fols. ``0017–0018``)
 
 * **Scope**: Opening *Introduction* of Lemoine's Pau memoir (*La Géométrographie*, fols. ``0017``–``0018``, pp. 1–2).
 * **Core Thesis**: Distinguishes **speculative simplicity** (verbal and deductive brevity in textbook proofs since :person:`Euclid <euclid>`) from **geometrographic simplicity** (minimal physical operations of straightedge and compass).

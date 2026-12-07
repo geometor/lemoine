@@ -3,15 +3,13 @@
 :order: 4
 :folio: 0026
 :folios: 0026, 0027, 0028
-:excerpt: Locates a circle's center with three equal-radius circles (S = 12) and constructs external and boundary perpendiculars via compass reflection (S = 9) and Thales's single-circle method (S = 8).
+:excerpt: Circle on a diameter, circle center, and perpendiculars: constructs a circle on a diameter (S = 10) and erects or drops perpendiculars via compass reflection (S = 9) and Thales's single-circle method (S = 8).
 
 .. _lemoine-08_diameter_perpendiculars_xix_xx-en:
 .. _lemoine-en-perpendiculars-bisector:
 
-Problems XIX–XX: Circle Center & Perpendiculars
-===============================================
-
-.. rubric:: Émile Lemoine — *La Géométrographie* (English Translation, pp. 10–12, fols. ``0026–0028``)
+Problems XIX–XX
+===============
 
 **XIX.** — *To describe a circle upon a given straight line* :g:`AB` *as diameter.*
 

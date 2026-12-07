@@ -8,8 +8,8 @@
 .. _lemoine-08_diameter_perpendiculars_xix_xx-fr:
 .. _lemoine-fr-perpendiculars-bisector:
 
-Problèmes XIX–XX : Centre d'un cercle et perpendiculaires
-=========================================================
+Problèmes XIX–XX
+================
 
 **XIX.** — *Décrire un cercle sur une droite donnée* :g:`AB` *comme diamètre.*
 

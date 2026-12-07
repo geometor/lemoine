@@ -8,8 +8,8 @@
 .. _lemoine-17_golden_section_and_inaccessible_xxxvi_xxxvii-fr:
 .. _lemoine-fr-proportions-golden:
 
-Problèmes XXXVI–XXXVII : Moyenne et extrême raison et droites concourantes
-==========================================================================
+Problèmes XXXVI–XXXVII
+======================
 
 **XXXVI.** — *Diviser une droite* :g:`AB` *en moyenne et extrême raison.*
 
