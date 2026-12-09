@@ -1,4 +1,6 @@
+:navigation: footer
 :type: apparatus
+:nav_title: Concordance
 
 .. _concordance:
 

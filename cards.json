@@ -507,7 +507,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/lemoine/changelog.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "Publication-Grade Title & Track-Language Parity: Verified all 25 units and 5 containers directly against the 300-DPI scans including Lemoine’s printed Résumé analytique par ordre de matières (0081–0082), restoring authentic French…",
+      "description": "fixed: Stripped , fol. 0xxx strings from :alt:/:caption: fields in resource folios and rebuilt clean HTML with purged stale outputs; verified zero-diff assembly and zero HTML leaks.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "changelog"
@@ -3735,6 +3735,26 @@
           "scriptorium",
           "collection",
           "release"
+        ]
+      }
+    },
+    "log/26.342-193000/index": {
+      "id": "log/26.342-193000/index",
+      "docname": "log/26.342-193000/index",
+      "type": "log",
+      "title": "Caption Folio Cleanup & Clean HTML Rebuild (v0.2.7)",
+      "url": "https://geometor.github.io/lemoine/log/26.342-193000/",
+      "kicker": "GEOMETOR • lemoine",
+      "description": "fixed: Stripped , fol. 0xxx strings from :alt:/:caption: fields in resource folios and rebuilt clean HTML with purged stale outputs; verified zero-diff assembly and zero HTML leaks.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
+      "image_alt": "Caption Folio Cleanup & Clean HTML Rebuild (v0.2.7)",
+      "facets": {
+        "author": "phi",
+        "date": "26.342-193000",
+        "tags": [
+          "release",
+          "v0.2.7"
         ]
       }
     },
