@@ -18,8 +18,8 @@ Deuxième méthode
 .. container:: lemoine-plate-pair
 
    .. picture:: 0034.g1.png
-      :alt: Gravure originale FIG. 3 (1893, fol. 0034) du Problème XXIX : centres de similitude V et V1
-      :caption: FIG. 3 — Fac-similé d'archives (Paris 1893, fol. 0034, p. 18) : centres de similitude V et V₁ de deux cercles.
+      :alt: Gravure originale FIG. 3 (1893) du Problème XXIX : centres de similitude V et V1
+      :caption: FIG. 3 — Fac-similé d'archives (Paris 1893, p. 18) : centres de similitude V et V₁ de deux cercles.
 
    .. picture:: 0034.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 3 (Problème XXIX, centres de similitude V et V1)

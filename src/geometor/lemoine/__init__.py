@@ -27,7 +27,7 @@ from geometor.lemoine.sphinx_ext import (
     register_french_book_track,
 )
 
-__version__ = "0.2.6"
+__version__ = "0.2.7"
 
 __all__ = [
     "CODEX_LEAVES",

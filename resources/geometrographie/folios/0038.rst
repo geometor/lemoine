@@ -23,8 +23,8 @@ Je trace :g:`RE` qui coupe :g:`AB` en :g:`H` . . . :math:`\mathrm{op.} : (2R_1 +
 .. container:: lemoine-plate-pair
 
    .. picture:: 0038.g1.png
-      :alt: Gravure originale FIG. 5 (1893, fol. 0038) du Problème XXXIII(c) : cordes dans un cercle arbitraire
-      :caption: FIG. 5 — Fac-similé d'archives (Paris 1893, fol. 0038, p. 22) : quatrième proportionnelle par cordes inscrites.
+      :alt: Gravure originale FIG. 5 (1893) du Problème XXXIII(c) : cordes dans un cercle arbitraire
+      :caption: FIG. 5 — Fac-similé d'archives (Paris 1893, p. 22) : quatrième proportionnelle par cordes inscrites.
 
    .. picture:: 0038.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 5 (Problème XXXIII(c))

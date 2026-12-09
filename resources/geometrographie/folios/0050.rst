@@ -24,8 +24,8 @@ En tout : :math:`\mathrm{Op.} : (2R_1 + R_2 + 6C_1 + 4C_3)` ; simplicité 13 ; e
 .. container:: lemoine-plate-pair
 
    .. picture:: 0050.g1.png
-      :alt: Gravure originale FIG. 9 (1893, fol. 0050) du Problème XLVII : carré de Catalan sur AB
-      :caption: FIG. 9 — Fac-similé d'archives (Paris 1893, fol. 0050, p. 34) : sommets C, D du carré d'Eugène Catalan.
+      :alt: Gravure originale FIG. 9 (1893) du Problème XLVII : carré de Catalan sur AB
+      :caption: FIG. 9 — Fac-similé d'archives (Paris 1893, p. 34) : sommets C, D du carré d'Eugène Catalan.
 
    .. picture:: 0050.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 9 (Problème XLVII, carré de Catalan)

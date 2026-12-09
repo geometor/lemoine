@@ -37,8 +37,8 @@ Cette perpendiculaire coupe en :g:`A` le cercle :g:`O(OB)`.
 .. container:: lemoine-plate-pair
 
    .. picture:: 0042.g1.png
-      :alt: Gravure originale FIG. 6 (1893, fol. 0042) du Problème XXXV(d) : moyenne proportionnelle AB = sqrt(MN)
-      :caption: FIG. 6 — Fac-similé d'archives (Paris 1893, fol. 0042, p. 26) : moyenne proportionnelle par corde CB et droite KA.
+      :alt: Gravure originale FIG. 6 (1893) du Problème XXXV(d) : moyenne proportionnelle AB = sqrt(MN)
+      :caption: FIG. 6 — Fac-similé d'archives (Paris 1893, p. 26) : moyenne proportionnelle par corde CB et droite KA.
 
    .. picture:: 0042.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 6 (Problème XXXV(d))

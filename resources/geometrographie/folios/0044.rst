@@ -13,8 +13,8 @@ Je mène par :g:`A` la tangente à :g:`C(AB)`, pour cela je décris :g:`C'(AB)` 
 .. container:: lemoine-plate-pair
 
    .. picture:: 0044.g1.png
-      :alt: Gravure originale FIG. 8 (1893, fol. 0044) du Problème XXXVI(c) : section d'or en une seule droite
-      :caption: FIG. 8 — Fac-similé d'archives (Paris 1893, fol. 0044, p. 28) : division en moyenne et extrême raison (1 droite, 6 cercles).
+      :alt: Gravure originale FIG. 8 (1893) du Problème XXXVI(c) : section d'or en une seule droite
+      :caption: FIG. 8 — Fac-similé d'archives (Paris 1893, p. 28) : division en moyenne et extrême raison (1 droite, 6 cercles).
 
    .. picture:: 0044.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 8 (Problème XXXVI(c), section d'or)

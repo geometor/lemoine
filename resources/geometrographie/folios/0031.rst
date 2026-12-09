@@ -23,8 +23,8 @@ Voici une solution plus simple, mais qui ne se présenterait certes point à l'e
 .. container:: lemoine-plate-pair
 
    .. picture:: 0031.g1.png
-      :alt: Gravure originale FIG. 1 (1893, fol. 0031) du Problème XXVII : cercle inscrit d'un triangle ABC
-      :caption: FIG. 1 — Fac-similé d'archives (Paris 1893, fol. 0031, p. 15) : construction géométrographique du cercle inscrit.
+      :alt: Gravure originale FIG. 1 (1893) du Problème XXVII : cercle inscrit d'un triangle ABC
+      :caption: FIG. 1 — Fac-similé d'archives (Paris 1893, p. 15) : construction géométrographique du cercle inscrit.
 
    .. picture:: 0031.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 1 (Problème XXVII, cercle inscrit du triangle ABC)

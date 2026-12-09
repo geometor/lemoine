@@ -21,8 +21,8 @@ Traçons :g:`AB`, :g:`AC` qui rencontrent :math:`A(N)` en :g:`D` et en :g:`E` ; 
 .. container:: lemoine-plate-pair
 
    .. picture:: 0043.g1.png
-      :alt: Gravure originale FIG. 7 (1893, fol. 0043) du Problème XXXV(e) : construction de Léon Colette
-      :caption: FIG. 7 — Fac-similé d'archives (Paris 1893, fol. 0043, p. 27) : moyenne proportionnelle de Léon Colette.
+      :alt: Gravure originale FIG. 7 (1893) du Problème XXXV(e) : construction de Léon Colette
+      :caption: FIG. 7 — Fac-similé d'archives (Paris 1893, p. 27) : moyenne proportionnelle de Léon Colette.
 
    .. picture:: 0043.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 7 (Problème XXXV(e))

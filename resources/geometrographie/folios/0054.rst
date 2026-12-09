@@ -23,8 +23,8 @@ par le symbole :
 .. container:: lemoine-plate-pair
 
    .. picture:: 0054.g1.png
-      :alt: Gravure originale FIG. 10 (1893, fol. 0054) : division simultanée en 1/15 et 1/10 par triangle équilatéral
-      :caption: FIG. 10 — Fac-similé d'archives (Paris 1893, fol. 0054, p. 38) : segments rationnels KG = (1/15)BC et KE = (1/10)BC.
+      :alt: Gravure originale FIG. 10 (1893) : division simultanée en 1/15 et 1/10 par triangle équilatéral
+      :caption: FIG. 10 — Fac-similé d'archives (Paris 1893, p. 38) : segments rationnels KG = (1/15)BC et KE = (1/10)BC.
 
    .. picture:: 0054.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 10 (division simultanée en 1/15 et 1/10)

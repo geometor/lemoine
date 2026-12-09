@@ -2,6 +2,12 @@
 changelog
 =========
 
+
+0.2.7 (2026-12-08)
+------------------
+
+- **fixed**: Stripped ``, fol. 0xxx`` strings from ``:alt:``/``:caption:`` fields in resource folios and rebuilt clean HTML with purged stale outputs; verified zero-diff assembly and zero HTML leaks.
+
 0.2.6 (2026-12-06)
 ------------------
 

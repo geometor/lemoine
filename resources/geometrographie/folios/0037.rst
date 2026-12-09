@@ -48,8 +48,8 @@ Je trace la droite :g:`RCD` (:g:`D` sur le cercle passant par :g:`A` et :g:`B`) 
 .. container:: lemoine-plate-pair
 
    .. picture:: 0037.g1.png
-      :alt: Gravure originale FIG. 4 (1893, fol. 0037) du Problème XXXIII(b) : quatrième proportionnelle par sécantes
-      :caption: FIG. 4 — Fac-similé d'archives (Paris 1893, fol. 0037, p. 21) : puissance du point R (externe et interne).
+      :alt: Gravure originale FIG. 4 (1893) du Problème XXXIII(b) : quatrième proportionnelle par sécantes
+      :caption: FIG. 4 — Fac-similé d'archives (Paris 1893, p. 21) : puissance du point R (externe et interne).
 
    .. picture:: 0037.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 4 (Problème XXXIII(b))

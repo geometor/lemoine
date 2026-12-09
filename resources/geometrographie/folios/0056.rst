@@ -20,8 +20,8 @@ les plus simples dans tels ou tels tracés d'ensemble.
 .. container:: lemoine-plate-pair
 
    .. picture:: 0056.g1.png
-      :alt: Gravure originale FIG. 11 (1893, fol. 0056) du Problème XLIX : point M par coordonnées normales l, m, n
-      :caption: FIG. 11 — Fac-similé d'archives (Paris 1893, fol. 0056, p. 40) : triangle homothétique A₂B₂C₂ et centre M.
+      :alt: Gravure originale FIG. 11 (1893) du Problème XLIX : point M par coordonnées normales l, m, n
+      :caption: FIG. 11 — Fac-similé d'archives (Paris 1893, p. 40) : triangle homothétique A₂B₂C₂ et centre M.
 
    .. picture:: 0056.g1.svg
       :alt: Vectorisation interactive calibrée de la FIG. 11 (Problème XLIX, coordonnées normales)
