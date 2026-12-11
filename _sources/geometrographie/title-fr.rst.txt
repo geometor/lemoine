@@ -4,7 +4,7 @@
 :folios: 0011, 0013, 0014, 0015
 :title: La Géométrographie
 :book_title: La Géométrographie
-:book_subtitle: Ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)
+:book_subtitle: Ou Art des constructions géométriques
 :author: Émile Lemoine
 :toc_label: Table des matières
 :persons_label: Index des personnes

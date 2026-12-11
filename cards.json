@@ -665,7 +665,7 @@
       "type": "book",
       "title": "Geometrography",
       "url": "https://geometor.github.io/lemoine/geometrographie/",
-      "subtitle": "La Géométrographie, ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)",
+      "subtitle": "La Géométrographie, ou Art des constructions géométriques",
       "kicker": "GEOMETOR • lemoine",
       "hero_kicker": "AFAS Pau 1892 / Paris 1893 & Scientia 1902 · 4 Parts · 25 Atomic Leaves",
       "description": "Geometrography (La Géométrographie, ou Art des constructions géométriques) — Complete four-part critical edition across English · French · Summary · Notes tracks, featuring 11 calibrated archival diagrams.",
@@ -795,8 +795,7 @@
       "description": "Une construction exécutée avec la règle et le compas ne comporte que les opérations élémentaires suivantes :",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_elementary_operations.svg",
-      "image_alt": "Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3",
+      "image_alt": "Exposition de la théorie de la simplicité et de l’exactitude",
       "facets": {
         "languages": [
           "English",
@@ -819,8 +818,7 @@
       "description": "The five elementary operations (R1, R2, C1, C2, C3): defines circle shorthand O(AB) and the exact invariants of simplicity S, exactitude E, traced lines, and traced circles.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_elementary_operations.svg",
-      "image_alt": "Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3",
+      "image_alt": "Exposition of the Theory of Simplicity and Exactitude",
       "facets": {
         "languages": [
           "English",
@@ -843,8 +841,7 @@
       "description": "Primary Witness: Folios 0019–0021 (printed pp. 3–5 of the 1893 Gauthier-Villars Pau memoir).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_elementary_operations.svg",
-      "image_alt": "Diagram of Lemoine's five elementary ruler-and-compass operations R1, R2, C1, C2, C3",
+      "image_alt": "Exposition of the Theory of Simplicity and Exactitude — Notes",
       "facets": {
         "languages": [
           "English",
@@ -1183,8 +1180,7 @@
       "description": "XVII. — Par un point A pris hors d’une droite BC, mener une parallèle à cette droite.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_parallel_comparison.svg",
-      "image_alt": "Comparison of classical parallel construction (S = 11) and Gaston Tarry's single-aperture rhombus (S = 9, E = 5)",
+      "image_alt": "Problème XVII",
       "facets": {
         "languages": [
           "English",
@@ -1206,8 +1202,7 @@
       "description": "Parallel through an external point: compares the classical construction (S = 11) with Gaston Tarry’s two optimal S = 9 syntheses and their compass-only link to Mascheroni.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_parallel_comparison.svg",
-      "image_alt": "Comparison of classical parallel construction (S = 11) and Gaston Tarry's single-aperture rhombus (S = 9, E = 5)",
+      "image_alt": "Problem XVII",
       "facets": {
         "languages": [
           "English",
@@ -1229,8 +1224,7 @@
       "description": "Primary Witness: Folios 0025–0026 (printed pp. 9–10).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_parallel_comparison.svg",
-      "image_alt": "Comparison of classical parallel construction (S = 11) and Gaston Tarry's single-aperture rhombus (S = 9, E = 5)",
+      "image_alt": "Problem XVII — Notes",
       "facets": {
         "languages": [
           "English",
@@ -1273,8 +1267,7 @@
       "description": "XVIII. — Tracer une perpendiculaire en son milieu à une droite limitée par deux points, ou placer le milieu d’une longueur donnée.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_bisector.svg",
-      "image_alt": "Lemoine's S = 7 perpendicular bisector using arbitrary shared radius R > AB/2",
+      "image_alt": "Problèmes XVIII et XVIII bis",
       "facets": {
         "languages": [
           "English",
@@ -1296,8 +1289,7 @@
       "description": "Perpendicular bisector and point reflection: solves the perpendicular bisector with an arbitrary shared radius (S = 7 vs. Euclid’s S = 8) and pure compass-only reflection across a line in S = 6.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_bisector.svg",
-      "image_alt": "Lemoine's S = 7 perpendicular bisector using arbitrary shared radius R > AB/2",
+      "image_alt": "Problems XVIII and XVIII bis",
       "facets": {
         "languages": [
           "English",
@@ -1319,8 +1311,7 @@
       "description": "Primary Witness: Folio 0026 (printed p. 10).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_bisector.svg",
-      "image_alt": "Lemoine's S = 7 perpendicular bisector using arbitrary shared radius R > AB/2",
+      "image_alt": "Problems XVIII and XVIII bis — Notes",
       "facets": {
         "languages": [
           "English",
@@ -1363,8 +1354,7 @@
       "description": "XIX. — Décrire un cercle sur une droite donnée AB comme diamètre.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_external.svg",
-      "image_alt": "Lemoine Problem XX perpendiculars: reflection method (S = 9) and Thales single-circle method (S = 8)",
+      "image_alt": "Problèmes XIX–XX",
       "facets": {
         "languages": [
           "English",
@@ -1386,8 +1376,7 @@
       "description": "Circle on a diameter, circle center, and perpendiculars: constructs a circle on a diameter (S = 10) and erects or drops perpendiculars via compass reflection (S = 9) and Thales’s single-circle method (S = 8).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_external.svg",
-      "image_alt": "Lemoine Problem XX perpendiculars: reflection method (S = 9) and Thales single-circle method (S = 8)",
+      "image_alt": "Problems XIX–XX",
       "facets": {
         "languages": [
           "English",
@@ -1409,8 +1398,7 @@
       "description": "Primary Witness: Folios 0026–0028 (printed pp. 10–12).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_perpendicular_external.svg",
-      "image_alt": "Lemoine Problem XX perpendiculars: reflection method (S = 9) and Thales single-circle method (S = 8)",
+      "image_alt": "Problems XIX–XX — Notes",
       "facets": {
         "languages": [
           "English",
@@ -1537,8 +1525,7 @@
       "description": "XXV. — Tracer par un point A pris sur une circonférence de centre O une tangente à la circonférence.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_circle_tangents.svg",
-      "image_alt": "Problem XXVI tangents AT and AT' from external point A to circle O(R) via Thales circle M(MO)",
+      "image_alt": "Problèmes XXV–XXVI",
       "facets": {
         "languages": [
           "English",
@@ -1559,8 +1546,7 @@
       "description": "Tangents to a given circle: constructs a tangent at a boundary point in a single traced line (S = 10) and delivers two S = 18 syntheses of external tangents from an exterior point via Thales’s semicircle.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_circle_tangents.svg",
-      "image_alt": "Problem XXVI tangents AT and AT' from external point A to circle O(R) via Thales circle M(MO)",
+      "image_alt": "Problems XXV–XXVI",
       "facets": {
         "languages": [
           "English",
@@ -1581,8 +1567,7 @@
       "description": "Primary Witness: Folio 0030 (printed p. 14).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_circle_tangents.svg",
-      "image_alt": "Problem XXVI tangents AT and AT' from external point A to circle O(R) via Thales circle M(MO)",
+      "image_alt": "Problems XXV–XXVI — Notes",
       "facets": {
         "languages": [
           "English",
@@ -1840,7 +1825,7 @@
       "title": "Problème XXIX",
       "url": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/fr.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "XXIX. — Construire les tangentes communes à deux circonférences données O et O.",
+      "description": "XXIX. — Construire les tangentes communes à deux circonférences données O et O’.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/13_common_tangents_xxix/0034.g1.svg",
@@ -1928,7 +1913,7 @@
       "title": "Problèmes XXX–XXXII",
       "url": "https://geometor.github.io/lemoine/geometrographie/part_03_circles_and_tangency/14_multiples_and_division_xxx_xxxii/fr.html",
       "kicker": "GEOMETOR • lemoine",
-      "description": "XXX. — Construire une droite CD qui soit n fois une longueur donnée AB : 1° sans marquer les divisions intermédiaires ; 2° en marquant les divisions.",
+      "description": "XXX. — Construire une droite CD qui soit n fois une longueur donnée AB’ : 1° sans marquer les divisions intermédiaires ; 2° en marquant les divisions.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
       "image_alt": "Problèmes XXX–XXXII",
@@ -2663,8 +2648,7 @@
       "description": "L. — Placer le centre de gravité d’un triangle ABC.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_lemoine_symmedian_x6.svg",
-      "image_alt": "Lemoine Symmedian Point K = X(6) constructed via antiparallel PaQa and two symmedians AK, BK (S = 27)",
+      "image_alt": "Problèmes L–LIII",
       "facets": {
         "languages": [
           "English",
@@ -2686,8 +2670,7 @@
       "description": "Centroid X(2), Lemoine point X(6), and Lemoine line: constructs the centroid in S = 17, the symmedian or Lemoine point in S = 27 (halving classical S = 54), the Lemoine line in S = 19, and the joint (G, K) pair in S = 32.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_lemoine_symmedian_x6.svg",
-      "image_alt": "Lemoine Symmedian Point K = X(6) constructed via antiparallel PaQa and two symmedians AK, BK (S = 27)",
+      "image_alt": "Problems L–LIII",
       "facets": {
         "languages": [
           "English",
@@ -2709,8 +2692,7 @@
       "description": "Primary Witness: Folios 0058–0061 (printed pp. 42–45).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/lemoine/_static/medallion.svg",
-      "image": "https://geometor.github.io/lemoine/_static/figures/fig_lemoine_symmedian_x6.svg",
-      "image_alt": "Lemoine Symmedian Point K = X(6) constructed via antiparallel PaQa and two symmedians AK, BK (S = 27)",
+      "image_alt": "Problems L–LIII — Notes",
       "facets": {
         "languages": [
           "English",
@@ -3651,7 +3633,7 @@
       "type": "book_title",
       "title": "La Géométrographie",
       "url": "https://geometor.github.io/lemoine/geometrographie/title-fr.html",
-      "subtitle": "Ou Art des constructions géométriques — Émile Lemoine (Pau 1892 / Paris 1893 & Scientia 1902)",
+      "subtitle": "Ou Art des constructions géométriques",
       "kicker": "GEOMETOR • lemoine",
       "description": "L’ART DES CONSTRUCTIONS GÉOMÉTRIQUES.",
       "description_source": "fallback",
